@@ -1,0 +1,3301 @@
+record_id,date,event_type,booking_window,ticket_value_inr,seats_booked,show_filled_above_70pct,rating
+1,2025-01-01,Movies,Two Days Before,2513.49,6.3,0,3.9
+2,2025-01-01,Sports Events,Same Day,5748.85,6.04,0,4.1
+3,2025-01-01,Plays,Advance Week,3572.11,6.22,0,4.4
+4,2025-01-01,Movies,Last Hour,2567.45,5.77,1,2.6
+5,2025-01-01,Concerts,Same Day,3826.95,3.3,1,4.6
+6,2025-01-01,Sports Events,Two Days Before,3938.42,6.33,0,3.7
+7,2025-01-01,Concerts,Two Days Before,2343.97,6.16,1,3.7
+8,2025-01-01,Concerts,Two Days Before,1044.45,2.88,1,4.3
+9,2025-01-01,Plays,Last Hour,2567.91,2.61,1,3.8
+10,2025-01-01,Standup Comedy,Last Hour,2674.04,0.99,1,5.0
+11,2025-01-01,Concerts,Last Hour,3734.47,4.48,0,2.6
+12,2025-01-02,Standup Comedy,Two Days Before,2202.79,4.61,0,3.1
+13,2025-01-02,Workshops,Last Hour,3698.57,5.67,1,4.9
+14,2025-01-02,Plays,Advance Week,3484.78,8.19,0,4.3
+15,2025-01-02,Workshops,Last Hour,2181.58,3.74,0,4.2
+16,2025-01-02,Plays,Advance Week,3370.72,4.28,0,4.5
+17,2025-01-02,Sports Events,Same Day,3435.42,8.33,0,4.3
+18,2025-01-02,Standup Comedy,Advance Week,2986.85,4.33,0,4.4
+19,2025-01-03,Sports Events,Advance Week,1081.56,4.75,0,4.2
+20,2025-01-03,Movies,Advance Week,2721.06,2.84,1,4.7
+21,2025-01-03,Concerts,Same Day,2627.53,3.91,0,3.9
+22,2025-01-03,Plays,Two Days Before,3886.26,6.64,1,4.1
+23,2025-01-03,Concerts,Last Hour,3053.99,6.71,1,4.6
+24,2025-01-03,Standup Comedy,Last Hour,3530.67,1.74,0,3.0
+25,2025-01-04,Movies,Two Days Before,1612.61,3.36,0,2.3
+26,2025-01-04,Workshops,Two Days Before,5495.55,7.79,1,4.7
+27,2025-01-04,Movies,Advance Week,1946.59,5.98,0,3.8
+28,2025-01-04,Movies,Last Hour,2402.6,6.56,1,5.0
+29,2025-01-04,Sports Events,Same Day,5711.96,7.43,0,3.9
+30,2025-01-04,Plays,Same Day,3195.14,8.76,0,4.2
+31,2025-01-04,Workshops,Last Hour,4793.86,6.12,1,4.2
+32,2025-01-04,Plays,Two Days Before,4835.11,7.32,1,3.8
+33,2025-01-04,Workshops,Advance Week,2205.94,3.51,0,3.9
+34,2025-01-04,Workshops,Same Day,3670.82,6.78,1,4.6
+35,2025-01-05,Concerts,Two Days Before,4519.41,6.12,0,3.4
+36,2025-01-05,Movies,Last Hour,1314.07,6.28,1,5.0
+37,2025-01-05,Workshops,Last Hour,4805.86,7.29,0,2.4
+38,2025-01-05,Workshops,Last Hour,5382.77,4.06,1,3.9
+39,2025-01-05,Movies,Two Days Before,2027.67,6.96,0,4.0
+40,2025-01-05,Movies,Two Days Before,1439.25,3.31,0,3.5
+41,2025-01-05,Movies,Two Days Before,2822.31,3.28,0,3.9
+42,2025-01-05,Plays,Same Day,3734.62,9.38,0,3.9
+43,2025-01-05,Movies,Two Days Before,1693.92,4.55,0,4.6
+44,2025-01-05,Standup Comedy,Same Day,2598.23,4.92,0,4.3
+45,2025-01-05,Movies,Last Hour,1867.93,4.06,0,3.8
+46,2025-01-05,Workshops,Last Hour,4971.68,8.47,1,4.0
+47,2025-01-05,Sports Events,Last Hour,2953.14,2.42,1,5.0
+48,2025-01-05,Sports Events,Same Day,3286.62,0.6,0,3.2
+49,2025-01-05,Movies,Last Hour,780.39,5.47,1,2.7
+50,2025-01-06,Concerts,Two Days Before,800.52,3.25,0,3.8
+51,2025-01-06,Movies,Same Day,2207.23,1.89,0,3.8
+52,2025-01-06,Movies,Same Day,787.48,2.27,0,4.4
+53,2025-01-06,Movies,Two Days Before,865.52,4.14,0,3.6
+54,2025-01-06,Concerts,Last Hour,2562.96,9.26,0,3.7
+55,2025-01-06,Movies,Same Day,1230.01,2.66,1,3.4
+56,2025-01-06,Standup Comedy,Same Day,1360.75,4.32,1,4.7
+57,2025-01-06,Concerts,Same Day,1022.87,5.4,0,5.0
+58,2025-01-06,Plays,Advance Week,4543.04,8.05,1,3.1
+59,2025-01-06,Movies,Same Day,1228.5,3.53,0,4.4
+60,2025-01-07,Sports Events,Advance Week,3215.11,6.87,0,3.8
+61,2025-01-07,Movies,Two Days Before,610.3,4.78,0,4.2
+62,2025-01-07,Standup Comedy,Same Day,1859.45,4.69,0,5.0
+63,2025-01-07,Concerts,Two Days Before,1758.57,3.93,0,3.7
+64,2025-01-07,Workshops,Same Day,5061.24,9.97,1,5.0
+65,2025-01-07,Movies,Advance Week,1619.23,3.33,1,4.5
+66,2025-01-07,Movies,Two Days Before,2789.39,4.95,1,3.8
+67,2025-01-08,Standup Comedy,Last Hour,2138.46,9.94,0,3.5
+68,2025-01-08,Workshops,Same Day,635.06,2.59,1,4.4
+69,2025-01-08,Concerts,Advance Week,2431.48,7.51,0,4.0
+70,2025-01-08,Movies,Same Day,3540.71,6.36,0,3.5
+71,2025-01-08,Plays,Same Day,3149.55,4.82,0,4.2
+72,2025-01-08,Standup Comedy,Advance Week,1808.75,3.06,0,4.5
+73,2025-01-08,Workshops,Advance Week,2874.92,8.81,0,4.3
+74,2025-01-08,Workshops,Advance Week,4778.55,8.68,1,4.5
+75,2025-01-08,Movies,Last Hour,2827.06,2.17,0,4.6
+76,2025-01-08,Concerts,Two Days Before,2505.65,7.74,1,3.7
+77,2025-01-08,Movies,Last Hour,1564.11,4.79,1,4.4
+78,2025-01-08,Standup Comedy,Advance Week,1357.94,4.33,0,4.2
+79,2025-01-09,Movies,Two Days Before,1940.13,4.27,1,4.3
+80,2025-01-09,Plays,Last Hour,1832.57,5.6,1,4.7
+81,2025-01-09,Plays,Two Days Before,3632.8,4.77,1,4.1
+82,2025-01-09,Concerts,Two Days Before,2369.14,5.75,1,3.8
+83,2025-01-09,Concerts,Two Days Before,1263.62,4.81,1,5.0
+84,2025-01-09,Plays,Same Day,3555.49,5.09,0,4.5
+85,2025-01-09,Workshops,Two Days Before,5399.48,8.19,0,3.3
+86,2025-01-09,Sports Events,Advance Week,4178.78,5.44,0,3.0
+87,2025-01-09,Concerts,Two Days Before,4739.32,8.16,1,4.6
+88,2025-01-09,Standup Comedy,Same Day,1683.32,6.13,0,3.4
+89,2025-01-09,Workshops,Last Hour,4799.55,7.3,0,4.0
+90,2025-01-09,Plays,Last Hour,5748.85,6.83,0,4.6
+91,2025-01-10,Standup Comedy,Last Hour,751.97,4.15,1,4.7
+92,2025-01-10,Standup Comedy,Same Day,2961.81,4.38,1,4.1
+93,2025-01-10,Concerts,Same Day,945.0,3.84,1,4.2
+94,2025-01-10,Plays,Same Day,2522.8,6.93,1,4.0
+95,2025-01-10,Workshops,Two Days Before,4811.1,7.79,0,3.5
+96,2025-01-10,Movies,Same Day,2670.36,6.04,1,5.0
+97,2025-01-10,Sports Events,Same Day,547.12,3.37,1,2.5
+98,2025-01-10,Movies,Last Hour,2705.91,5.81,1,4.6
+99,2025-01-11,Sports Events,Last Hour,4226.73,4.47,1,5.0
+100,2025-01-11,Movies,Advance Week,2289.54,7.0,1,3.5
+101,2025-01-11,Plays,Two Days Before,3316.66,5.39,1,3.8
+102,2025-01-11,Workshops,Two Days Before,2434.62,4.13,1,4.4
+103,2025-01-11,Concerts,Two Days Before,2336.33,7.72,1,4.5
+104,2025-01-11,Concerts,Advance Week,2572.38,4.74,0,2.9
+105,2025-01-11,Concerts,Same Day,1305.0,3.65,0,3.8
+106,2025-01-11,Concerts,Last Hour,2791.25,5.57,0,3.7
+107,2025-01-11,Movies,Advance Week,2143.1,4.4,0,4.2
+108,2025-01-12,Plays,Two Days Before,1249.5,6.23,0,3.8
+109,2025-01-12,Workshops,Last Hour,3733.29,2.31,1,4.5
+110,2025-01-12,Concerts,Last Hour,3326.0,10.17,0,4.8
+111,2025-01-12,Sports Events,Last Hour,1778.57,2.18,0,3.7
+112,2025-01-12,Workshops,Two Days Before,3042.17,6.3,1,4.7
+113,2025-01-12,Sports Events,Last Hour,4396.39,8.2,1,4.8
+114,2025-01-13,Movies,Last Hour,2108.69,1.72,0,5.0
+115,2025-01-13,Movies,Same Day,2320.24,4.08,0,3.3
+116,2025-01-13,Workshops,Two Days Before,1178.19,3.79,0,4.0
+117,2025-01-13,Sports Events,Last Hour,5100.2,9.73,1,3.4
+118,2025-01-13,Movies,Advance Week,1553.63,5.76,1,4.0
+119,2025-01-13,Standup Comedy,Advance Week,2255.65,6.53,0,4.4
+120,2025-01-13,Workshops,Last Hour,3762.79,9.69,1,3.5
+121,2025-01-13,Movies,Two Days Before,2095.33,8.64,0,3.5
+122,2025-01-14,Standup Comedy,Advance Week,2064.23,3.98,0,4.1
+123,2025-01-14,Workshops,Same Day,3935.78,6.36,0,4.2
+124,2025-01-14,Movies,Advance Week,3183.04,4.52,0,3.7
+125,2025-01-14,Sports Events,Advance Week,2264.12,2.5,0,3.6
+126,2025-01-14,Standup Comedy,Same Day,1985.93,4.24,1,4.2
+127,2025-01-14,Standup Comedy,Last Hour,1496.28,4.85,0,4.1
+128,2025-01-14,Plays,Advance Week,2825.26,2.42,0,3.2
+129,2025-01-14,Plays,Two Days Before,3715.11,3.77,1,4.2
+130,2025-01-14,Standup Comedy,Same Day,2624.12,7.55,0,4.0
+131,2025-01-15,Standup Comedy,Same Day,2592.46,4.63,1,4.2
+132,2025-01-15,Sports Events,Last Hour,2694.02,4.59,1,5.0
+133,2025-01-15,Concerts,Two Days Before,2746.53,6.05,0,3.3
+134,2025-01-15,Workshops,Advance Week,5432.39,8.72,0,4.0
+135,2025-01-15,Movies,Same Day,2685.98,5.68,1,3.5
+136,2025-01-15,Standup Comedy,Same Day,2325.04,2.4,1,5.0
+137,2025-01-15,Plays,Advance Week,2804.45,5.13,0,4.0
+138,2025-01-15,Standup Comedy,Same Day,1507.31,2.12,0,2.6
+139,2025-01-15,Plays,Same Day,2519.84,6.28,0,5.0
+140,2025-01-15,Concerts,Two Days Before,4043.57,6.53,1,4.4
+141,2025-01-16,Plays,Advance Week,4288.49,6.49,0,3.3
+142,2025-01-16,Sports Events,Advance Week,3401.18,2.8,0,4.7
+143,2025-01-16,Movies,Two Days Before,2237.19,9.61,1,3.4
+144,2025-01-16,Standup Comedy,Same Day,2366.9,5.66,0,4.3
+145,2025-01-16,Standup Comedy,Last Hour,2287.97,10.31,0,4.1
+146,2025-01-16,Plays,Two Days Before,2450.15,8.5,1,4.1
+147,2025-01-16,Sports Events,Advance Week,2006.15,5.2,1,4.0
+148,2025-01-16,Standup Comedy,Last Hour,2562.16,7.79,0,3.9
+149,2025-01-16,Workshops,Two Days Before,3531.48,6.64,0,5.0
+150,2025-01-16,Movies,Same Day,2598.91,4.73,1,3.8
+151,2025-01-17,Plays,Last Hour,2413.47,2.88,0,4.5
+152,2025-01-17,Concerts,Two Days Before,2038.71,2.41,1,3.1
+153,2025-01-17,Sports Events,Last Hour,4343.46,5.7,0,4.2
+154,2025-01-17,Workshops,Same Day,1771.53,7.12,1,3.8
+155,2025-01-17,Workshops,Last Hour,4552.56,8.27,1,4.1
+156,2025-01-17,Movies,Two Days Before,2108.17,7.31,1,3.6
+157,2025-01-17,Standup Comedy,Advance Week,1909.55,7.25,0,3.8
+158,2025-01-17,Movies,Two Days Before,2080.5,4.12,1,2.7
+159,2025-01-17,Standup Comedy,Two Days Before,2986.52,6.86,1,4.3
+160,2025-01-18,Sports Events,Last Hour,3368.6,7.03,0,3.6
+161,2025-01-18,Concerts,Two Days Before,1969.84,6.71,1,3.9
+162,2025-01-18,Movies,Same Day,2217.18,6.43,0,4.5
+163,2025-01-18,Standup Comedy,Last Hour,2500.64,6.14,1,4.4
+164,2025-01-18,Movies,Last Hour,1998.38,8.14,0,3.7
+165,2025-01-18,Concerts,Two Days Before,2716.6,6.54,1,4.7
+166,2025-01-18,Workshops,Last Hour,5748.85,7.43,1,3.9
+167,2025-01-18,Standup Comedy,Same Day,2624.0,6.43,0,3.5
+168,2025-01-19,Movies,Advance Week,1483.24,5.24,0,3.5
+169,2025-01-19,Sports Events,Advance Week,3703.89,5.69,1,5.0
+170,2025-01-19,Movies,Two Days Before,1832.76,5.05,1,4.0
+171,2025-01-19,Movies,Advance Week,2052.53,5.72,1,5.0
+172,2025-01-19,Concerts,Last Hour,1338.99,5.8,0,4.5
+173,2025-01-19,Plays,Two Days Before,231.39,6.26,0,3.0
+174,2025-01-19,Plays,Advance Week,5348.07,4.66,1,4.7
+175,2025-01-20,Plays,Same Day,3547.72,7.25,1,4.2
+176,2025-01-20,Workshops,Two Days Before,3078.58,7.48,1,2.3
+177,2025-01-20,Sports Events,Last Hour,3442.82,3.92,0,4.4
+178,2025-01-20,Workshops,Two Days Before,1007.14,6.74,0,3.9
+179,2025-01-20,Plays,Last Hour,3778.66,3.77,1,4.8
+180,2025-01-20,Sports Events,Last Hour,5221.47,7.3,1,4.9
+181,2025-01-21,Standup Comedy,Two Days Before,3204.35,5.2,1,3.5
+182,2025-01-21,Workshops,Last Hour,5172.88,11.0,0,4.4
+183,2025-01-21,Sports Events,Same Day,2832.08,9.52,1,4.7
+184,2025-01-21,Standup Comedy,Advance Week,574.32,4.04,1,3.4
+185,2025-01-21,Sports Events,Two Days Before,5748.85,5.04,1,4.0
+186,2025-01-21,Standup Comedy,Two Days Before,3157.8,5.4,1,3.7
+187,2025-01-21,Standup Comedy,Same Day,1508.38,3.7,1,4.3
+188,2025-01-21,Movies,Same Day,443.92,7.56,0,2.9
+189,2025-01-21,Concerts,Same Day,1764.75,5.78,1,5.0
+190,2025-01-21,Movies,Two Days Before,2701.31,6.22,0,4.2
+191,2025-01-22,Concerts,Advance Week,1941.23,5.55,0,4.7
+192,2025-01-22,Plays,Same Day,4235.0,6.29,1,3.2
+193,2025-01-22,Standup Comedy,Two Days Before,2669.11,6.29,1,5.0
+194,2025-01-22,Sports Events,Advance Week,4308.94,8.99,1,3.4
+195,2025-01-23,Standup Comedy,Last Hour,1225.2,6.06,0,3.9
+196,2025-01-23,Standup Comedy,Last Hour,2075.58,2.93,0,2.9
+197,2025-01-23,Concerts,Last Hour,2910.23,4.34,1,5.0
+198,2025-01-23,Sports Events,Same Day,5509.2,8.5,1,4.5
+199,2025-01-23,Standup Comedy,Same Day,1435.81,2.24,0,4.3
+200,2025-01-23,Concerts,Same Day,2596.37,4.76,0,4.0
+201,2025-01-23,Movies,Advance Week,1443.57,3.47,0,3.1
+202,2025-01-23,Sports Events,Last Hour,4130.74,5.28,0,3.7
+203,2025-01-24,Concerts,Same Day,2572.95,4.0,1,5.0
+204,2025-01-24,Movies,Advance Week,1713.63,7.53,1,4.8
+205,2025-01-24,Movies,Two Days Before,1855.88,5.07,0,3.3
+206,2025-01-24,Standup Comedy,Last Hour,3600.47,7.23,1,5.0
+207,2025-01-24,Concerts,Two Days Before,2755.94,5.08,1,3.9
+208,2025-01-24,Sports Events,Advance Week,2394.65,4.68,1,4.2
+209,2025-01-25,Workshops,Same Day,3793.38,4.24,1,3.7
+210,2025-01-25,Movies,Advance Week,995.51,2.63,1,5.0
+211,2025-01-25,Movies,Last Hour,2074.87,6.34,0,4.1
+212,2025-01-25,Standup Comedy,Same Day,3186.26,1.96,1,4.1
+213,2025-01-25,Movies,Same Day,2012.01,3.63,0,3.7
+214,2025-01-25,Sports Events,Advance Week,2910.47,5.55,0,2.7
+215,2025-01-25,Concerts,Last Hour,2386.32,2.41,0,4.2
+216,2025-01-25,Concerts,Last Hour,3772.22,8.28,1,3.5
+217,2025-01-25,Movies,Two Days Before,1755.32,3.65,0,5.0
+218,2025-01-25,Movies,Advance Week,2094.57,7.4,0,4.0
+219,2025-01-25,Workshops,Same Day,3811.28,5.67,1,4.0
+220,2025-01-25,Plays,Same Day,1776.86,2.31,1,3.2
+221,2025-01-26,Workshops,Same Day,5406.27,6.66,0,3.7
+222,2025-01-26,Movies,Advance Week,2098.49,3.11,0,4.5
+223,2025-01-26,Concerts,Two Days Before,3254.63,6.06,0,3.4
+224,2025-01-26,Standup Comedy,Advance Week,1790.9,6.14,0,3.3
+225,2025-01-26,Workshops,Same Day,5748.85,11.0,0,3.5
+226,2025-01-26,Movies,Two Days Before,3370.91,7.35,1,4.0
+227,2025-01-26,Standup Comedy,Two Days Before,2575.3,5.88,0,3.4
+228,2025-01-27,Plays,Last Hour,3131.88,7.27,1,4.0
+229,2025-01-27,Concerts,Two Days Before,2991.33,3.5,1,3.5
+230,2025-01-27,Concerts,Two Days Before,3029.64,2.9,0,3.8
+231,2025-01-27,Plays,Last Hour,2143.36,7.56,0,3.4
+232,2025-01-27,Plays,Two Days Before,3970.36,5.1,0,3.7
+233,2025-01-27,Sports Events,Same Day,4312.74,6.92,0,4.1
+234,2025-01-27,Standup Comedy,Two Days Before,3414.49,6.97,1,4.0
+235,2025-01-27,Movies,Same Day,2033.86,4.91,0,4.2
+236,2025-01-27,Sports Events,Advance Week,4033.35,7.09,1,5.0
+237,2025-01-27,Movies,Same Day,1942.37,1.98,0,3.6
+238,2025-01-27,Sports Events,Advance Week,1353.05,4.23,0,4.2
+239,2025-01-28,Plays,Same Day,54.45,1.75,0,3.5
+240,2025-01-28,Movies,Advance Week,1282.9,7.09,1,3.7
+241,2025-01-28,Plays,Two Days Before,2909.7,7.44,0,4.8
+242,2025-01-28,Concerts,Advance Week,3791.59,4.59,0,3.6
+243,2025-01-28,Concerts,Last Hour,130.31,4.3,1,4.2
+244,2025-01-28,Concerts,Two Days Before,3234.64,5.04,1,3.9
+245,2025-01-28,Sports Events,Two Days Before,5737.11,5.91,1,5.0
+246,2025-01-28,Movies,Two Days Before,250.0,3.01,0,3.5
+247,2025-01-28,Sports Events,Two Days Before,1552.95,4.26,0,3.6
+248,2025-01-28,Movies,Same Day,2492.03,5.25,0,4.2
+249,2025-01-29,Concerts,Last Hour,4563.75,4.54,1,3.0
+250,2025-01-29,Concerts,Last Hour,3164.42,5.11,0,4.0
+251,2025-01-29,Concerts,Two Days Before,2399.64,4.88,0,3.6
+252,2025-01-29,Plays,Advance Week,3857.19,8.96,0,4.9
+253,2025-01-29,Sports Events,Two Days Before,1963.39,8.27,0,3.6
+254,2025-01-30,Plays,Advance Week,3976.36,5.49,0,4.6
+255,2025-01-30,Concerts,Two Days Before,2405.36,5.05,0,4.4
+256,2025-01-30,Sports Events,Two Days Before,416.49,5.99,0,3.0
+257,2025-01-30,Movies,Two Days Before,1584.41,4.61,0,3.8
+258,2025-01-30,Workshops,Same Day,1613.96,5.14,0,2.8
+259,2025-01-30,Workshops,Two Days Before,2336.3,7.06,0,4.0
+260,2025-01-30,Sports Events,Last Hour,5412.97,6.46,1,4.8
+261,2025-01-31,Concerts,Two Days Before,2063.23,7.05,0,3.9
+262,2025-01-31,Sports Events,Last Hour,2443.64,7.66,0,4.5
+263,2025-01-31,Concerts,Last Hour,3052.22,4.63,1,4.7
+264,2025-01-31,Plays,Advance Week,2345.61,6.37,0,3.4
+265,2025-01-31,Workshops,Last Hour,4502.47,9.51,1,5.0
+266,2025-02-01,Sports Events,Same Day,3810.83,6.98,1,4.9
+267,2025-02-01,Sports Events,Two Days Before,5748.85,7.6,0,3.4
+268,2025-02-01,Standup Comedy,Two Days Before,1904.75,5.49,0,5.0
+269,2025-02-01,Concerts,Two Days Before,3717.6,5.42,1,4.5
+270,2025-02-02,Workshops,Same Day,3997.03,6.15,0,3.5
+271,2025-02-02,Concerts,Same Day,54.45,2.54,1,4.7
+272,2025-02-02,Standup Comedy,Two Days Before,3379.84,9.06,0,4.9
+273,2025-02-03,Standup Comedy,Two Days Before,2276.6,3.42,0,3.5
+274,2025-02-03,Standup Comedy,Two Days Before,1972.83,6.34,1,3.4
+275,2025-02-03,Sports Events,Last Hour,2916.87,5.22,1,4.6
+276,2025-02-03,Plays,Last Hour,4565.28,10.28,1,2.6
+277,2025-02-03,Standup Comedy,Same Day,2086.76,3.36,0,3.0
+278,2025-02-03,Sports Events,Two Days Before,3965.15,7.18,1,4.0
+279,2025-02-03,Plays,Same Day,3843.1,5.17,1,4.3
+280,2025-02-03,Workshops,Advance Week,3220.36,6.26,0,4.2
+281,2025-02-04,Sports Events,Advance Week,2007.73,4.63,0,3.5
+282,2025-02-04,Concerts,Last Hour,3548.56,3.54,1,5.0
+283,2025-02-04,Plays,Advance Week,4868.88,9.84,0,4.6
+284,2025-02-04,Movies,Advance Week,2033.24,5.75,0,3.7
+285,2025-02-04,Movies,Same Day,1886.69,4.29,1,3.4
+286,2025-02-04,Workshops,Last Hour,3340.36,5.9,1,4.0
+287,2025-02-04,Movies,Two Days Before,2180.14,5.8,0,3.8
+288,2025-02-04,Concerts,Last Hour,4011.6,6.27,0,4.2
+289,2025-02-05,Concerts,Two Days Before,3033.41,1.32,1,4.2
+290,2025-02-05,Workshops,Two Days Before,1730.28,4.19,0,4.7
+291,2025-02-05,Sports Events,Same Day,2529.1,5.48,1,4.3
+292,2025-02-05,Standup Comedy,Two Days Before,2220.19,2.68,0,3.8
+293,2025-02-05,Sports Events,Advance Week,2450.11,6.49,0,3.1
+294,2025-02-05,Movies,Same Day,1481.48,1.01,1,5.0
+295,2025-02-05,Standup Comedy,Last Hour,2447.81,6.51,1,4.0
+296,2025-02-05,Concerts,Same Day,3678.98,8.71,1,4.4
+297,2025-02-05,Sports Events,Two Days Before,2300.35,5.92,1,4.2
+298,2025-02-06,Concerts,Advance Week,620.08,5.24,1,4.3
+299,2025-02-06,Standup Comedy,Advance Week,1891.93,2.91,0,3.5
+300,2025-02-06,Concerts,Last Hour,3828.73,6.14,1,5.0
+301,2025-02-06,Movies,Two Days Before,1751.0,4.9,1,3.6
+302,2025-02-06,Sports Events,Last Hour,2747.19,7.06,0,4.1
+303,2025-02-06,Movies,Two Days Before,3128.3,2.79,0,3.7
+304,2025-02-06,Movies,Two Days Before,1134.68,6.7,1,4.5
+305,2025-02-06,Standup Comedy,Two Days Before,2170.67,6.48,0,4.3
+306,2025-02-06,Movies,Advance Week,2790.07,8.36,1,4.2
+307,2025-02-06,Plays,Advance Week,4481.33,6.44,1,3.5
+308,2025-02-06,Movies,Two Days Before,1411.42,5.44,0,4.3
+309,2025-02-06,Workshops,Same Day,4419.28,5.21,1,4.7
+310,2025-02-06,Movies,Same Day,1498.37,7.9,1,4.0
+311,2025-02-06,Workshops,Last Hour,5695.24,4.07,0,3.9
+312,2025-02-06,Concerts,Two Days Before,2291.13,4.89,1,4.7
+313,2025-02-07,Standup Comedy,Last Hour,2697.88,0.6,0,4.2
+314,2025-02-07,Concerts,Two Days Before,3255.33,8.15,1,3.8
+315,2025-02-07,Movies,Last Hour,1134.67,4.0,1,3.9
+316,2025-02-07,Standup Comedy,Last Hour,3170.79,4.8,1,3.6
+317,2025-02-07,Concerts,Advance Week,2139.38,5.67,0,4.3
+318,2025-02-07,Workshops,Last Hour,4007.99,3.83,1,5.0
+319,2025-02-07,Concerts,Same Day,1537.79,4.03,0,4.0
+320,2025-02-07,Standup Comedy,Advance Week,2545.76,2.19,1,3.6
+321,2025-02-07,Concerts,Advance Week,3327.19,4.7,0,4.9
+322,2025-02-08,Sports Events,Advance Week,5632.95,6.29,1,4.3
+323,2025-02-08,Standup Comedy,Same Day,2390.88,4.78,0,3.8
+324,2025-02-08,Workshops,Same Day,2978.86,2.9,1,4.8
+325,2025-02-08,Concerts,Same Day,2044.36,0.6,0,4.3
+326,2025-02-08,Concerts,Advance Week,3246.27,5.65,1,5.0
+327,2025-02-08,Concerts,Last Hour,2682.26,4.79,0,4.5
+328,2025-02-08,Sports Events,Last Hour,2332.65,5.37,1,4.7
+329,2025-02-08,Workshops,Advance Week,5748.85,10.03,1,3.6
+330,2025-02-08,Standup Comedy,Advance Week,2242.81,5.5,0,4.9
+331,2025-02-08,Sports Events,Two Days Before,5502.96,5.56,0,2.8
+332,2025-02-09,Sports Events,Advance Week,5595.31,9.72,1,3.7
+333,2025-02-09,Standup Comedy,Two Days Before,1993.49,8.43,0,3.8
+334,2025-02-09,Concerts,Advance Week,3312.38,7.27,0,2.9
+335,2025-02-09,Plays,Two Days Before,1173.36,1.04,1,5.0
+336,2025-02-09,Standup Comedy,Last Hour,2970.25,2.48,1,3.7
+337,2025-02-09,Movies,Advance Week,1689.66,6.0,0,4.2
+338,2025-02-09,Movies,Advance Week,1562.58,3.95,0,2.5
+339,2025-02-09,Workshops,Two Days Before,4654.03,6.03,1,3.6
+340,2025-02-09,Movies,Same Day,1218.1,5.44,0,3.9
+341,2025-02-09,Plays,Last Hour,4460.32,11.0,1,4.3
+342,2025-02-10,Concerts,Advance Week,3134.32,4.54,0,3.9
+343,2025-02-10,Movies,Two Days Before,2386.19,4.31,1,4.7
+344,2025-02-10,Concerts,Last Hour,2505.5,4.58,0,3.5
+345,2025-02-10,Movies,Last Hour,1444.0,3.44,0,4.2
+346,2025-02-10,Plays,Same Day,3048.21,2.34,1,4.6
+347,2025-02-10,Concerts,Same Day,2574.82,5.15,1,4.4
+348,2025-02-11,Plays,Last Hour,3783.04,8.26,0,2.9
+349,2025-02-11,Concerts,Same Day,2091.02,7.35,1,3.1
+350,2025-02-11,Movies,Advance Week,2825.95,6.89,0,4.5
+351,2025-02-11,Workshops,Last Hour,3793.58,4.87,1,4.2
+352,2025-02-11,Plays,Advance Week,2620.28,5.5,0,4.6
+353,2025-02-11,Plays,Advance Week,2814.38,6.95,1,5.0
+354,2025-02-11,Plays,Last Hour,3734.67,1.22,0,3.4
+355,2025-02-11,Concerts,Two Days Before,4324.3,9.66,0,3.6
+356,2025-02-12,Movies,Last Hour,1390.51,8.43,0,3.6
+357,2025-02-12,Sports Events,Same Day,5271.78,8.69,0,3.2
+358,2025-02-12,Workshops,Two Days Before,4219.34,7.7,0,5.0
+359,2025-02-12,Sports Events,Same Day,3989.89,9.01,0,3.2
+360,2025-02-12,Concerts,Same Day,3992.45,6.99,0,2.9
+361,2025-02-12,Sports Events,Same Day,2821.66,3.44,1,5.0
+362,2025-02-12,Sports Events,Two Days Before,1481.06,5.93,1,4.7
+363,2025-02-12,Standup Comedy,Two Days Before,2959.85,3.74,1,4.9
+364,2025-02-12,Movies,Two Days Before,2526.8,5.32,1,3.5
+365,2025-02-12,Sports Events,Two Days Before,3430.96,5.23,0,4.1
+366,2025-02-12,Standup Comedy,Same Day,3091.36,4.29,1,4.1
+367,2025-02-13,Movies,Same Day,1991.99,3.04,0,4.4
+368,2025-02-13,Plays,Last Hour,2588.5,5.57,0,3.7
+369,2025-02-13,Workshops,Two Days Before,4164.58,5.62,1,4.1
+370,2025-02-13,Sports Events,Advance Week,3365.01,7.52,0,3.5
+371,2025-02-13,Sports Events,Last Hour,2692.15,3.27,1,5.0
+372,2025-02-13,Standup Comedy,Advance Week,2194.21,2.23,1,3.8
+373,2025-02-13,Sports Events,Two Days Before,3884.54,4.34,0,3.6
+374,2025-02-13,Workshops,Two Days Before,2827.39,3.83,0,4.5
+375,2025-02-13,Plays,Advance Week,2848.76,6.56,1,4.3
+376,2025-02-13,Plays,Same Day,2903.13,8.58,1,5.0
+377,2025-02-14,Concerts,Last Hour,3608.6,7.35,0,4.8
+378,2025-02-14,Sports Events,Two Days Before,1555.59,5.59,0,3.4
+379,2025-02-14,Concerts,Last Hour,3264.05,4.94,0,4.0
+380,2025-02-14,Standup Comedy,Last Hour,1678.73,4.77,1,4.1
+381,2025-02-15,Sports Events,Last Hour,3652.43,6.45,1,4.3
+382,2025-02-15,Standup Comedy,Two Days Before,1771.51,5.89,0,3.6
+383,2025-02-15,Movies,Two Days Before,2145.03,3.61,1,3.7
+384,2025-02-15,Standup Comedy,Last Hour,2255.05,6.25,0,4.6
+385,2025-02-16,Concerts,Advance Week,2993.68,3.82,1,3.1
+386,2025-02-16,Movies,Same Day,1506.04,3.97,0,2.9
+387,2025-02-16,Movies,Two Days Before,1263.58,3.59,0,3.6
+388,2025-02-16,Standup Comedy,Advance Week,3264.12,6.02,0,3.1
+389,2025-02-16,Standup Comedy,Two Days Before,3490.42,4.65,0,2.1
+390,2025-02-16,Workshops,Last Hour,5748.85,9.14,1,1.6
+391,2025-02-16,Standup Comedy,Two Days Before,1464.31,5.27,0,3.5
+392,2025-02-16,Concerts,Last Hour,2019.03,4.58,0,4.2
+393,2025-02-16,Plays,Advance Week,3020.8,5.24,1,3.6
+394,2025-02-17,Movies,Same Day,2287.26,6.91,0,4.5
+395,2025-02-17,Sports Events,Last Hour,3869.3,4.38,1,3.8
+396,2025-02-17,Sports Events,Last Hour,675.93,0.62,0,3.9
+397,2025-02-17,Sports Events,Advance Week,4283.94,6.05,0,3.4
+398,2025-02-17,Sports Events,Last Hour,3545.96,6.55,0,4.8
+399,2025-02-17,Movies,Same Day,758.31,3.16,0,3.6
+400,2025-02-17,Concerts,Advance Week,3762.61,6.88,1,4.2
+401,2025-02-17,Sports Events,Advance Week,2446.72,3.99,0,3.9
+402,2025-02-18,Concerts,Advance Week,2691.43,6.73,1,4.8
+403,2025-02-18,Movies,Last Hour,553.45,3.31,0,3.5
+404,2025-02-18,Sports Events,Advance Week,4852.25,8.18,1,4.6
+405,2025-02-18,Concerts,Same Day,1299.29,2.09,0,2.6
+406,2025-02-18,Concerts,Two Days Before,1911.37,4.37,0,3.5
+407,2025-02-18,Concerts,Last Hour,3025.59,6.02,1,5.0
+408,2025-02-18,Movies,Last Hour,1743.51,5.19,0,4.8
+409,2025-02-18,Workshops,Same Day,3513.36,6.57,1,5.0
+410,2025-02-18,Standup Comedy,Advance Week,3786.36,6.76,0,4.8
+411,2025-02-18,Movies,Last Hour,1761.79,5.23,1,3.9
+412,2025-02-19,Workshops,Two Days Before,4633.16,4.31,0,3.5
+413,2025-02-19,Sports Events,Advance Week,4362.06,7.53,1,3.7
+414,2025-02-19,Standup Comedy,Same Day,1331.9,3.87,0,2.9
+415,2025-02-19,Movies,Same Day,1231.57,4.92,0,3.8
+416,2025-02-19,Plays,Same Day,3669.59,4.08,0,3.3
+417,2025-02-19,Workshops,Same Day,1858.46,6.97,0,4.7
+418,2025-02-19,Sports Events,Advance Week,3868.28,4.06,1,4.2
+419,2025-02-19,Plays,Same Day,2803.32,5.48,1,4.9
+420,2025-02-19,Concerts,Two Days Before,2215.09,4.87,0,3.7
+421,2025-02-19,Plays,Same Day,3935.46,6.23,0,3.5
+422,2025-02-19,Sports Events,Two Days Before,3526.09,5.13,0,3.9
+423,2025-02-19,Workshops,Two Days Before,2776.7,4.82,1,4.3
+424,2025-02-19,Standup Comedy,Two Days Before,2126.86,4.38,0,4.9
+425,2025-02-20,Movies,Advance Week,1989.74,3.75,1,3.9
+426,2025-02-20,Workshops,Same Day,1775.65,0.6,0,3.0
+427,2025-02-20,Plays,Same Day,3824.5,8.97,1,4.6
+428,2025-02-20,Movies,Same Day,1592.1,4.24,1,3.9
+429,2025-02-20,Concerts,Last Hour,3030.21,6.91,0,4.0
+430,2025-02-20,Standup Comedy,Two Days Before,2817.38,7.06,0,4.5
+431,2025-02-20,Plays,Same Day,3575.34,5.29,1,4.9
+432,2025-02-21,Standup Comedy,Two Days Before,1742.56,2.46,0,3.4
+433,2025-02-21,Workshops,Same Day,3127.8,5.37,0,3.6
+434,2025-02-21,Sports Events,Last Hour,1995.83,4.7,1,3.8
+435,2025-02-21,Movies,Last Hour,1961.7,5.15,1,4.4
+436,2025-02-21,Standup Comedy,Last Hour,1761.36,3.3,0,2.5
+437,2025-02-21,Movies,Advance Week,326.0,2.93,1,4.8
+438,2025-02-21,Workshops,Advance Week,5748.85,9.17,1,4.7
+439,2025-02-21,Movies,Two Days Before,2220.95,4.82,1,4.4
+440,2025-02-21,Workshops,Two Days Before,3954.15,5.68,0,3.1
+441,2025-02-21,Plays,Same Day,2794.93,9.44,0,4.8
+442,2025-02-21,Movies,Advance Week,2010.82,4.97,1,4.2
+443,2025-02-21,Concerts,Same Day,3321.52,7.27,1,3.6
+444,2025-02-22,Sports Events,Same Day,3640.55,4.88,0,5.0
+445,2025-02-22,Sports Events,Two Days Before,4004.38,10.08,1,5.0
+446,2025-02-22,Concerts,Last Hour,2312.1,5.37,0,3.9
+447,2025-02-22,Sports Events,Two Days Before,3195.67,5.73,0,4.5
+448,2025-02-22,Movies,Advance Week,2635.64,7.02,0,4.1
+449,2025-02-22,Movies,Two Days Before,1713.18,5.49,0,3.8
+450,2025-02-22,Workshops,Last Hour,3940.94,11.0,1,4.0
+451,2025-02-22,Movies,Advance Week,1814.24,3.13,0,3.7
+452,2025-02-22,Workshops,Last Hour,4183.04,5.17,1,3.7
+453,2025-02-22,Plays,Two Days Before,5501.32,8.37,0,4.1
+454,2025-02-23,Movies,Last Hour,2208.73,3.84,1,4.7
+455,2025-02-23,Sports Events,Two Days Before,4422.99,7.5,0,4.4
+456,2025-02-23,Movies,Last Hour,3592.47,8.67,0,4.4
+457,2025-02-23,Movies,Same Day,1734.26,3.0,0,3.9
+458,2025-02-23,Standup Comedy,Advance Week,2874.6,4.54,0,3.7
+459,2025-02-23,Standup Comedy,Two Days Before,1035.88,4.16,1,4.3
+460,2025-02-23,Sports Events,Same Day,3523.47,8.39,1,3.7
+461,2025-02-23,Concerts,Advance Week,3097.71,4.95,1,3.9
+462,2025-02-23,Plays,Advance Week,3484.46,8.58,1,4.3
+463,2025-02-23,Plays,Last Hour,3515.58,5.04,0,3.2
+464,2025-02-23,Concerts,Last Hour,1515.63,1.38,0,3.2
+465,2025-02-23,Sports Events,Advance Week,3162.25,1.33,0,2.8
+466,2025-02-24,Standup Comedy,Last Hour,1198.87,6.94,1,4.0
+467,2025-02-24,Movies,Same Day,3123.64,5.94,1,5.0
+468,2025-02-24,Plays,Two Days Before,2512.09,1.87,0,3.5
+469,2025-02-24,Movies,Advance Week,3070.5,6.97,1,3.6
+470,2025-02-24,Concerts,Same Day,3166.91,6.39,1,4.1
+471,2025-02-25,Standup Comedy,Advance Week,3145.51,5.17,0,4.3
+472,2025-02-25,Sports Events,Last Hour,5442.02,7.05,1,5.0
+473,2025-02-25,Movies,Two Days Before,1012.9,6.6,1,5.0
+474,2025-02-25,Movies,Two Days Before,2231.04,4.18,1,5.0
+475,2025-02-25,Standup Comedy,Same Day,2048.26,2.69,0,4.2
+476,2025-02-25,Standup Comedy,Two Days Before,2186.03,5.92,0,4.7
+477,2025-02-25,Concerts,Two Days Before,1334.09,2.62,0,4.5
+478,2025-02-25,Concerts,Last Hour,3996.5,9.0,0,4.4
+479,2025-02-25,Standup Comedy,Two Days Before,2079.19,6.19,0,4.1
+480,2025-02-25,Movies,Two Days Before,1655.89,6.26,1,5.0
+481,2025-02-26,Plays,Advance Week,4004.89,7.27,0,5.0
+482,2025-02-26,Workshops,Advance Week,5407.85,7.17,1,4.7
+483,2025-02-26,Movies,Two Days Before,2670.33,4.21,0,3.9
+484,2025-02-26,Movies,Advance Week,1135.23,6.78,1,4.5
+485,2025-02-26,Concerts,Same Day,3492.37,4.81,0,4.0
+486,2025-02-26,Standup Comedy,Two Days Before,4006.71,7.96,0,3.8
+487,2025-02-26,Workshops,Last Hour,5349.0,6.95,0,3.9
+488,2025-02-26,Plays,Advance Week,3719.73,4.92,0,4.2
+489,2025-02-26,Concerts,Advance Week,3896.1,7.56,0,4.5
+490,2025-02-26,Standup Comedy,Two Days Before,2352.69,4.55,0,4.3
+491,2025-02-27,Workshops,Advance Week,2625.79,5.82,0,4.6
+492,2025-02-27,Plays,Advance Week,3367.62,5.19,0,3.9
+493,2025-02-27,Movies,Two Days Before,1547.81,6.76,1,4.8
+494,2025-02-27,Standup Comedy,Advance Week,1337.54,3.46,1,4.6
+495,2025-02-27,Plays,Advance Week,1561.71,5.57,0,4.1
+496,2025-02-28,Standup Comedy,Two Days Before,2379.82,3.22,0,2.3
+497,2025-02-28,Movies,Same Day,2031.38,6.39,1,5.0
+498,2025-02-28,Movies,Last Hour,1817.04,4.06,1,4.8
+499,2025-02-28,Movies,Advance Week,2075.41,4.89,0,3.0
+500,2025-02-28,Workshops,Same Day,4336.71,4.12,0,4.9
+501,2025-02-28,Concerts,Same Day,3220.13,7.04,0,4.3
+502,2025-02-28,Sports Events,Two Days Before,4565.54,5.84,1,4.9
+503,2025-02-28,Plays,Two Days Before,3922.07,6.33,1,3.7
+504,2025-02-28,Concerts,Same Day,3018.98,4.01,0,3.9
+505,2025-03-01,Plays,Last Hour,2217.05,5.72,1,3.0
+506,2025-03-01,Concerts,Two Days Before,3811.9,3.72,0,4.0
+507,2025-03-01,Sports Events,Last Hour,2874.36,4.75,0,4.8
+508,2025-03-01,Movies,Last Hour,3015.32,9.95,0,3.0
+509,2025-03-01,Plays,Same Day,4908.78,4.18,0,4.0
+510,2025-03-01,Concerts,Same Day,3947.8,6.75,0,2.9
+511,2025-03-01,Concerts,Last Hour,2691.34,3.45,1,3.8
+512,2025-03-01,Standup Comedy,Advance Week,3549.29,7.88,0,3.7
+513,2025-03-01,Sports Events,Last Hour,3884.05,5.12,1,3.8
+514,2025-03-01,Plays,Same Day,2577.62,4.91,0,3.7
+515,2025-03-01,Standup Comedy,Same Day,1155.38,2.59,0,3.8
+516,2025-03-01,Workshops,Two Days Before,4282.13,3.5,1,3.8
+517,2025-03-02,Standup Comedy,Same Day,3367.83,4.21,1,4.7
+518,2025-03-02,Standup Comedy,Two Days Before,3512.24,6.25,1,5.0
+519,2025-03-02,Sports Events,Two Days Before,1330.35,7.84,0,4.6
+520,2025-03-02,Concerts,Same Day,2662.94,7.1,1,4.4
+521,2025-03-02,Movies,Two Days Before,2144.17,4.8,1,4.4
+522,2025-03-02,Movies,Same Day,2912.1,4.77,0,4.1
+523,2025-03-02,Plays,Last Hour,3887.5,4.83,1,4.2
+524,2025-03-02,Sports Events,Same Day,3903.86,1.22,1,5.0
+525,2025-03-03,Movies,Last Hour,3755.87,8.48,0,4.4
+526,2025-03-03,Movies,Two Days Before,1205.43,2.66,0,4.4
+527,2025-03-03,Standup Comedy,Two Days Before,2084.6,6.27,1,5.0
+528,2025-03-03,Plays,Same Day,2582.11,4.64,0,4.9
+529,2025-03-03,Plays,Advance Week,3674.09,3.33,1,4.3
+530,2025-03-03,Sports Events,Same Day,3828.02,4.16,0,3.8
+531,2025-03-03,Plays,Same Day,3153.94,2.09,0,2.8
+532,2025-03-04,Workshops,Two Days Before,4701.87,9.02,0,4.0
+533,2025-03-04,Concerts,Advance Week,2541.42,5.58,1,3.6
+534,2025-03-04,Workshops,Last Hour,3153.89,4.92,1,2.6
+535,2025-03-04,Workshops,Same Day,4260.8,9.41,1,3.1
+536,2025-03-04,Standup Comedy,Two Days Before,2764.39,5.91,0,3.6
+537,2025-03-04,Standup Comedy,Two Days Before,54.45,0.6,0,4.1
+538,2025-03-04,Workshops,Advance Week,634.49,4.88,1,3.5
+539,2025-03-04,Plays,Advance Week,824.26,1.58,0,3.5
+540,2025-03-05,Sports Events,Advance Week,4142.94,0.99,0,3.8
+541,2025-03-05,Movies,Two Days Before,2338.95,6.24,1,4.4
+542,2025-03-05,Movies,Last Hour,3342.56,8.12,0,3.2
+543,2025-03-05,Workshops,Advance Week,4582.57,5.5,0,4.1
+544,2025-03-05,Movies,Same Day,1449.36,5.19,1,4.9
+545,2025-03-05,Workshops,Same Day,4099.69,3.73,0,4.2
+546,2025-03-05,Sports Events,Last Hour,3662.62,5.27,1,4.2
+547,2025-03-05,Sports Events,Same Day,3070.58,5.42,0,3.6
+548,2025-03-06,Standup Comedy,Last Hour,1738.93,1.89,1,4.2
+549,2025-03-06,Sports Events,Two Days Before,2487.81,6.56,0,3.5
+550,2025-03-06,Sports Events,Advance Week,3119.66,5.27,1,3.2
+551,2025-03-06,Plays,Last Hour,2656.81,5.82,0,3.3
+552,2025-03-06,Standup Comedy,Same Day,2940.57,7.5,0,4.2
+553,2025-03-06,Movies,Two Days Before,1178.49,2.11,0,4.2
+554,2025-03-06,Movies,Same Day,324.07,4.7,1,3.5
+555,2025-03-06,Concerts,Advance Week,2637.85,4.29,1,3.6
+556,2025-03-06,Movies,Two Days Before,2822.75,4.76,0,3.7
+557,2025-03-06,Standup Comedy,Two Days Before,774.28,4.81,1,4.0
+558,2025-03-06,Plays,Last Hour,4064.77,11.0,1,4.0
+559,2025-03-06,Movies,Advance Week,2221.21,4.52,1,3.6
+560,2025-03-06,Movies,Advance Week,2034.25,3.33,1,4.5
+561,2025-03-07,Concerts,Two Days Before,3660.49,9.08,0,4.3
+562,2025-03-07,Plays,Two Days Before,2371.38,7.43,1,3.8
+563,2025-03-07,Movies,Last Hour,2871.39,6.75,1,3.1
+564,2025-03-07,Concerts,Two Days Before,1728.95,5.39,1,4.3
+565,2025-03-07,Workshops,Two Days Before,4026.23,5.72,1,4.2
+566,2025-03-07,Standup Comedy,Two Days Before,1936.1,6.11,1,4.5
+567,2025-03-07,Workshops,Same Day,3947.3,4.04,1,3.2
+568,2025-03-07,Plays,Advance Week,4968.25,5.32,1,4.7
+569,2025-03-07,Movies,Same Day,659.21,3.62,0,3.8
+570,2025-03-07,Movies,Same Day,2342.6,2.81,0,3.7
+571,2025-03-07,Workshops,Advance Week,3889.05,6.88,1,3.8
+572,2025-03-07,Sports Events,Same Day,5748.85,9.97,0,3.8
+573,2025-03-07,Plays,Same Day,3831.4,7.53,1,4.0
+574,2025-03-08,Plays,Advance Week,4936.74,5.77,1,4.2
+575,2025-03-08,Movies,Advance Week,1034.52,5.31,0,4.0
+576,2025-03-08,Movies,Same Day,1460.59,3.18,0,3.2
+577,2025-03-08,Movies,Last Hour,1808.8,4.02,1,4.4
+578,2025-03-08,Movies,Advance Week,1589.27,5.9,1,4.2
+579,2025-03-08,Sports Events,Two Days Before,3325.07,4.2,0,4.5
+580,2025-03-08,Standup Comedy,Two Days Before,3053.73,4.37,1,4.0
+581,2025-03-08,Movies,Last Hour,2619.78,5.35,0,3.7
+582,2025-03-08,Sports Events,Advance Week,3684.42,8.23,0,4.5
+583,2025-03-09,Plays,Same Day,4262.37,7.3,0,2.7
+584,2025-03-09,Workshops,Advance Week,4680.26,2.76,1,4.8
+585,2025-03-09,Standup Comedy,Two Days Before,3366.92,5.88,1,3.4
+586,2025-03-09,Movies,Advance Week,2343.39,6.77,1,4.6
+587,2025-03-09,Concerts,Same Day,3698.71,7.41,0,3.4
+588,2025-03-09,Workshops,Same Day,3515.3,4.94,1,3.1
+589,2025-03-09,Movies,Last Hour,2982.83,8.54,1,3.8
+590,2025-03-10,Plays,Two Days Before,2331.71,7.99,1,4.8
+591,2025-03-10,Sports Events,Two Days Before,3599.97,7.1,1,5.0
+592,2025-03-10,Standup Comedy,Last Hour,2966.07,3.63,0,3.5
+593,2025-03-10,Standup Comedy,Last Hour,1243.82,5.61,0,4.0
+594,2025-03-10,Movies,Same Day,2122.84,4.38,0,3.5
+595,2025-03-10,Workshops,Two Days Before,5385.12,7.29,1,3.4
+596,2025-03-10,Standup Comedy,Last Hour,2922.91,2.22,1,5.0
+597,2025-03-10,Concerts,Two Days Before,4283.23,4.27,0,4.1
+598,2025-03-10,Standup Comedy,Advance Week,3853.79,4.14,1,3.9
+599,2025-03-11,Concerts,Two Days Before,5428.87,5.08,0,5.0
+600,2025-03-11,Standup Comedy,Last Hour,1546.9,3.66,0,3.0
+601,2025-03-11,Concerts,Last Hour,3258.14,3.58,0,3.4
+602,2025-03-11,Concerts,Advance Week,2907.98,7.64,0,4.0
+603,2025-03-11,Movies,Last Hour,909.4,3.97,1,5.0
+604,2025-03-11,Movies,Last Hour,2134.36,8.36,1,4.2
+605,2025-03-11,Concerts,Same Day,3551.24,8.87,0,4.9
+606,2025-03-11,Standup Comedy,Same Day,354.65,6.54,0,3.7
+607,2025-03-11,Sports Events,Two Days Before,2539.23,6.31,0,4.5
+608,2025-03-11,Plays,Two Days Before,3392.14,5.81,1,4.0
+609,2025-03-11,Sports Events,Advance Week,3894.51,5.98,1,3.4
+610,2025-03-11,Workshops,Advance Week,4377.14,5.37,1,4.0
+611,2025-03-12,Movies,Advance Week,815.57,5.14,0,5.0
+612,2025-03-12,Movies,Advance Week,2315.51,2.95,0,4.4
+613,2025-03-12,Plays,Same Day,3323.09,4.51,1,4.6
+614,2025-03-12,Movies,Same Day,1318.13,6.19,1,3.9
+615,2025-03-12,Standup Comedy,Last Hour,1886.67,7.36,1,3.7
+616,2025-03-12,Workshops,Same Day,3512.66,4.21,1,3.6
+617,2025-03-12,Standup Comedy,Two Days Before,3158.09,7.05,0,3.8
+618,2025-03-12,Workshops,Last Hour,5508.27,5.01,0,4.7
+619,2025-03-12,Standup Comedy,Same Day,2318.36,4.74,0,4.0
+620,2025-03-13,Workshops,Advance Week,4716.64,8.77,1,3.2
+621,2025-03-13,Movies,Two Days Before,2074.32,7.61,1,3.1
+622,2025-03-13,Workshops,Same Day,5748.85,9.49,0,4.4
+623,2025-03-13,Plays,Last Hour,4077.14,3.96,1,3.3
+624,2025-03-13,Movies,Two Days Before,2276.14,6.35,1,3.2
+625,2025-03-13,Plays,Two Days Before,3264.74,4.77,1,4.3
+626,2025-03-13,Plays,Last Hour,3036.55,3.98,0,4.7
+627,2025-03-14,Movies,Two Days Before,1276.5,5.68,0,3.0
+628,2025-03-14,Movies,Same Day,1861.72,5.84,0,2.8
+629,2025-03-14,Plays,Same Day,4395.47,8.35,0,3.1
+630,2025-03-14,Concerts,Advance Week,4369.51,6.25,0,5.0
+631,2025-03-14,Plays,Same Day,2928.83,6.19,0,4.2
+632,2025-03-14,Workshops,Same Day,3258.97,3.97,1,4.6
+633,2025-03-15,Workshops,Same Day,552.18,4.24,0,3.2
+634,2025-03-15,Movies,Same Day,2246.49,6.72,0,3.4
+635,2025-03-15,Sports Events,Same Day,3956.7,5.49,1,3.9
+636,2025-03-15,Plays,Two Days Before,2702.26,5.62,0,3.7
+637,2025-03-15,Movies,Advance Week,2085.94,3.7,0,3.6
+638,2025-03-15,Standup Comedy,Advance Week,2035.28,8.34,0,4.1
+639,2025-03-15,Plays,Two Days Before,3654.06,10.04,1,4.9
+640,2025-03-15,Movies,Last Hour,1852.87,3.5,0,3.9
+641,2025-03-15,Plays,Two Days Before,3605.46,9.33,1,4.0
+642,2025-03-16,Standup Comedy,Two Days Before,1169.52,3.98,0,4.0
+643,2025-03-16,Movies,Advance Week,2123.08,4.26,0,3.0
+644,2025-03-16,Standup Comedy,Last Hour,2402.66,3.41,0,4.1
+645,2025-03-16,Workshops,Last Hour,3983.34,5.22,1,4.4
+646,2025-03-16,Concerts,Two Days Before,2614.29,3.38,0,4.1
+647,2025-03-16,Standup Comedy,Last Hour,1239.9,6.78,0,4.2
+648,2025-03-16,Movies,Same Day,1848.45,8.56,0,4.4
+649,2025-03-16,Standup Comedy,Two Days Before,2927.37,5.3,0,2.8
+650,2025-03-16,Workshops,Last Hour,1837.2,4.92,1,4.2
+651,2025-03-16,Standup Comedy,Advance Week,3861.87,5.16,1,4.0
+652,2025-03-17,Plays,Last Hour,4719.66,9.54,1,3.0
+653,2025-03-17,Concerts,Last Hour,4292.94,7.35,0,4.3
+654,2025-03-17,Plays,Last Hour,3539.17,7.77,1,3.1
+655,2025-03-17,Movies,Two Days Before,1819.59,2.17,1,5.0
+656,2025-03-17,Plays,Advance Week,4654.25,7.57,0,3.5
+657,2025-03-17,Concerts,Two Days Before,573.8,4.53,0,3.5
+658,2025-03-17,Plays,Same Day,4111.25,5.48,1,3.5
+659,2025-03-17,Movies,Advance Week,2180.05,5.92,0,3.6
+660,2025-03-18,Workshops,Same Day,5748.85,5.57,0,4.6
+661,2025-03-18,Workshops,Same Day,3019.29,5.89,0,3.7
+662,2025-03-18,Sports Events,Advance Week,3952.2,5.93,1,3.9
+663,2025-03-18,Plays,Same Day,1433.37,2.41,0,3.5
+664,2025-03-18,Concerts,Advance Week,4260.11,7.88,0,4.4
+665,2025-03-18,Plays,Two Days Before,4031.37,3.19,0,3.4
+666,2025-03-18,Concerts,Last Hour,3058.8,2.07,0,5.0
+667,2025-03-18,Standup Comedy,Advance Week,1409.64,4.47,1,3.8
+668,2025-03-19,Concerts,Two Days Before,3225.29,8.57,0,4.4
+669,2025-03-19,Movies,Two Days Before,1391.45,4.55,0,3.9
+670,2025-03-19,Sports Events,Advance Week,2933.97,7.41,0,3.7
+671,2025-03-19,Concerts,Same Day,2656.96,4.26,1,4.1
+672,2025-03-19,Movies,Last Hour,1688.63,2.71,1,4.8
+673,2025-03-19,Movies,Last Hour,1503.71,5.96,1,4.5
+674,2025-03-19,Workshops,Two Days Before,4451.81,4.83,1,4.6
+675,2025-03-19,Concerts,Same Day,1676.25,4.2,0,4.0
+676,2025-03-19,Workshops,Two Days Before,4054.38,5.73,1,4.3
+677,2025-03-19,Movies,Last Hour,2197.53,2.18,0,4.5
+678,2025-03-19,Movies,Same Day,2963.17,4.41,1,3.6
+679,2025-03-19,Concerts,Same Day,4554.97,6.33,1,3.4
+680,2025-03-19,Workshops,Same Day,3481.98,7.54,0,4.0
+681,2025-03-19,Workshops,Advance Week,4496.3,8.37,0,4.3
+682,2025-03-20,Movies,Same Day,2079.95,3.8,0,3.8
+683,2025-03-20,Plays,Last Hour,4056.33,6.27,0,4.0
+684,2025-03-20,Workshops,Same Day,4443.53,6.36,0,3.2
+685,2025-03-20,Movies,Two Days Before,2316.22,5.75,1,3.9
+686,2025-03-20,Sports Events,Same Day,3752.47,8.39,0,5.0
+687,2025-03-20,Concerts,Last Hour,3398.35,3.96,0,3.4
+688,2025-03-20,Plays,Same Day,2275.58,4.8,1,4.0
+689,2025-03-20,Plays,Advance Week,4320.78,5.78,1,4.1
+690,2025-03-20,Concerts,Last Hour,4376.87,9.59,1,4.5
+691,2025-03-20,Workshops,Advance Week,5221.52,8.45,1,4.4
+692,2025-03-21,Movies,Same Day,2246.14,0.6,1,3.1
+693,2025-03-21,Plays,Same Day,3202.87,4.95,1,3.5
+694,2025-03-21,Plays,Two Days Before,1193.11,4.94,0,4.1
+695,2025-03-21,Concerts,Same Day,3995.37,4.81,1,3.8
+696,2025-03-21,Plays,Same Day,1564.51,6.08,0,4.1
+697,2025-03-21,Sports Events,Last Hour,4578.52,5.82,0,3.7
+698,2025-03-21,Plays,Advance Week,3334.69,7.76,1,3.6
+699,2025-03-21,Standup Comedy,Same Day,1702.2,2.4,0,3.2
+700,2025-03-21,Movies,Two Days Before,2348.5,4.02,0,3.4
+701,2025-03-21,Concerts,Last Hour,3688.52,8.39,1,3.9
+702,2025-03-21,Movies,Advance Week,2142.95,3.63,0,4.4
+703,2025-03-21,Standup Comedy,Advance Week,3364.28,5.42,1,3.8
+704,2025-03-21,Sports Events,Last Hour,2799.0,2.99,0,4.5
+705,2025-03-22,Movies,Same Day,1466.82,4.93,1,4.0
+706,2025-03-22,Workshops,Advance Week,1387.75,6.2,0,5.0
+707,2025-03-22,Standup Comedy,Same Day,1866.4,5.82,0,3.2
+708,2025-03-22,Standup Comedy,Last Hour,1570.89,6.36,0,4.1
+709,2025-03-22,Workshops,Two Days Before,4967.93,5.39,0,3.6
+710,2025-03-22,Workshops,Two Days Before,3668.12,7.2,0,3.7
+711,2025-03-22,Plays,Two Days Before,2196.76,7.05,0,4.2
+712,2025-03-22,Concerts,Two Days Before,2755.27,2.92,0,4.2
+713,2025-03-22,Plays,Last Hour,1337.49,3.86,0,5.0
+714,2025-03-22,Movies,Last Hour,1779.77,4.33,0,4.9
+715,2025-03-23,Movies,Same Day,2266.64,6.19,0,4.4
+716,2025-03-23,Plays,Last Hour,2585.13,3.07,1,4.5
+717,2025-03-23,Concerts,Same Day,4807.43,10.93,0,2.4
+718,2025-03-23,Movies,Last Hour,3120.63,1.61,0,4.4
+719,2025-03-23,Standup Comedy,Advance Week,782.21,6.88,0,3.2
+720,2025-03-23,Workshops,Same Day,4323.14,8.1,1,4.1
+721,2025-03-23,Workshops,Last Hour,4683.39,7.52,1,3.3
+722,2025-03-24,Plays,Same Day,3240.09,4.82,1,5.0
+723,2025-03-24,Plays,Two Days Before,4122.46,10.1,0,3.6
+724,2025-03-24,Movies,Two Days Before,929.65,4.74,1,3.9
+725,2025-03-24,Concerts,Two Days Before,950.72,4.23,0,3.9
+726,2025-03-24,Standup Comedy,Two Days Before,2131.52,6.47,0,4.3
+727,2025-03-24,Sports Events,Last Hour,2081.11,4.08,1,4.8
+728,2025-03-24,Sports Events,Two Days Before,4677.01,8.04,1,4.7
+729,2025-03-24,Standup Comedy,Advance Week,2187.23,6.87,0,5.0
+730,2025-03-24,Plays,Advance Week,5155.96,6.14,1,4.9
+731,2025-03-24,Plays,Same Day,4316.08,11.0,1,4.6
+732,2025-03-24,Sports Events,Two Days Before,2665.08,4.32,0,3.7
+733,2025-03-24,Concerts,Two Days Before,3633.6,7.83,1,4.7
+734,2025-03-25,Plays,Advance Week,4924.92,5.15,0,3.7
+735,2025-03-25,Sports Events,Last Hour,2950.47,1.8,0,3.8
+736,2025-03-25,Sports Events,Last Hour,3749.2,3.82,0,5.0
+737,2025-03-25,Movies,Advance Week,455.81,3.34,0,2.6
+738,2025-03-25,Movies,Last Hour,3606.53,3.44,1,4.6
+739,2025-03-25,Movies,Two Days Before,1188.69,5.33,1,5.0
+740,2025-03-25,Movies,Advance Week,1839.65,2.06,0,4.0
+741,2025-03-25,Standup Comedy,Last Hour,2081.39,7.19,0,3.4
+742,2025-03-25,Concerts,Same Day,2861.71,6.55,1,5.0
+743,2025-03-25,Workshops,Last Hour,3710.95,3.1,1,5.0
+744,2025-03-25,Standup Comedy,Last Hour,1140.43,5.43,0,3.9
+745,2025-03-25,Concerts,Same Day,2942.39,7.6,1,3.4
+746,2025-03-26,Workshops,Same Day,2383.4,4.9,0,3.3
+747,2025-03-26,Standup Comedy,Last Hour,2396.88,6.91,1,4.5
+748,2025-03-26,Workshops,Last Hour,4635.89,4.38,0,3.9
+749,2025-03-26,Movies,Last Hour,1186.59,5.67,0,4.7
+750,2025-03-26,Concerts,Same Day,1997.5,9.65,1,5.0
+751,2025-03-26,Sports Events,Two Days Before,5025.23,9.39,1,4.4
+752,2025-03-26,Workshops,Last Hour,4954.46,9.44,1,3.9
+753,2025-03-26,Workshops,Two Days Before,3780.18,1.36,1,5.0
+754,2025-03-26,Sports Events,Two Days Before,4120.22,6.47,1,4.4
+755,2025-03-27,Sports Events,Last Hour,4967.6,7.11,0,2.5
+756,2025-03-27,Movies,Last Hour,2618.69,5.31,0,3.9
+757,2025-03-27,Workshops,Two Days Before,4876.46,5.33,0,3.0
+758,2025-03-27,Movies,Same Day,1548.82,3.84,0,4.4
+759,2025-03-27,Concerts,Same Day,3080.61,4.44,0,3.4
+760,2025-03-27,Concerts,Last Hour,4100.12,5.78,0,4.3
+761,2025-03-27,Workshops,Advance Week,3323.29,5.21,1,3.5
+762,2025-03-27,Concerts,Two Days Before,2642.61,2.92,0,3.8
+763,2025-03-28,Plays,Two Days Before,4505.77,4.96,0,4.3
+764,2025-03-28,Movies,Last Hour,445.92,3.62,0,4.2
+765,2025-03-28,Standup Comedy,Two Days Before,1231.4,6.71,1,4.7
+766,2025-03-28,Plays,Same Day,2816.03,2.28,1,3.7
+767,2025-03-28,Standup Comedy,Last Hour,2119.29,6.28,0,4.2
+768,2025-03-28,Workshops,Same Day,4535.4,5.24,0,4.4
+769,2025-03-28,Workshops,Last Hour,3930.28,8.79,1,3.4
+770,2025-03-28,Concerts,Last Hour,4790.08,6.5,1,3.5
+771,2025-03-28,Standup Comedy,Same Day,2913.0,6.97,1,3.9
+772,2025-03-28,Workshops,Last Hour,1679.65,5.11,1,3.4
+773,2025-03-28,Plays,Same Day,616.45,7.28,0,4.6
+774,2025-03-29,Plays,Last Hour,2648.26,4.2,0,4.2
+775,2025-03-29,Workshops,Two Days Before,4176.45,7.72,0,4.1
+776,2025-03-29,Sports Events,Advance Week,4974.9,8.88,0,2.9
+777,2025-03-29,Workshops,Two Days Before,3103.25,4.0,0,5.0
+778,2025-03-29,Workshops,Last Hour,4443.92,7.4,1,3.6
+779,2025-03-29,Workshops,Same Day,4800.31,6.12,0,3.2
+780,2025-03-29,Plays,Two Days Before,2249.18,4.65,0,3.6
+781,2025-03-29,Movies,Advance Week,2136.93,5.52,1,3.8
+782,2025-03-29,Sports Events,Two Days Before,4254.81,4.66,1,2.2
+783,2025-03-29,Workshops,Same Day,2871.33,5.45,1,4.5
+784,2025-03-29,Concerts,Two Days Before,1192.66,2.37,0,4.1
+785,2025-03-29,Movies,Two Days Before,1670.94,2.21,0,3.3
+786,2025-03-29,Sports Events,Last Hour,3732.54,8.53,0,3.4
+787,2025-03-29,Concerts,Advance Week,1633.2,6.47,0,3.9
+788,2025-03-29,Movies,Last Hour,2346.24,4.12,0,3.6
+789,2025-03-30,Workshops,Two Days Before,1664.95,7.33,0,2.6
+790,2025-03-30,Sports Events,Advance Week,4540.73,5.24,0,4.1
+791,2025-03-30,Plays,Advance Week,1612.19,8.38,0,3.4
+792,2025-03-30,Standup Comedy,Same Day,2587.98,5.84,0,3.7
+793,2025-03-30,Standup Comedy,Two Days Before,3600.1,6.4,1,4.9
+794,2025-03-30,Plays,Two Days Before,3948.4,5.26,1,5.0
+795,2025-03-30,Plays,Same Day,2565.56,7.22,0,3.2
+796,2025-03-30,Workshops,Same Day,3342.02,7.14,1,4.6
+797,2025-03-30,Workshops,Two Days Before,2721.23,6.32,1,3.8
+798,2025-03-31,Concerts,Last Hour,3013.09,5.28,0,3.7
+799,2025-03-31,Workshops,Two Days Before,3778.63,4.66,1,4.4
+800,2025-03-31,Sports Events,Advance Week,4701.92,9.01,1,4.4
+801,2025-03-31,Standup Comedy,Advance Week,1712.65,2.06,0,3.7
+802,2025-03-31,Movies,Same Day,2235.9,3.47,0,4.0
+803,2025-04-01,Movies,Advance Week,981.1,4.97,0,4.8
+804,2025-04-01,Concerts,Same Day,4274.63,2.1,1,3.6
+805,2025-04-01,Movies,Same Day,1522.75,6.34,0,3.2
+806,2025-04-01,Sports Events,Two Days Before,3141.56,5.14,0,4.6
+807,2025-04-01,Standup Comedy,Two Days Before,1204.73,4.42,1,5.0
+808,2025-04-01,Concerts,Last Hour,3892.13,5.36,0,3.5
+809,2025-04-01,Sports Events,Advance Week,942.83,2.83,0,4.4
+810,2025-04-01,Plays,Same Day,5542.23,5.07,0,4.0
+811,2025-04-01,Concerts,Advance Week,3424.98,5.32,0,3.3
+812,2025-04-01,Workshops,Same Day,2236.58,6.4,0,2.7
+813,2025-04-01,Concerts,Last Hour,1925.71,6.61,0,4.5
+814,2025-04-01,Workshops,Advance Week,4311.08,3.97,0,3.7
+815,2025-04-01,Concerts,Two Days Before,4081.79,7.5,0,4.1
+816,2025-04-01,Workshops,Two Days Before,1151.39,0.6,0,5.0
+817,2025-04-01,Workshops,Two Days Before,3232.14,6.67,1,4.9
+818,2025-04-01,Movies,Advance Week,2140.38,5.32,1,3.8
+819,2025-04-01,Workshops,Last Hour,2790.81,8.86,1,3.9
+820,2025-04-01,Plays,Two Days Before,3126.11,7.5,1,5.0
+821,2025-04-02,Concerts,Last Hour,2373.1,5.35,0,3.5
+822,2025-04-02,Standup Comedy,Same Day,2835.58,7.23,1,4.8
+823,2025-04-02,Movies,Same Day,2309.23,3.08,0,3.2
+824,2025-04-02,Movies,Last Hour,401.93,5.24,0,3.4
+825,2025-04-02,Concerts,Same Day,2525.38,3.08,1,4.3
+826,2025-04-02,Plays,Advance Week,2325.13,3.49,0,3.2
+827,2025-04-02,Sports Events,Last Hour,4432.39,2.37,1,4.3
+828,2025-04-02,Sports Events,Advance Week,4566.04,6.67,0,4.2
+829,2025-04-02,Sports Events,Advance Week,4348.82,6.01,0,4.7
+830,2025-04-03,Sports Events,Advance Week,3275.67,8.32,1,3.6
+831,2025-04-03,Workshops,Same Day,3523.66,3.07,0,3.6
+832,2025-04-03,Workshops,Two Days Before,2262.28,8.7,1,4.1
+833,2025-04-03,Standup Comedy,Last Hour,2358.72,8.29,0,3.9
+834,2025-04-03,Movies,Advance Week,999.54,2.45,0,3.5
+835,2025-04-03,Movies,Advance Week,2865.94,7.91,1,3.8
+836,2025-04-03,Plays,Same Day,4412.94,4.61,0,3.4
+837,2025-04-03,Concerts,Last Hour,2573.27,3.26,1,4.5
+838,2025-04-03,Standup Comedy,Last Hour,2975.08,4.61,1,4.4
+839,2025-04-03,Standup Comedy,Last Hour,1732.87,8.07,1,4.4
+840,2025-04-03,Standup Comedy,Two Days Before,565.61,7.03,1,5.0
+841,2025-04-03,Workshops,Last Hour,4636.95,6.76,0,4.2
+842,2025-04-04,Sports Events,Last Hour,4487.71,6.12,1,4.6
+843,2025-04-04,Plays,Advance Week,2914.77,5.29,0,3.9
+844,2025-04-04,Plays,Last Hour,2504.91,3.78,0,4.4
+845,2025-04-04,Standup Comedy,Same Day,3138.48,2.53,1,4.4
+846,2025-04-04,Sports Events,Same Day,154.64,2.24,0,3.8
+847,2025-04-04,Concerts,Advance Week,1442.72,4.38,0,4.1
+848,2025-04-04,Workshops,Last Hour,3885.56,6.15,1,3.8
+849,2025-04-04,Sports Events,Advance Week,3368.39,3.44,0,4.6
+850,2025-04-04,Concerts,Same Day,1954.69,6.14,1,5.0
+851,2025-04-04,Sports Events,Advance Week,1891.6,5.11,0,3.6
+852,2025-04-04,Standup Comedy,Last Hour,596.64,2.87,0,3.6
+853,2025-04-05,Sports Events,Last Hour,1391.31,9.01,0,4.3
+854,2025-04-05,Movies,Advance Week,1793.52,8.34,0,3.9
+855,2025-04-05,Sports Events,Last Hour,4884.56,3.84,1,4.9
+856,2025-04-05,Plays,Last Hour,3037.5,2.75,0,3.9
+857,2025-04-05,Workshops,Advance Week,1854.65,5.37,1,5.0
+858,2025-04-05,Standup Comedy,Two Days Before,2050.22,0.89,0,4.7
+859,2025-04-05,Movies,Same Day,1282.2,4.16,0,4.2
+860,2025-04-05,Sports Events,Last Hour,3688.1,6.77,1,4.8
+861,2025-04-05,Plays,Advance Week,1468.19,2.44,1,3.8
+862,2025-04-06,Movies,Two Days Before,2298.08,5.98,1,4.4
+863,2025-04-06,Workshops,Same Day,4455.99,6.86,0,3.3
+864,2025-04-06,Workshops,Advance Week,5640.14,2.98,1,3.6
+865,2025-04-06,Plays,Same Day,3193.06,4.82,0,4.3
+866,2025-04-06,Workshops,Two Days Before,3935.57,7.56,0,4.6
+867,2025-04-06,Plays,Two Days Before,3374.04,7.77,1,4.4
+868,2025-04-06,Plays,Advance Week,2857.35,5.33,0,5.0
+869,2025-04-06,Concerts,Last Hour,2953.37,5.21,0,4.6
+870,2025-04-07,Movies,Two Days Before,2669.03,6.02,0,2.8
+871,2025-04-07,Movies,Advance Week,3008.61,4.78,0,4.6
+872,2025-04-07,Plays,Last Hour,4480.88,7.24,1,4.1
+873,2025-04-07,Concerts,Advance Week,3269.53,5.56,0,5.0
+874,2025-04-07,Movies,Two Days Before,2003.07,4.76,1,5.0
+875,2025-04-07,Workshops,Advance Week,2569.9,6.49,1,3.4
+876,2025-04-07,Plays,Advance Week,2930.2,3.57,0,4.4
+877,2025-04-07,Movies,Last Hour,2703.33,4.55,1,4.3
+878,2025-04-07,Workshops,Same Day,5748.85,9.8,0,3.0
+879,2025-04-08,Standup Comedy,Advance Week,2966.41,5.98,1,3.2
+880,2025-04-08,Workshops,Last Hour,3327.49,5.1,0,3.8
+881,2025-04-08,Movies,Last Hour,841.11,0.6,1,4.4
+882,2025-04-08,Movies,Advance Week,1400.45,5.85,0,3.0
+883,2025-04-08,Plays,Last Hour,4819.05,10.22,0,4.0
+884,2025-04-08,Sports Events,Two Days Before,3651.52,8.54,0,4.6
+885,2025-04-08,Concerts,Advance Week,1464.15,5.46,1,4.8
+886,2025-04-09,Sports Events,Two Days Before,1788.01,6.53,0,4.0
+887,2025-04-09,Movies,Same Day,1676.59,7.42,1,4.4
+888,2025-04-09,Movies,Last Hour,1453.93,2.91,0,3.3
+889,2025-04-09,Standup Comedy,Advance Week,3063.76,8.24,1,3.8
+890,2025-04-09,Movies,Same Day,2428.83,7.95,0,3.4
+891,2025-04-09,Standup Comedy,Advance Week,3439.22,6.15,1,3.2
+892,2025-04-09,Standup Comedy,Advance Week,2312.69,6.22,1,3.8
+893,2025-04-09,Concerts,Two Days Before,2567.61,5.34,0,4.9
+894,2025-04-09,Workshops,Two Days Before,3252.58,4.23,1,3.1
+895,2025-04-09,Sports Events,Two Days Before,3885.12,3.73,0,4.5
+896,2025-04-09,Sports Events,Last Hour,5019.39,10.29,1,3.9
+897,2025-04-10,Movies,Two Days Before,2159.87,6.15,0,4.2
+898,2025-04-10,Movies,Last Hour,1430.08,8.52,0,4.2
+899,2025-04-10,Workshops,Two Days Before,3814.04,7.4,1,3.6
+900,2025-04-10,Movies,Last Hour,2932.2,4.46,0,4.5
+901,2025-04-10,Sports Events,Same Day,4782.51,7.01,1,3.5
+902,2025-04-10,Plays,Last Hour,2601.76,5.97,0,2.8
+903,2025-04-10,Standup Comedy,Advance Week,3229.03,4.79,0,3.9
+904,2025-04-10,Sports Events,Advance Week,5726.45,2.17,1,4.4
+905,2025-04-10,Sports Events,Two Days Before,3643.71,2.05,0,3.4
+906,2025-04-11,Plays,Advance Week,4638.74,6.67,1,3.6
+907,2025-04-11,Movies,Last Hour,1812.79,5.05,1,3.9
+908,2025-04-11,Workshops,Advance Week,2493.66,6.49,0,4.6
+909,2025-04-11,Concerts,Same Day,2032.02,4.56,1,3.7
+910,2025-04-11,Plays,Two Days Before,2343.76,3.9,0,4.9
+911,2025-04-11,Movies,Last Hour,2349.55,5.8,0,3.2
+912,2025-04-11,Sports Events,Last Hour,3565.13,6.53,0,4.1
+913,2025-04-11,Sports Events,Two Days Before,2234.56,4.63,1,4.9
+914,2025-04-12,Movies,Same Day,2605.62,8.28,1,3.9
+915,2025-04-12,Plays,Same Day,2967.44,4.68,1,4.9
+916,2025-04-12,Sports Events,Same Day,2690.22,4.14,1,4.3
+917,2025-04-12,Movies,Same Day,1583.65,8.3,0,4.0
+918,2025-04-13,Sports Events,Same Day,5748.85,3.09,0,4.5
+919,2025-04-13,Workshops,Two Days Before,5748.85,9.98,0,4.6
+920,2025-04-13,Standup Comedy,Advance Week,2921.37,4.91,0,4.5
+921,2025-04-13,Movies,Two Days Before,2380.47,5.16,1,4.6
+922,2025-04-13,Movies,Two Days Before,1225.34,5.67,1,4.6
+923,2025-04-13,Sports Events,Last Hour,5232.63,6.85,1,4.9
+924,2025-04-13,Standup Comedy,Same Day,2126.26,5.17,0,3.7
+925,2025-04-13,Workshops,Advance Week,5677.25,4.44,0,3.7
+926,2025-04-13,Movies,Advance Week,1887.85,4.45,0,3.9
+927,2025-04-13,Workshops,Two Days Before,5284.52,9.34,0,2.9
+928,2025-04-13,Movies,Same Day,2068.2,5.94,0,3.0
+929,2025-04-13,Sports Events,Two Days Before,2304.45,5.77,1,3.6
+930,2025-04-14,Standup Comedy,Same Day,2874.23,5.97,1,3.8
+931,2025-04-14,Movies,Two Days Before,1711.58,6.65,0,3.3
+932,2025-04-14,Standup Comedy,Advance Week,2364.28,4.62,1,3.8
+933,2025-04-14,Plays,Last Hour,2089.06,5.1,0,4.0
+934,2025-04-14,Workshops,Advance Week,4462.82,6.08,1,3.8
+935,2025-04-14,Standup Comedy,Same Day,3476.63,8.99,1,3.8
+936,2025-04-14,Concerts,Advance Week,3308.26,4.63,1,4.4
+937,2025-04-14,Plays,Last Hour,2637.63,3.12,1,4.1
+938,2025-04-14,Plays,Same Day,2942.54,5.4,1,3.9
+939,2025-04-14,Movies,Two Days Before,2145.24,5.99,0,3.1
+940,2025-04-15,Plays,Two Days Before,3296.66,10.6,1,3.6
+941,2025-04-15,Plays,Two Days Before,2300.48,3.44,1,3.9
+942,2025-04-15,Concerts,Last Hour,1295.23,2.3,0,3.9
+943,2025-04-15,Movies,Advance Week,1685.69,2.11,0,3.8
+944,2025-04-15,Movies,Advance Week,1322.51,5.28,0,3.6
+945,2025-04-15,Movies,Two Days Before,1554.24,2.94,0,3.5
+946,2025-04-15,Sports Events,Advance Week,3068.44,6.98,0,4.6
+947,2025-04-15,Concerts,Two Days Before,2540.26,5.58,0,3.7
+948,2025-04-16,Concerts,Same Day,3381.66,4.98,0,4.3
+949,2025-04-16,Workshops,Two Days Before,2623.1,2.67,1,2.9
+950,2025-04-16,Concerts,Advance Week,4438.67,7.16,0,4.9
+951,2025-04-16,Concerts,Last Hour,1635.96,3.24,0,3.4
+952,2025-04-16,Sports Events,Two Days Before,2757.73,4.96,0,4.1
+953,2025-04-16,Plays,Last Hour,1625.31,9.14,1,4.3
+954,2025-04-16,Workshops,Advance Week,3595.07,7.3,0,3.1
+955,2025-04-16,Workshops,Advance Week,3720.93,5.93,1,4.0
+956,2025-04-16,Movies,Advance Week,2917.89,5.36,1,3.3
+957,2025-04-16,Sports Events,Two Days Before,3742.41,3.77,0,3.2
+958,2025-04-17,Plays,Last Hour,3916.62,4.81,1,4.7
+959,2025-04-17,Sports Events,Last Hour,2815.7,7.73,1,3.9
+960,2025-04-17,Movies,Two Days Before,1198.78,6.6,0,2.3
+961,2025-04-17,Concerts,Last Hour,2832.07,10.06,0,3.9
+962,2025-04-17,Standup Comedy,Same Day,1945.17,3.94,0,4.4
+963,2025-04-17,Workshops,Same Day,1642.38,3.67,0,4.3
+964,2025-04-17,Plays,Advance Week,5600.79,5.32,1,4.1
+965,2025-04-17,Sports Events,Advance Week,2815.35,5.86,0,2.7
+966,2025-04-17,Standup Comedy,Last Hour,1875.73,5.84,0,2.9
+967,2025-04-17,Workshops,Two Days Before,4856.82,5.51,0,2.3
+968,2025-04-18,Concerts,Same Day,2478.99,7.7,0,5.0
+969,2025-04-18,Plays,Advance Week,2176.45,6.33,0,3.9
+970,2025-04-18,Plays,Two Days Before,2864.7,7.83,0,3.6
+971,2025-04-18,Concerts,Same Day,3041.32,4.79,0,3.4
+972,2025-04-18,Plays,Advance Week,1974.56,5.18,0,4.1
+973,2025-04-18,Sports Events,Advance Week,2895.96,5.8,0,3.7
+974,2025-04-18,Sports Events,Two Days Before,4034.35,5.79,0,4.9
+975,2025-04-19,Workshops,Same Day,3073.64,6.45,1,2.9
+976,2025-04-19,Movies,Same Day,1430.16,5.14,1,3.7
+977,2025-04-19,Movies,Last Hour,1677.94,3.33,1,4.7
+978,2025-04-19,Concerts,Same Day,62.28,5.29,1,1.9
+979,2025-04-19,Sports Events,Two Days Before,5436.81,4.17,1,4.8
+980,2025-04-19,Workshops,Advance Week,4148.79,3.15,1,4.8
+981,2025-04-19,Concerts,Two Days Before,1699.2,6.52,1,3.7
+982,2025-04-19,Sports Events,Last Hour,4346.99,5.13,0,3.1
+983,2025-04-19,Movies,Two Days Before,1314.65,7.62,0,3.8
+984,2025-04-20,Concerts,Same Day,2919.79,4.44,0,4.5
+985,2025-04-20,Movies,Same Day,1403.08,5.39,0,2.9
+986,2025-04-20,Standup Comedy,Two Days Before,1346.68,2.6,0,4.7
+987,2025-04-20,Plays,Two Days Before,3743.35,4.14,1,4.9
+988,2025-04-20,Plays,Two Days Before,4146.96,4.82,0,4.3
+989,2025-04-20,Movies,Advance Week,927.45,6.33,0,4.0
+990,2025-04-20,Movies,Same Day,1592.61,5.16,1,3.9
+991,2025-04-20,Concerts,Two Days Before,2742.18,4.9,0,3.4
+992,2025-04-21,Workshops,Same Day,3787.72,3.88,0,3.8
+993,2025-04-21,Sports Events,Same Day,2709.78,5.22,1,4.9
+994,2025-04-21,Workshops,Two Days Before,3460.37,5.34,0,3.4
+995,2025-04-21,Workshops,Same Day,1679.04,7.65,1,4.4
+996,2025-04-21,Sports Events,Advance Week,4316.79,3.49,1,4.5
+997,2025-04-21,Movies,Two Days Before,2633.01,3.45,0,4.3
+998,2025-04-21,Workshops,Last Hour,3665.18,7.38,1,3.0
+999,2025-04-21,Standup Comedy,Advance Week,1176.66,2.31,0,4.0
+1000,2025-04-21,Concerts,Two Days Before,3274.29,6.1,0,3.4
+1001,2025-04-21,Sports Events,Advance Week,1961.44,4.67,0,4.1
+1002,2025-04-21,Workshops,Advance Week,3858.89,3.1,0,4.1
+1003,2025-04-21,Sports Events,Advance Week,2637.08,2.51,0,3.0
+1004,2025-04-22,Movies,Last Hour,2335.37,3.14,0,4.9
+1005,2025-04-22,Movies,Last Hour,1614.63,7.86,1,3.9
+1006,2025-04-22,Concerts,Same Day,2588.11,5.72,1,4.9
+1007,2025-04-22,Movies,Two Days Before,2502.07,3.71,0,3.7
+1008,2025-04-22,Concerts,Same Day,2043.94,6.33,1,4.1
+1009,2025-04-23,Workshops,Last Hour,2701.0,4.56,1,4.5
+1010,2025-04-23,Workshops,Two Days Before,3238.18,9.5,1,4.5
+1011,2025-04-23,Movies,Two Days Before,538.19,2.3,0,3.4
+1012,2025-04-23,Movies,Last Hour,4340.19,5.51,0,3.9
+1013,2025-04-23,Concerts,Same Day,1372.53,7.97,0,4.2
+1014,2025-04-23,Movies,Two Days Before,2243.84,4.92,1,3.5
+1015,2025-04-24,Standup Comedy,Same Day,3785.07,7.86,1,3.7
+1016,2025-04-24,Plays,Advance Week,3697.0,5.39,0,4.8
+1017,2025-04-24,Concerts,Advance Week,1417.22,4.33,0,4.0
+1018,2025-04-24,Concerts,Same Day,2733.83,9.04,1,3.0
+1019,2025-04-24,Movies,Last Hour,2387.0,6.03,1,5.0
+1020,2025-04-24,Movies,Two Days Before,2259.64,3.77,0,4.0
+1021,2025-04-24,Sports Events,Last Hour,4418.92,8.22,0,4.8
+1022,2025-04-24,Concerts,Last Hour,2792.66,6.51,0,4.0
+1023,2025-04-25,Plays,Two Days Before,3149.24,2.99,1,3.2
+1024,2025-04-25,Standup Comedy,Last Hour,1538.01,2.78,1,3.5
+1025,2025-04-25,Sports Events,Advance Week,4755.9,9.96,0,3.5
+1026,2025-04-25,Sports Events,Two Days Before,2084.14,5.27,1,3.3
+1027,2025-04-25,Sports Events,Two Days Before,2487.58,4.68,0,4.2
+1028,2025-04-25,Movies,Two Days Before,1841.9,0.81,0,3.3
+1029,2025-04-25,Standup Comedy,Two Days Before,2276.21,3.35,1,3.5
+1030,2025-04-25,Movies,Two Days Before,1424.95,2.89,1,3.6
+1031,2025-04-26,Standup Comedy,Same Day,2085.15,3.67,0,4.0
+1032,2025-04-26,Workshops,Advance Week,129.59,4.65,1,3.8
+1033,2025-04-26,Plays,Advance Week,3953.15,6.28,1,3.8
+1034,2025-04-26,Workshops,Same Day,4906.44,2.07,1,4.2
+1035,2025-04-26,Plays,Advance Week,3333.36,7.9,1,3.1
+1036,2025-04-26,Standup Comedy,Advance Week,2177.38,4.51,1,3.4
+1037,2025-04-26,Movies,Last Hour,2553.68,7.95,0,4.5
+1038,2025-04-26,Workshops,Advance Week,5325.42,8.91,1,3.7
+1039,2025-04-27,Sports Events,Last Hour,3461.33,7.76,1,3.1
+1040,2025-04-27,Concerts,Two Days Before,2943.57,5.03,1,5.0
+1041,2025-04-27,Workshops,Same Day,3636.46,5.43,1,3.9
+1042,2025-04-27,Workshops,Advance Week,3294.87,7.02,0,4.6
+1043,2025-04-27,Concerts,Two Days Before,1644.56,0.6,1,3.4
+1044,2025-04-28,Workshops,Same Day,1842.8,3.65,0,2.6
+1045,2025-04-28,Sports Events,Last Hour,4066.8,7.93,0,3.6
+1046,2025-04-28,Concerts,Advance Week,1623.36,3.82,1,4.3
+1047,2025-04-28,Workshops,Last Hour,2236.8,7.25,1,4.2
+1048,2025-04-28,Standup Comedy,Same Day,3020.4,7.4,0,4.1
+1049,2025-04-28,Sports Events,Same Day,2789.58,5.51,1,3.5
+1050,2025-04-29,Workshops,Last Hour,5748.85,6.53,0,3.7
+1051,2025-04-29,Plays,Two Days Before,3693.21,3.67,1,3.8
+1052,2025-04-29,Movies,Advance Week,2456.63,2.06,0,3.4
+1053,2025-04-29,Movies,Two Days Before,2762.7,5.49,0,3.7
+1054,2025-04-29,Workshops,Same Day,3094.06,3.6,1,4.7
+1055,2025-04-29,Workshops,Two Days Before,3403.18,4.47,1,2.5
+1056,2025-04-29,Plays,Last Hour,2602.93,1.73,0,4.2
+1057,2025-04-29,Workshops,Last Hour,3192.54,5.06,0,3.8
+1058,2025-04-29,Sports Events,Last Hour,2188.58,9.35,1,3.4
+1059,2025-04-29,Plays,Same Day,3335.57,5.6,0,3.7
+1060,2025-04-29,Sports Events,Last Hour,4513.87,6.72,1,4.9
+1061,2025-04-29,Movies,Advance Week,967.22,5.63,1,3.9
+1062,2025-04-29,Plays,Same Day,2206.89,4.6,0,4.0
+1063,2025-04-30,Workshops,Last Hour,4077.27,3.07,0,4.7
+1064,2025-04-30,Movies,Two Days Before,2030.16,4.0,0,3.7
+1065,2025-04-30,Concerts,Last Hour,2633.43,4.54,1,3.9
+1066,2025-04-30,Sports Events,Advance Week,3198.26,6.44,0,2.4
+1067,2025-04-30,Concerts,Last Hour,2533.46,3.7,1,3.8
+1068,2025-04-30,Standup Comedy,Advance Week,4673.99,7.29,1,4.9
+1069,2025-04-30,Standup Comedy,Same Day,2648.95,5.08,1,3.9
+1070,2025-04-30,Movies,Last Hour,2150.66,6.24,0,5.0
+1071,2025-04-30,Sports Events,Last Hour,2440.23,5.98,0,4.5
+1072,2025-05-01,Concerts,Advance Week,2279.81,2.76,0,3.9
+1073,2025-05-01,Movies,Two Days Before,2405.18,5.49,0,3.4
+1074,2025-05-01,Standup Comedy,Same Day,1515.67,3.22,1,4.7
+1075,2025-05-01,Movies,Two Days Before,1412.11,5.07,0,3.9
+1076,2025-05-01,Sports Events,Two Days Before,4969.01,8.21,0,4.1
+1077,2025-05-01,Standup Comedy,Same Day,947.77,5.03,0,3.8
+1078,2025-05-01,Movies,Last Hour,1958.19,8.73,1,3.8
+1079,2025-05-01,Standup Comedy,Two Days Before,2063.12,6.63,0,4.3
+1080,2025-05-01,Movies,Two Days Before,1534.68,4.37,1,4.3
+1081,2025-05-01,Workshops,Two Days Before,4414.83,4.9,1,5.0
+1082,2025-05-01,Sports Events,Advance Week,3137.67,4.77,0,3.2
+1083,2025-05-01,Sports Events,Last Hour,5748.85,9.7,1,3.7
+1084,2025-05-01,Sports Events,Advance Week,3620.13,4.05,1,5.0
+1085,2025-05-02,Concerts,Last Hour,3129.61,6.48,0,4.6
+1086,2025-05-02,Standup Comedy,Two Days Before,1686.76,3.15,0,4.5
+1087,2025-05-02,Movies,Advance Week,1466.14,6.44,1,4.1
+1088,2025-05-02,Movies,Last Hour,2219.38,5.56,0,3.8
+1089,2025-05-02,Movies,Advance Week,2157.75,2.26,0,3.9
+1090,2025-05-02,Workshops,Two Days Before,3112.11,8.52,1,4.1
+1091,2025-05-02,Workshops,Last Hour,5315.37,6.54,1,3.9
+1092,2025-05-02,Sports Events,Two Days Before,5301.21,5.09,0,4.1
+1093,2025-05-03,Concerts,Last Hour,2942.56,5.74,1,4.2
+1094,2025-05-03,Standup Comedy,Advance Week,2328.44,6.17,1,4.0
+1095,2025-05-03,Sports Events,Two Days Before,2704.42,7.86,0,3.8
+1096,2025-05-03,Plays,Same Day,601.44,5.63,0,2.9
+1097,2025-05-03,Workshops,Advance Week,5552.35,8.31,0,3.8
+1098,2025-05-03,Sports Events,Advance Week,3710.18,5.36,1,5.0
+1099,2025-05-03,Plays,Last Hour,3447.93,4.39,1,4.4
+1100,2025-05-03,Sports Events,Last Hour,3083.13,2.71,1,5.0
+1101,2025-05-03,Workshops,Last Hour,4897.84,9.4,1,3.0
+1102,2025-05-03,Workshops,Same Day,1243.59,4.24,0,3.2
+1103,2025-05-04,Sports Events,Advance Week,4326.23,6.7,0,3.6
+1104,2025-05-04,Sports Events,Advance Week,595.51,4.7,0,3.6
+1105,2025-05-04,Concerts,Advance Week,3066.82,9.25,0,4.5
+1106,2025-05-04,Plays,Last Hour,4427.4,6.4,0,5.0
+1107,2025-05-04,Concerts,Advance Week,3666.47,6.63,1,3.2
+1108,2025-05-04,Workshops,Two Days Before,154.54,1.37,0,4.5
+1109,2025-05-04,Standup Comedy,Last Hour,3555.07,7.11,1,4.0
+1110,2025-05-04,Workshops,Two Days Before,5748.85,10.3,0,4.0
+1111,2025-05-05,Movies,Last Hour,718.72,2.51,0,4.6
+1112,2025-05-05,Concerts,Two Days Before,2791.96,3.4,0,3.0
+1113,2025-05-05,Sports Events,Last Hour,4384.9,7.98,1,4.0
+1114,2025-05-05,Movies,Last Hour,3169.99,5.13,1,4.4
+1115,2025-05-05,Concerts,Two Days Before,3241.81,3.37,0,4.0
+1116,2025-05-05,Movies,Same Day,1302.33,3.67,0,4.5
+1117,2025-05-05,Standup Comedy,Two Days Before,685.35,2.58,1,4.9
+1118,2025-05-05,Movies,Advance Week,2045.2,6.81,1,4.3
+1119,2025-05-05,Concerts,Same Day,1923.57,5.94,0,3.5
+1120,2025-05-05,Plays,Last Hour,2905.38,4.38,1,3.8
+1121,2025-05-05,Standup Comedy,Two Days Before,2159.18,2.61,0,4.4
+1122,2025-05-06,Plays,Advance Week,1799.15,4.93,1,3.1
+1123,2025-05-06,Workshops,Advance Week,4508.27,5.35,1,4.6
+1124,2025-05-06,Workshops,Same Day,4482.94,3.9,0,4.5
+1125,2025-05-06,Concerts,Last Hour,2581.9,3.26,1,3.5
+1126,2025-05-06,Sports Events,Same Day,320.35,2.94,0,3.0
+1127,2025-05-06,Plays,Same Day,2821.87,1.94,1,5.0
+1128,2025-05-06,Standup Comedy,Last Hour,2008.37,4.89,0,5.0
+1129,2025-05-06,Plays,Last Hour,3401.4,3.57,0,3.1
+1130,2025-05-06,Plays,Two Days Before,1721.53,3.95,1,2.7
+1131,2025-05-07,Sports Events,Advance Week,5269.26,4.21,0,3.1
+1132,2025-05-07,Movies,Advance Week,2798.26,3.88,0,3.5
+1133,2025-05-07,Sports Events,Last Hour,3063.29,10.73,0,4.5
+1134,2025-05-07,Concerts,Advance Week,495.01,3.97,1,4.5
+1135,2025-05-07,Plays,Two Days Before,5095.42,10.17,1,4.1
+1136,2025-05-07,Sports Events,Last Hour,2882.23,7.81,0,4.3
+1137,2025-05-07,Concerts,Same Day,2721.09,6.02,0,4.6
+1138,2025-05-07,Sports Events,Two Days Before,3370.8,4.84,1,4.9
+1139,2025-05-08,Movies,Two Days Before,2374.99,5.55,0,3.8
+1140,2025-05-08,Workshops,Two Days Before,4858.87,4.7,0,3.6
+1141,2025-05-08,Standup Comedy,Same Day,3462.59,3.72,0,3.7
+1142,2025-05-08,Sports Events,Last Hour,3206.94,3.75,0,4.3
+1143,2025-05-08,Sports Events,Last Hour,3270.77,9.29,0,4.7
+1144,2025-05-08,Standup Comedy,Two Days Before,4154.68,8.38,0,4.1
+1145,2025-05-08,Movies,Last Hour,1307.51,3.63,1,4.7
+1146,2025-05-08,Sports Events,Advance Week,5352.12,7.75,0,3.4
+1147,2025-05-08,Movies,Advance Week,2335.7,8.48,0,4.2
+1148,2025-05-08,Movies,Two Days Before,3054.22,7.8,1,5.0
+1149,2025-05-09,Standup Comedy,Two Days Before,2448.43,9.7,0,3.1
+1150,2025-05-09,Plays,Last Hour,2848.73,6.0,0,3.5
+1151,2025-05-09,Movies,Two Days Before,3273.59,7.54,0,4.3
+1152,2025-05-09,Movies,Advance Week,2400.46,1.73,0,4.4
+1153,2025-05-09,Workshops,Last Hour,5748.85,4.91,0,4.1
+1154,2025-05-09,Concerts,Two Days Before,2698.23,2.78,0,3.2
+1155,2025-05-09,Sports Events,Same Day,1943.83,6.25,0,4.4
+1156,2025-05-10,Movies,Same Day,1014.21,4.24,1,3.9
+1157,2025-05-10,Sports Events,Last Hour,1691.75,6.42,1,5.0
+1158,2025-05-10,Plays,Advance Week,4338.28,4.63,0,3.9
+1159,2025-05-10,Workshops,Advance Week,4103.67,5.93,1,4.6
+1160,2025-05-10,Sports Events,Same Day,3205.19,4.15,0,2.2
+1161,2025-05-10,Concerts,Two Days Before,2780.65,4.84,0,4.2
+1162,2025-05-10,Sports Events,Last Hour,4038.33,6.9,1,4.6
+1163,2025-05-10,Movies,Advance Week,455.24,4.01,1,3.4
+1164,2025-05-10,Sports Events,Same Day,2235.75,3.83,1,3.8
+1165,2025-05-10,Plays,Advance Week,2328.28,11.0,1,4.0
+1166,2025-05-11,Movies,Last Hour,2605.95,6.48,1,5.0
+1167,2025-05-11,Plays,Two Days Before,3909.82,4.78,0,2.9
+1168,2025-05-11,Sports Events,Two Days Before,4273.37,5.95,1,4.7
+1169,2025-05-11,Sports Events,Two Days Before,3585.06,6.29,1,4.2
+1170,2025-05-11,Concerts,Same Day,2435.54,4.97,0,3.9
+1171,2025-05-11,Concerts,Same Day,2031.27,1.4,0,3.9
+1172,2025-05-11,Movies,Last Hour,2512.47,3.68,0,3.2
+1173,2025-05-12,Workshops,Same Day,3049.47,5.76,1,4.7
+1174,2025-05-12,Workshops,Two Days Before,4685.76,9.35,1,4.2
+1175,2025-05-12,Standup Comedy,Last Hour,4372.32,10.11,1,4.3
+1176,2025-05-12,Concerts,Two Days Before,2653.97,1.62,1,4.7
+1177,2025-05-12,Standup Comedy,Last Hour,54.45,1.39,1,4.0
+1178,2025-05-12,Workshops,Advance Week,2666.64,2.42,1,3.6
+1179,2025-05-12,Concerts,Two Days Before,1695.39,8.74,1,3.0
+1180,2025-05-12,Standup Comedy,Last Hour,2628.01,4.11,1,4.5
+1181,2025-05-13,Movies,Same Day,1609.07,8.43,0,3.8
+1182,2025-05-13,Movies,Same Day,3647.19,7.05,0,4.7
+1183,2025-05-13,Standup Comedy,Advance Week,3193.8,6.93,1,4.3
+1184,2025-05-13,Standup Comedy,Last Hour,1754.62,6.58,0,4.1
+1185,2025-05-13,Sports Events,Last Hour,5288.17,10.6,1,4.5
+1186,2025-05-13,Standup Comedy,Two Days Before,2828.81,4.66,0,4.3
+1187,2025-05-13,Sports Events,Last Hour,3630.76,4.92,1,3.6
+1188,2025-05-13,Standup Comedy,Same Day,2134.27,3.99,1,3.5
+1189,2025-05-14,Movies,Two Days Before,424.11,6.85,0,4.2
+1190,2025-05-14,Standup Comedy,Advance Week,3167.28,7.04,1,4.8
+1191,2025-05-14,Movies,Last Hour,1380.82,6.13,0,3.9
+1192,2025-05-14,Sports Events,Last Hour,5748.85,8.3,0,3.8
+1193,2025-05-14,Movies,Two Days Before,1880.49,4.63,1,4.7
+1194,2025-05-14,Movies,Last Hour,695.91,4.07,0,4.0
+1195,2025-05-14,Movies,Same Day,2148.33,2.11,1,4.6
+1196,2025-05-14,Plays,Two Days Before,3334.82,4.52,1,3.9
+1197,2025-05-14,Movies,Two Days Before,846.42,0.6,0,4.1
+1198,2025-05-14,Workshops,Advance Week,3294.75,4.53,1,4.5
+1199,2025-05-14,Concerts,Advance Week,2111.79,0.9,0,4.6
+1200,2025-05-14,Concerts,Same Day,1793.13,7.27,0,3.7
+1201,2025-05-14,Workshops,Two Days Before,867.58,5.46,0,4.3
+1202,2025-05-14,Standup Comedy,Same Day,2749.43,5.6,0,4.1
+1203,2025-05-14,Movies,Last Hour,1389.35,6.43,0,3.2
+1204,2025-05-15,Sports Events,Last Hour,3787.52,7.1,0,4.2
+1205,2025-05-15,Plays,Advance Week,1237.75,7.41,1,4.0
+1206,2025-05-15,Standup Comedy,Last Hour,2688.2,4.19,0,4.6
+1207,2025-05-15,Workshops,Same Day,3581.25,9.05,1,3.9
+1208,2025-05-15,Movies,Two Days Before,2671.36,2.38,0,3.4
+1209,2025-05-15,Workshops,Same Day,3915.35,7.84,1,4.8
+1210,2025-05-15,Movies,Advance Week,2306.36,4.76,0,5.0
+1211,2025-05-15,Standup Comedy,Same Day,2791.83,3.5,0,4.5
+1212,2025-05-15,Concerts,Two Days Before,1526.26,4.68,0,3.1
+1213,2025-05-15,Plays,Last Hour,2376.28,4.87,1,4.1
+1214,2025-05-15,Concerts,Two Days Before,2118.83,7.06,1,4.5
+1215,2025-05-15,Sports Events,Same Day,4247.97,6.62,1,4.8
+1216,2025-05-15,Movies,Same Day,2730.05,8.37,1,3.9
+1217,2025-05-15,Concerts,Two Days Before,2264.85,3.01,0,3.6
+1218,2025-05-16,Plays,Two Days Before,2986.82,4.15,1,4.5
+1219,2025-05-16,Movies,Same Day,2713.95,4.83,0,3.9
+1220,2025-05-16,Plays,Advance Week,4588.81,6.8,0,4.9
+1221,2025-05-16,Movies,Two Days Before,2617.91,8.64,0,3.5
+1222,2025-05-16,Standup Comedy,Last Hour,2455.98,0.86,1,4.6
+1223,2025-05-16,Standup Comedy,Two Days Before,1921.66,5.73,0,3.2
+1224,2025-05-16,Plays,Last Hour,3503.17,4.4,0,3.7
+1225,2025-05-16,Sports Events,Advance Week,3086.43,4.23,1,4.0
+1226,2025-05-16,Standup Comedy,Two Days Before,2180.58,1.74,0,3.7
+1227,2025-05-16,Movies,Same Day,2570.88,3.78,1,4.1
+1228,2025-05-17,Movies,Same Day,1982.52,10.11,0,2.8
+1229,2025-05-17,Plays,Advance Week,2036.3,5.86,0,5.0
+1230,2025-05-17,Plays,Two Days Before,3671.33,7.51,1,4.5
+1231,2025-05-17,Movies,Same Day,1669.52,5.31,0,3.9
+1232,2025-05-17,Sports Events,Last Hour,4470.01,8.5,0,3.6
+1233,2025-05-17,Plays,Two Days Before,4682.32,6.35,0,2.3
+1234,2025-05-17,Movies,Last Hour,1223.26,4.08,0,3.9
+1235,2025-05-17,Workshops,Same Day,1433.92,5.29,0,3.3
+1236,2025-05-17,Standup Comedy,Two Days Before,1960.12,4.92,1,4.0
+1237,2025-05-17,Standup Comedy,Same Day,3022.84,7.21,1,4.2
+1238,2025-05-17,Sports Events,Two Days Before,4979.05,8.17,1,4.8
+1239,2025-05-18,Plays,Same Day,2551.21,6.78,1,4.6
+1240,2025-05-18,Sports Events,Advance Week,2084.85,3.54,0,3.7
+1241,2025-05-18,Concerts,Same Day,2712.07,5.47,0,2.6
+1242,2025-05-18,Standup Comedy,Last Hour,3136.7,4.96,1,3.7
+1243,2025-05-18,Standup Comedy,Last Hour,3319.94,7.72,1,4.9
+1244,2025-05-18,Plays,Advance Week,4342.06,9.46,0,4.0
+1245,2025-05-18,Movies,Advance Week,2409.81,6.49,0,2.9
+1246,2025-05-18,Movies,Same Day,1559.82,8.13,1,4.2
+1247,2025-05-19,Movies,Two Days Before,1295.55,7.87,1,3.8
+1248,2025-05-19,Plays,Last Hour,3575.94,5.98,0,4.0
+1249,2025-05-19,Movies,Last Hour,1832.63,5.43,1,3.9
+1250,2025-05-19,Movies,Last Hour,2856.66,4.44,0,3.2
+1251,2025-05-19,Concerts,Two Days Before,3766.76,2.64,0,4.4
+1252,2025-05-19,Movies,Two Days Before,3025.15,4.64,0,3.9
+1253,2025-05-19,Sports Events,Two Days Before,1241.68,1.06,0,4.2
+1254,2025-05-19,Concerts,Two Days Before,3163.76,3.41,0,3.8
+1255,2025-05-20,Sports Events,Advance Week,3143.12,7.76,1,2.9
+1256,2025-05-20,Workshops,Same Day,5748.85,6.53,0,3.6
+1257,2025-05-20,Concerts,Two Days Before,2653.47,3.01,0,4.5
+1258,2025-05-20,Movies,Advance Week,1932.23,5.68,0,4.3
+1259,2025-05-20,Concerts,Last Hour,2771.83,7.97,0,4.1
+1260,2025-05-20,Concerts,Two Days Before,2911.23,4.52,0,4.2
+1261,2025-05-20,Movies,Same Day,1892.89,8.35,1,5.0
+1262,2025-05-21,Sports Events,Last Hour,5394.15,5.67,0,3.8
+1263,2025-05-21,Movies,Last Hour,614.77,3.12,0,4.1
+1264,2025-05-21,Standup Comedy,Last Hour,3370.07,6.6,0,2.9
+1265,2025-05-21,Movies,Same Day,2690.81,4.95,1,5.0
+1266,2025-05-21,Workshops,Advance Week,4328.38,2.39,0,4.9
+1267,2025-05-21,Plays,Advance Week,3960.32,9.47,1,4.5
+1268,2025-05-21,Movies,Two Days Before,816.3,6.98,1,4.4
+1269,2025-05-21,Movies,Two Days Before,2024.0,2.65,0,4.1
+1270,2025-05-21,Sports Events,Last Hour,2818.03,3.83,0,4.8
+1271,2025-05-22,Standup Comedy,Last Hour,2287.58,5.22,0,3.5
+1272,2025-05-22,Workshops,Last Hour,4090.97,5.36,1,5.0
+1273,2025-05-22,Standup Comedy,Last Hour,2611.92,4.69,1,4.5
+1274,2025-05-22,Movies,Two Days Before,1036.79,1.88,0,3.5
+1275,2025-05-22,Standup Comedy,Advance Week,3293.83,6.88,0,3.2
+1276,2025-05-22,Standup Comedy,Last Hour,3570.74,2.12,0,4.4
+1277,2025-05-22,Standup Comedy,Advance Week,3097.73,3.2,1,3.2
+1278,2025-05-22,Concerts,Same Day,1011.14,5.96,0,3.7
+1279,2025-05-22,Movies,Same Day,1814.84,3.31,0,4.2
+1280,2025-05-22,Standup Comedy,Same Day,2054.83,1.67,0,4.9
+1281,2025-05-23,Movies,Same Day,1564.17,4.11,1,3.8
+1282,2025-05-23,Plays,Last Hour,3061.56,4.76,0,3.6
+1283,2025-05-23,Standup Comedy,Same Day,1554.09,3.57,0,2.8
+1284,2025-05-23,Standup Comedy,Same Day,3286.37,2.92,0,4.2
+1285,2025-05-23,Movies,Advance Week,2172.91,6.45,1,3.0
+1286,2025-05-24,Standup Comedy,Two Days Before,3754.65,5.34,1,4.5
+1287,2025-05-24,Workshops,Advance Week,4284.5,2.75,1,4.7
+1288,2025-05-24,Standup Comedy,Same Day,762.99,2.68,1,3.7
+1289,2025-05-24,Concerts,Advance Week,1647.41,4.58,0,3.4
+1290,2025-05-24,Concerts,Last Hour,3239.96,6.96,1,3.4
+1291,2025-05-24,Workshops,Last Hour,2588.06,6.16,1,4.7
+1292,2025-05-24,Plays,Advance Week,4620.77,7.07,1,4.2
+1293,2025-05-25,Sports Events,Advance Week,3559.42,0.6,0,3.2
+1294,2025-05-25,Standup Comedy,Two Days Before,1771.77,5.01,0,2.7
+1295,2025-05-25,Movies,Last Hour,882.39,4.29,0,4.4
+1296,2025-05-25,Workshops,Same Day,5748.85,7.31,0,4.5
+1297,2025-05-26,Concerts,Same Day,1775.99,5.14,0,4.2
+1298,2025-05-26,Sports Events,Advance Week,4585.38,8.89,1,4.1
+1299,2025-05-26,Standup Comedy,Last Hour,1362.8,8.06,1,4.2
+1300,2025-05-26,Standup Comedy,Two Days Before,2941.27,9.38,0,3.9
+1301,2025-05-26,Workshops,Same Day,2214.47,3.84,1,3.5
+1302,2025-05-26,Sports Events,Same Day,3328.46,5.71,0,3.9
+1303,2025-05-27,Movies,Advance Week,2181.24,3.93,0,3.8
+1304,2025-05-27,Plays,Advance Week,2099.05,6.46,0,3.3
+1305,2025-05-27,Standup Comedy,Same Day,2389.26,8.28,1,5.0
+1306,2025-05-27,Plays,Advance Week,3352.72,6.88,0,4.2
+1307,2025-05-27,Sports Events,Two Days Before,2636.01,4.07,0,4.5
+1308,2025-05-27,Plays,Last Hour,1655.98,8.62,0,4.7
+1309,2025-05-27,Workshops,Advance Week,4364.65,4.62,1,4.1
+1310,2025-05-27,Standup Comedy,Last Hour,2058.96,7.02,1,3.4
+1311,2025-05-28,Movies,Same Day,1231.82,3.64,0,4.1
+1312,2025-05-28,Plays,Same Day,2675.67,4.83,1,3.9
+1313,2025-05-28,Standup Comedy,Last Hour,3393.26,7.57,1,4.5
+1314,2025-05-28,Movies,Two Days Before,1387.15,1.38,0,4.2
+1315,2025-05-28,Concerts,Last Hour,3726.97,7.56,1,4.2
+1316,2025-05-28,Plays,Same Day,3375.06,5.68,0,4.4
+1317,2025-05-28,Workshops,Advance Week,3301.63,3.65,0,2.8
+1318,2025-05-28,Plays,Advance Week,1193.01,4.94,1,4.5
+1319,2025-05-28,Movies,Advance Week,54.45,2.63,0,4.0
+1320,2025-05-28,Concerts,Advance Week,1654.31,1.33,1,4.7
+1321,2025-05-29,Standup Comedy,Two Days Before,1191.92,4.53,1,3.5
+1322,2025-05-29,Plays,Advance Week,4043.99,9.4,1,4.4
+1323,2025-05-29,Workshops,Advance Week,3996.88,7.98,1,4.8
+1324,2025-05-29,Standup Comedy,Same Day,1953.95,1.05,0,2.8
+1325,2025-05-29,Workshops,Last Hour,4499.78,7.29,0,3.4
+1326,2025-05-29,Movies,Last Hour,1558.82,7.53,1,3.8
+1327,2025-05-29,Standup Comedy,Two Days Before,2370.27,3.31,0,4.5
+1328,2025-05-29,Standup Comedy,Two Days Before,2246.6,4.16,0,3.7
+1329,2025-05-30,Workshops,Two Days Before,2841.57,3.37,0,3.6
+1330,2025-05-30,Workshops,Last Hour,3586.18,5.02,0,3.4
+1331,2025-05-30,Sports Events,Last Hour,4143.61,7.28,0,3.8
+1332,2025-05-30,Standup Comedy,Same Day,2869.24,5.94,0,3.7
+1333,2025-05-30,Workshops,Advance Week,1989.4,6.55,1,4.6
+1334,2025-05-30,Movies,Same Day,1561.71,5.49,0,3.9
+1335,2025-05-30,Sports Events,Two Days Before,5452.51,5.64,1,5.0
+1336,2025-05-30,Sports Events,Advance Week,3462.78,4.59,0,3.1
+1337,2025-05-30,Sports Events,Last Hour,3116.8,5.4,0,3.7
+1338,2025-05-30,Concerts,Advance Week,1857.11,1.19,1,4.1
+1339,2025-05-30,Sports Events,Two Days Before,4996.32,6.75,1,3.7
+1340,2025-05-31,Workshops,Last Hour,3203.23,6.76,0,3.6
+1341,2025-05-31,Movies,Last Hour,2074.31,4.26,0,5.0
+1342,2025-05-31,Concerts,Last Hour,2486.34,5.21,0,4.1
+1343,2025-05-31,Sports Events,Same Day,4399.62,6.34,1,3.7
+1344,2025-05-31,Concerts,Last Hour,3474.66,10.14,1,4.6
+1345,2025-05-31,Standup Comedy,Same Day,1223.46,4.85,0,4.5
+1346,2025-05-31,Standup Comedy,Same Day,4417.95,5.06,0,4.5
+1347,2025-05-31,Movies,Advance Week,2178.5,5.25,0,3.5
+1348,2025-05-31,Standup Comedy,Advance Week,2393.83,9.36,1,4.4
+1349,2025-05-31,Movies,Advance Week,2627.35,5.9,1,4.7
+1350,2025-06-01,Plays,Same Day,2913.76,3.57,1,3.9
+1351,2025-06-01,Standup Comedy,Same Day,1625.08,1.7,0,4.5
+1352,2025-06-01,Movies,Last Hour,1700.93,5.46,1,5.0
+1353,2025-06-01,Standup Comedy,Same Day,1599.42,6.98,0,4.0
+1354,2025-06-01,Standup Comedy,Last Hour,1608.27,4.21,0,4.5
+1355,2025-06-02,Movies,Advance Week,2442.03,6.0,0,4.2
+1356,2025-06-02,Movies,Same Day,918.43,3.09,0,3.8
+1357,2025-06-02,Standup Comedy,Two Days Before,3313.95,1.6,1,4.4
+1358,2025-06-02,Plays,Advance Week,1952.4,0.86,0,3.9
+1359,2025-06-02,Concerts,Advance Week,4413.78,6.85,1,3.2
+1360,2025-06-02,Concerts,Advance Week,3506.5,5.86,0,3.4
+1361,2025-06-02,Standup Comedy,Same Day,3327.39,3.58,0,3.2
+1362,2025-06-02,Movies,Two Days Before,327.07,2.71,1,4.2
+1363,2025-06-02,Movies,Last Hour,1670.63,5.43,0,4.0
+1364,2025-06-02,Standup Comedy,Same Day,1920.52,2.44,0,3.6
+1365,2025-06-02,Movies,Last Hour,1936.34,3.59,0,4.2
+1366,2025-06-03,Concerts,Advance Week,2899.35,4.32,1,3.9
+1367,2025-06-03,Standup Comedy,Same Day,2565.74,4.58,0,2.8
+1368,2025-06-03,Sports Events,Two Days Before,4626.97,7.49,0,3.5
+1369,2025-06-03,Sports Events,Two Days Before,4910.13,11.0,0,3.2
+1370,2025-06-03,Sports Events,Two Days Before,3594.21,4.76,1,4.6
+1371,2025-06-03,Movies,Advance Week,1842.34,4.66,1,4.8
+1372,2025-06-03,Sports Events,Last Hour,3416.13,6.61,0,4.4
+1373,2025-06-04,Sports Events,Same Day,5748.85,4.19,0,3.0
+1374,2025-06-04,Movies,Two Days Before,2130.76,5.95,0,5.0
+1375,2025-06-04,Plays,Last Hour,2216.29,6.15,0,3.2
+1376,2025-06-04,Plays,Two Days Before,4072.03,5.83,0,4.2
+1377,2025-06-05,Plays,Last Hour,4750.46,9.72,1,3.8
+1378,2025-06-05,Concerts,Same Day,1358.69,4.98,1,3.9
+1379,2025-06-05,Plays,Same Day,3340.29,10.71,0,3.8
+1380,2025-06-05,Workshops,Two Days Before,3331.2,5.47,0,2.8
+1381,2025-06-05,Standup Comedy,Last Hour,741.46,2.99,1,5.0
+1382,2025-06-05,Concerts,Two Days Before,2693.6,4.94,0,3.3
+1383,2025-06-05,Movies,Same Day,1196.98,6.57,0,2.8
+1384,2025-06-05,Sports Events,Last Hour,3351.16,8.48,1,4.1
+1385,2025-06-05,Sports Events,Two Days Before,1304.55,5.56,0,2.7
+1386,2025-06-05,Plays,Two Days Before,1804.64,4.58,0,3.0
+1387,2025-06-05,Plays,Last Hour,2949.4,8.57,0,4.5
+1388,2025-06-05,Concerts,Last Hour,2118.09,7.22,0,4.3
+1389,2025-06-06,Movies,Same Day,1876.1,4.87,0,3.8
+1390,2025-06-06,Sports Events,Advance Week,4707.12,7.36,1,3.4
+1391,2025-06-06,Movies,Advance Week,1618.68,3.31,0,2.8
+1392,2025-06-06,Movies,Last Hour,1404.09,6.92,0,4.2
+1393,2025-06-06,Workshops,Same Day,4059.84,7.63,0,3.8
+1394,2025-06-06,Sports Events,Advance Week,5066.07,5.06,1,4.4
+1395,2025-06-06,Concerts,Same Day,1613.37,4.76,0,4.4
+1396,2025-06-06,Plays,Same Day,1651.28,8.05,0,3.7
+1397,2025-06-06,Concerts,Two Days Before,3604.92,4.22,1,4.0
+1398,2025-06-06,Standup Comedy,Advance Week,1792.68,1.81,0,3.0
+1399,2025-06-06,Concerts,Advance Week,3952.94,5.92,1,3.8
+1400,2025-06-07,Movies,Two Days Before,874.64,5.59,1,5.0
+1401,2025-06-07,Plays,Advance Week,2678.24,7.0,0,3.8
+1402,2025-06-07,Concerts,Advance Week,4195.68,9.3,1,3.5
+1403,2025-06-07,Plays,Same Day,4409.62,4.8,0,4.2
+1404,2025-06-07,Plays,Same Day,4377.54,4.02,1,4.4
+1405,2025-06-07,Movies,Two Days Before,2218.03,3.11,0,3.6
+1406,2025-06-07,Workshops,Same Day,3637.37,6.38,0,5.0
+1407,2025-06-07,Plays,Same Day,3032.04,8.42,1,3.3
+1408,2025-06-07,Movies,Same Day,1911.85,5.83,0,4.1
+1409,2025-06-07,Concerts,Advance Week,1366.05,4.57,0,3.5
+1410,2025-06-08,Movies,Same Day,1945.57,6.22,0,4.3
+1411,2025-06-08,Concerts,Last Hour,2890.24,7.8,0,4.1
+1412,2025-06-08,Workshops,Same Day,578.23,6.59,0,3.6
+1413,2025-06-08,Concerts,Two Days Before,2021.42,5.89,1,4.2
+1414,2025-06-08,Plays,Advance Week,4160.28,6.17,1,3.4
+1415,2025-06-09,Standup Comedy,Last Hour,3171.14,10.65,1,4.0
+1416,2025-06-09,Standup Comedy,Advance Week,3321.0,6.39,1,5.0
+1417,2025-06-09,Sports Events,Two Days Before,2359.58,3.88,1,3.7
+1418,2025-06-09,Workshops,Last Hour,5748.85,6.57,0,3.7
+1419,2025-06-09,Workshops,Last Hour,3725.95,7.01,1,3.2
+1420,2025-06-09,Standup Comedy,Same Day,2934.22,5.2,1,4.0
+1421,2025-06-09,Movies,Same Day,2223.39,4.66,1,4.4
+1422,2025-06-09,Sports Events,Advance Week,4315.01,8.91,1,5.0
+1423,2025-06-10,Movies,Two Days Before,2432.01,5.2,0,4.7
+1424,2025-06-10,Concerts,Advance Week,227.71,3.75,0,3.8
+1425,2025-06-10,Sports Events,Two Days Before,3063.61,6.1,0,4.1
+1426,2025-06-10,Movies,Advance Week,2936.52,11.0,0,3.8
+1427,2025-06-10,Workshops,Two Days Before,3322.36,7.17,0,3.6
+1428,2025-06-10,Concerts,Advance Week,2108.71,8.7,1,3.4
+1429,2025-06-11,Movies,Two Days Before,929.16,1.8,1,4.9
+1430,2025-06-11,Concerts,Same Day,1471.05,3.06,1,4.2
+1431,2025-06-11,Sports Events,Same Day,3029.43,7.77,0,4.1
+1432,2025-06-11,Concerts,Last Hour,3992.97,7.6,1,4.1
+1433,2025-06-11,Movies,Same Day,584.91,6.33,1,3.8
+1434,2025-06-11,Standup Comedy,Two Days Before,3258.36,6.58,1,5.0
+1435,2025-06-12,Standup Comedy,Same Day,2537.91,0.6,1,4.0
+1436,2025-06-12,Concerts,Last Hour,4665.47,7.93,1,5.0
+1437,2025-06-12,Sports Events,Advance Week,4759.5,8.28,1,5.0
+1438,2025-06-12,Sports Events,Advance Week,5748.85,8.19,0,3.7
+1439,2025-06-12,Sports Events,Two Days Before,2096.03,6.29,0,3.7
+1440,2025-06-12,Movies,Advance Week,2146.75,4.74,1,4.0
+1441,2025-06-12,Sports Events,Two Days Before,4431.25,3.92,1,4.7
+1442,2025-06-12,Sports Events,Same Day,4035.63,5.61,1,3.2
+1443,2025-06-13,Standup Comedy,Same Day,1559.59,3.71,1,4.3
+1444,2025-06-13,Workshops,Two Days Before,4883.87,2.83,0,5.0
+1445,2025-06-13,Sports Events,Advance Week,4975.34,9.92,0,3.7
+1446,2025-06-13,Movies,Advance Week,1728.93,5.22,1,3.4
+1447,2025-06-13,Movies,Same Day,1679.66,5.66,1,4.0
+1448,2025-06-13,Movies,Same Day,2156.73,2.84,0,4.5
+1449,2025-06-13,Plays,Same Day,4120.75,5.37,1,3.3
+1450,2025-06-13,Standup Comedy,Same Day,2975.73,5.07,0,4.7
+1451,2025-06-14,Standup Comedy,Last Hour,3684.87,6.47,0,3.2
+1452,2025-06-14,Concerts,Last Hour,2976.21,2.3,0,2.9
+1453,2025-06-14,Movies,Same Day,1874.61,3.75,1,3.8
+1454,2025-06-14,Plays,Last Hour,3025.67,2.98,0,4.3
+1455,2025-06-14,Movies,Same Day,3002.8,4.0,0,5.0
+1456,2025-06-14,Concerts,Two Days Before,3961.99,7.21,1,3.2
+1457,2025-06-14,Workshops,Two Days Before,4625.81,8.94,0,3.2
+1458,2025-06-14,Sports Events,Same Day,5011.57,2.46,0,3.2
+1459,2025-06-14,Plays,Same Day,2402.14,3.62,0,3.3
+1460,2025-06-15,Plays,Same Day,2762.94,8.49,1,4.7
+1461,2025-06-15,Sports Events,Same Day,3548.96,10.62,0,4.8
+1462,2025-06-15,Movies,Two Days Before,1716.33,5.5,0,3.6
+1463,2025-06-15,Workshops,Two Days Before,4738.53,5.59,0,3.5
+1464,2025-06-15,Sports Events,Same Day,2641.89,6.89,0,3.4
+1465,2025-06-15,Movies,Same Day,1416.5,6.11,0,4.1
+1466,2025-06-15,Sports Events,Advance Week,1930.96,5.05,1,3.8
+1467,2025-06-15,Standup Comedy,Last Hour,1721.22,5.77,1,4.5
+1468,2025-06-15,Movies,Same Day,886.4,0.6,0,3.3
+1469,2025-06-15,Standup Comedy,Same Day,2471.98,2.75,0,2.5
+1470,2025-06-15,Standup Comedy,Same Day,1334.27,1.62,0,4.3
+1471,2025-06-15,Standup Comedy,Same Day,1313.11,4.82,0,3.2
+1472,2025-06-15,Sports Events,Two Days Before,2303.73,5.85,1,3.1
+1473,2025-06-15,Sports Events,Two Days Before,3367.82,7.08,1,4.5
+1474,2025-06-16,Workshops,Last Hour,2063.21,6.27,1,4.8
+1475,2025-06-16,Concerts,Two Days Before,1938.2,4.33,0,3.8
+1476,2025-06-16,Plays,Advance Week,2462.68,5.44,0,3.4
+1477,2025-06-16,Sports Events,Same Day,4063.19,7.54,0,5.0
+1478,2025-06-16,Concerts,Two Days Before,1869.3,5.39,0,3.8
+1479,2025-06-16,Standup Comedy,Last Hour,1191.12,4.55,1,4.1
+1480,2025-06-16,Workshops,Last Hour,1922.75,5.22,1,3.7
+1481,2025-06-16,Plays,Advance Week,2289.58,4.37,1,4.3
+1482,2025-06-17,Workshops,Advance Week,2331.91,2.98,0,4.2
+1483,2025-06-17,Sports Events,Same Day,2701.41,9.99,0,4.3
+1484,2025-06-17,Standup Comedy,Advance Week,2645.15,6.76,0,5.0
+1485,2025-06-17,Sports Events,Same Day,4678.5,2.24,1,4.6
+1486,2025-06-17,Workshops,Same Day,3112.23,3.63,0,5.0
+1487,2025-06-17,Sports Events,Advance Week,5019.91,3.95,0,3.8
+1488,2025-06-17,Concerts,Advance Week,3523.15,4.43,1,3.1
+1489,2025-06-17,Concerts,Two Days Before,3420.63,5.35,0,3.8
+1490,2025-06-17,Workshops,Same Day,5748.85,7.2,1,5.0
+1491,2025-06-17,Movies,Last Hour,2508.14,3.49,0,3.9
+1492,2025-06-18,Concerts,Two Days Before,3572.21,7.58,1,4.5
+1493,2025-06-18,Plays,Advance Week,3748.72,3.83,1,3.9
+1494,2025-06-18,Movies,Advance Week,1957.12,5.69,0,4.6
+1495,2025-06-18,Workshops,Last Hour,4029.99,3.78,0,4.6
+1496,2025-06-18,Concerts,Advance Week,2172.75,3.17,1,4.2
+1497,2025-06-18,Plays,Same Day,228.5,2.13,0,4.6
+1498,2025-06-18,Workshops,Two Days Before,3607.46,5.47,0,4.9
+1499,2025-06-18,Plays,Same Day,4574.38,7.56,0,4.2
+1500,2025-06-19,Movies,Last Hour,474.34,1.1,1,4.4
+1501,2025-06-19,Concerts,Same Day,1470.49,7.35,1,4.3
+1502,2025-06-19,Concerts,Two Days Before,2478.83,8.35,1,4.8
+1503,2025-06-19,Movies,Advance Week,1569.91,6.76,1,4.8
+1504,2025-06-19,Plays,Last Hour,4362.51,7.81,1,3.5
+1505,2025-06-19,Movies,Two Days Before,2383.97,5.33,1,3.3
+1506,2025-06-19,Sports Events,Advance Week,4306.48,5.67,1,5.0
+1507,2025-06-19,Workshops,Last Hour,4354.15,5.65,0,3.8
+1508,2025-06-19,Plays,Two Days Before,3672.51,6.34,1,3.8
+1509,2025-06-19,Plays,Two Days Before,3555.49,5.76,1,3.8
+1510,2025-06-19,Sports Events,Same Day,2172.06,7.61,1,3.7
+1511,2025-06-20,Sports Events,Same Day,3575.92,7.27,0,3.4
+1512,2025-06-20,Standup Comedy,Same Day,2336.11,4.56,0,3.8
+1513,2025-06-20,Plays,Advance Week,5232.44,7.87,1,3.1
+1514,2025-06-20,Sports Events,Last Hour,3593.92,6.18,0,3.8
+1515,2025-06-20,Movies,Same Day,2238.0,4.04,1,3.8
+1516,2025-06-20,Sports Events,Advance Week,386.33,4.89,1,4.2
+1517,2025-06-20,Plays,Advance Week,2968.81,4.66,0,3.6
+1518,2025-06-20,Workshops,Advance Week,3415.78,3.5,1,3.4
+1519,2025-06-20,Movies,Advance Week,2336.99,6.3,1,4.1
+1520,2025-06-21,Movies,Two Days Before,3438.04,5.75,0,2.7
+1521,2025-06-21,Movies,Two Days Before,679.72,3.23,0,3.4
+1522,2025-06-21,Sports Events,Two Days Before,3345.8,5.26,0,4.7
+1523,2025-06-21,Concerts,Advance Week,1771.54,5.63,0,3.2
+1524,2025-06-21,Standup Comedy,Two Days Before,2596.03,7.48,0,3.6
+1525,2025-06-21,Movies,Same Day,2555.53,0.6,1,3.8
+1526,2025-06-21,Sports Events,Last Hour,3582.78,9.87,1,4.4
+1527,2025-06-21,Movies,Advance Week,1357.12,2.74,1,5.0
+1528,2025-06-21,Movies,Advance Week,1808.37,6.27,1,4.8
+1529,2025-06-22,Standup Comedy,Two Days Before,1787.44,6.09,0,4.5
+1530,2025-06-22,Workshops,Advance Week,3285.34,5.85,1,3.9
+1531,2025-06-22,Plays,Advance Week,560.84,7.42,0,4.1
+1532,2025-06-22,Standup Comedy,Same Day,2706.27,4.66,1,3.1
+1533,2025-06-22,Concerts,Advance Week,1906.24,3.29,0,4.2
+1534,2025-06-23,Plays,Advance Week,1804.33,6.7,0,3.9
+1535,2025-06-23,Standup Comedy,Two Days Before,2309.35,6.63,0,3.6
+1536,2025-06-23,Workshops,Last Hour,3893.98,5.75,1,4.9
+1537,2025-06-23,Movies,Advance Week,2402.8,2.55,1,4.7
+1538,2025-06-23,Plays,Advance Week,3324.02,5.36,0,3.9
+1539,2025-06-23,Workshops,Same Day,3365.17,3.28,0,4.9
+1540,2025-06-24,Workshops,Two Days Before,3813.17,5.41,0,4.2
+1541,2025-06-24,Plays,Two Days Before,3007.2,3.25,1,4.1
+1542,2025-06-24,Plays,Same Day,4389.12,4.65,1,4.0
+1543,2025-06-24,Workshops,Advance Week,5002.18,3.45,0,4.4
+1544,2025-06-24,Movies,Advance Week,2334.52,4.63,0,4.2
+1545,2025-06-24,Standup Comedy,Same Day,3631.51,9.91,1,4.9
+1546,2025-06-24,Movies,Two Days Before,1816.82,6.38,0,4.2
+1547,2025-06-24,Plays,Last Hour,2368.57,6.31,1,3.8
+1548,2025-06-24,Standup Comedy,Last Hour,982.9,3.78,0,3.2
+1549,2025-06-24,Sports Events,Last Hour,1904.9,6.9,0,4.6
+1550,2025-06-25,Movies,Same Day,1374.71,8.01,0,4.7
+1551,2025-06-25,Movies,Last Hour,2030.33,6.04,0,4.2
+1552,2025-06-25,Concerts,Two Days Before,2437.68,3.33,1,3.9
+1553,2025-06-25,Plays,Same Day,3817.65,7.09,1,4.8
+1554,2025-06-25,Concerts,Last Hour,2061.1,2.95,1,4.1
+1555,2025-06-25,Sports Events,Last Hour,3038.26,5.51,0,3.3
+1556,2025-06-25,Concerts,Two Days Before,3112.84,4.25,1,3.6
+1557,2025-06-26,Standup Comedy,Same Day,3471.5,7.14,1,5.0
+1558,2025-06-26,Plays,Same Day,4013.9,3.0,0,4.7
+1559,2025-06-26,Movies,Last Hour,1266.55,6.04,1,3.9
+1560,2025-06-26,Movies,Last Hour,1512.46,2.86,1,4.9
+1561,2025-06-26,Standup Comedy,Two Days Before,1220.46,8.14,1,4.0
+1562,2025-06-26,Movies,Same Day,977.0,5.76,0,3.8
+1563,2025-06-26,Workshops,Last Hour,5748.85,10.71,1,3.6
+1564,2025-06-26,Standup Comedy,Last Hour,3053.5,5.47,0,3.7
+1565,2025-06-27,Sports Events,Two Days Before,1211.71,3.75,0,4.3
+1566,2025-06-27,Sports Events,Advance Week,3125.21,8.22,0,4.9
+1567,2025-06-27,Concerts,Same Day,1741.1,7.01,0,4.9
+1568,2025-06-27,Movies,Two Days Before,2581.8,8.21,1,4.0
+1569,2025-06-27,Workshops,Same Day,3457.09,5.85,1,4.0
+1570,2025-06-27,Standup Comedy,Two Days Before,2216.9,8.26,1,3.2
+1571,2025-06-27,Plays,Same Day,2997.45,3.48,0,3.5
+1572,2025-06-27,Standup Comedy,Two Days Before,2997.54,5.22,1,4.1
+1573,2025-06-27,Concerts,Last Hour,1020.32,3.05,1,4.6
+1574,2025-06-27,Sports Events,Same Day,3982.83,2.45,1,4.0
+1575,2025-06-27,Plays,Two Days Before,2684.04,7.75,0,5.0
+1576,2025-06-27,Concerts,Last Hour,3595.69,5.26,1,3.7
+1577,2025-06-28,Concerts,Two Days Before,2858.46,4.51,0,3.7
+1578,2025-06-28,Sports Events,Two Days Before,2007.02,2.08,0,4.7
+1579,2025-06-28,Movies,Advance Week,1033.25,4.62,0,3.4
+1580,2025-06-28,Concerts,Same Day,2620.08,4.83,1,3.8
+1581,2025-06-28,Sports Events,Advance Week,2939.04,5.78,0,4.0
+1582,2025-06-28,Movies,Two Days Before,2723.74,7.55,1,3.7
+1583,2025-06-28,Sports Events,Same Day,2665.88,1.86,0,4.7
+1584,2025-06-28,Plays,Same Day,3126.02,5.91,0,2.9
+1585,2025-06-28,Standup Comedy,Same Day,3465.35,4.08,0,4.9
+1586,2025-06-29,Concerts,Last Hour,497.48,2.82,0,3.8
+1587,2025-06-29,Concerts,Last Hour,3164.27,5.45,0,4.5
+1588,2025-06-29,Concerts,Last Hour,1926.74,3.32,1,4.1
+1589,2025-06-29,Standup Comedy,Advance Week,1978.85,0.6,0,4.1
+1590,2025-06-29,Workshops,Same Day,3509.2,5.22,0,3.6
+1591,2025-06-29,Plays,Two Days Before,827.5,7.7,0,4.5
+1592,2025-06-30,Concerts,Last Hour,3176.5,7.62,1,3.8
+1593,2025-06-30,Movies,Same Day,1794.19,4.3,0,3.8
+1594,2025-06-30,Workshops,Last Hour,5748.85,10.17,1,4.0
+1595,2025-06-30,Sports Events,Two Days Before,2729.88,5.47,1,4.0
+1596,2025-06-30,Plays,Two Days Before,4667.87,5.87,1,3.8
+1597,2025-06-30,Movies,Two Days Before,1930.68,6.04,1,5.0
+1598,2025-06-30,Movies,Last Hour,1626.14,7.94,1,3.7
+1599,2025-06-30,Sports Events,Two Days Before,5748.85,8.0,0,3.6
+1600,2025-07-01,Movies,Same Day,2282.69,4.75,1,3.7
+1601,2025-07-01,Standup Comedy,Same Day,2372.5,5.24,1,3.8
+1602,2025-07-01,Plays,Two Days Before,2752.69,6.94,0,3.7
+1603,2025-07-01,Standup Comedy,Same Day,2482.98,2.49,1,4.3
+1604,2025-07-01,Plays,Advance Week,876.36,1.92,0,4.4
+1605,2025-07-01,Concerts,Advance Week,2671.75,6.24,1,5.0
+1606,2025-07-01,Sports Events,Last Hour,4933.69,5.45,1,3.7
+1607,2025-07-01,Plays,Advance Week,3807.53,5.89,1,4.1
+1608,2025-07-01,Movies,Same Day,1581.2,7.26,0,3.7
+1609,2025-07-01,Concerts,Last Hour,499.03,3.89,1,4.9
+1610,2025-07-01,Standup Comedy,Two Days Before,2452.58,5.3,1,3.9
+1611,2025-07-01,Concerts,Same Day,3518.5,5.88,1,3.8
+1612,2025-07-01,Sports Events,Advance Week,1595.37,7.59,1,4.0
+1613,2025-07-01,Standup Comedy,Two Days Before,3437.82,5.28,1,3.6
+1614,2025-07-01,Movies,Last Hour,1806.68,5.32,0,3.7
+1615,2025-07-01,Sports Events,Advance Week,4352.87,6.91,0,5.0
+1616,2025-07-01,Standup Comedy,Same Day,2223.82,6.08,0,3.9
+1617,2025-07-01,Standup Comedy,Two Days Before,2986.71,4.58,0,3.9
+1618,2025-07-02,Plays,Same Day,2869.66,6.67,1,3.2
+1619,2025-07-02,Workshops,Same Day,2481.66,6.69,1,4.2
+1620,2025-07-02,Movies,Advance Week,1985.79,5.66,0,5.0
+1621,2025-07-02,Movies,Same Day,3196.43,5.77,0,3.5
+1622,2025-07-02,Plays,Two Days Before,2669.71,3.88,0,4.2
+1623,2025-07-02,Movies,Last Hour,2628.68,5.12,0,3.4
+1624,2025-07-02,Workshops,Same Day,5128.14,5.84,1,4.7
+1625,2025-07-02,Plays,Advance Week,2199.0,2.87,0,4.0
+1626,2025-07-02,Standup Comedy,Same Day,1754.61,0.93,1,4.0
+1627,2025-07-02,Concerts,Two Days Before,1632.25,2.54,1,5.0
+1628,2025-07-03,Movies,Last Hour,1117.01,4.7,0,4.1
+1629,2025-07-03,Standup Comedy,Last Hour,2242.44,8.07,0,4.8
+1630,2025-07-03,Plays,Last Hour,1840.97,5.01,0,4.1
+1631,2025-07-03,Movies,Last Hour,1788.53,1.01,0,4.9
+1632,2025-07-03,Standup Comedy,Last Hour,1293.22,4.38,0,4.5
+1633,2025-07-03,Standup Comedy,Last Hour,2589.12,6.29,0,3.8
+1634,2025-07-03,Sports Events,Same Day,3600.55,3.32,1,4.3
+1635,2025-07-03,Workshops,Two Days Before,3806.3,7.83,1,4.9
+1636,2025-07-03,Sports Events,Last Hour,3497.89,6.91,0,3.1
+1637,2025-07-04,Sports Events,Two Days Before,4136.91,6.18,0,3.6
+1638,2025-07-04,Standup Comedy,Two Days Before,1166.3,0.6,1,3.7
+1639,2025-07-04,Workshops,Advance Week,5405.53,9.84,0,2.3
+1640,2025-07-04,Plays,Advance Week,4382.02,5.03,0,2.9
+1641,2025-07-04,Standup Comedy,Two Days Before,2171.44,11.0,1,3.3
+1642,2025-07-04,Movies,Advance Week,1503.13,2.18,0,4.2
+1643,2025-07-04,Movies,Advance Week,1149.8,0.95,0,4.2
+1644,2025-07-04,Workshops,Two Days Before,1229.22,3.06,0,3.5
+1645,2025-07-04,Sports Events,Same Day,4912.73,8.25,1,4.6
+1646,2025-07-04,Movies,Two Days Before,2427.84,2.64,0,4.3
+1647,2025-07-05,Movies,Last Hour,574.77,2.99,0,2.8
+1648,2025-07-05,Standup Comedy,Advance Week,2308.49,2.88,0,4.7
+1649,2025-07-05,Concerts,Two Days Before,1959.7,4.94,0,3.5
+1650,2025-07-05,Movies,Same Day,932.24,5.57,0,2.5
+1651,2025-07-05,Workshops,Last Hour,5532.67,6.22,1,3.9
+1652,2025-07-05,Standup Comedy,Last Hour,2543.96,5.07,0,4.1
+1653,2025-07-05,Standup Comedy,Last Hour,2510.33,5.04,0,3.2
+1654,2025-07-05,Sports Events,Two Days Before,5057.47,10.8,0,4.1
+1655,2025-07-05,Movies,Last Hour,2136.65,4.55,0,3.7
+1656,2025-07-05,Workshops,Same Day,3184.16,4.05,1,4.2
+1657,2025-07-06,Standup Comedy,Same Day,2062.7,5.25,1,3.3
+1658,2025-07-06,Workshops,Last Hour,4100.49,7.83,1,3.2
+1659,2025-07-06,Concerts,Advance Week,3461.16,5.02,0,4.3
+1660,2025-07-06,Concerts,Advance Week,4613.6,8.6,1,4.1
+1661,2025-07-06,Plays,Advance Week,1779.91,6.76,0,4.5
+1662,2025-07-06,Concerts,Two Days Before,3805.68,6.64,0,3.3
+1663,2025-07-06,Movies,Same Day,1857.45,3.61,0,4.2
+1664,2025-07-06,Movies,Same Day,2311.13,4.89,1,4.4
+1665,2025-07-07,Movies,Same Day,1937.44,1.74,1,3.5
+1666,2025-07-07,Concerts,Last Hour,3280.46,1.73,0,3.8
+1667,2025-07-07,Movies,Last Hour,2417.04,5.57,1,3.3
+1668,2025-07-07,Workshops,Same Day,2698.15,7.49,1,4.8
+1669,2025-07-07,Concerts,Last Hour,2502.86,4.71,0,3.8
+1670,2025-07-07,Workshops,Last Hour,4262.79,7.6,1,3.4
+1671,2025-07-07,Movies,Advance Week,957.24,4.3,1,3.4
+1672,2025-07-07,Workshops,Same Day,4013.88,6.93,1,4.0
+1673,2025-07-08,Sports Events,Last Hour,4947.74,6.42,0,4.4
+1674,2025-07-08,Standup Comedy,Two Days Before,3321.71,7.08,1,4.5
+1675,2025-07-08,Workshops,Advance Week,4781.66,7.16,1,3.9
+1676,2025-07-08,Concerts,Last Hour,3653.1,9.95,1,4.7
+1677,2025-07-08,Plays,Two Days Before,2314.37,2.96,0,3.9
+1678,2025-07-08,Workshops,Last Hour,3023.56,7.85,1,2.9
+1679,2025-07-08,Workshops,Two Days Before,5748.85,7.18,0,3.9
+1680,2025-07-08,Concerts,Last Hour,1933.19,2.94,0,3.1
+1681,2025-07-08,Movies,Same Day,1563.7,8.03,0,4.3
+1682,2025-07-08,Movies,Two Days Before,2163.33,5.0,1,3.3
+1683,2025-07-08,Plays,Last Hour,3871.81,4.36,0,4.7
+1684,2025-07-08,Standup Comedy,Last Hour,1463.87,6.64,0,2.7
+1685,2025-07-08,Concerts,Last Hour,3156.21,8.94,1,3.3
+1686,2025-07-08,Plays,Last Hour,3098.08,11.0,1,5.0
+1687,2025-07-08,Plays,Two Days Before,4440.31,6.81,1,4.6
+1688,2025-07-09,Movies,Same Day,1626.03,4.66,0,2.8
+1689,2025-07-09,Plays,Last Hour,3485.23,4.78,0,5.0
+1690,2025-07-09,Standup Comedy,Same Day,3537.97,8.9,0,2.9
+1691,2025-07-09,Workshops,Same Day,2220.52,5.27,1,2.3
+1692,2025-07-09,Sports Events,Advance Week,4370.63,9.81,1,4.5
+1693,2025-07-09,Movies,Same Day,2203.48,3.7,1,3.3
+1694,2025-07-09,Concerts,Advance Week,1725.89,6.48,0,4.8
+1695,2025-07-09,Movies,Same Day,548.65,4.46,0,2.8
+1696,2025-07-09,Sports Events,Two Days Before,2606.44,7.1,0,4.5
+1697,2025-07-09,Concerts,Advance Week,1852.75,4.37,0,3.2
+1698,2025-07-10,Sports Events,Two Days Before,2839.56,5.51,1,3.9
+1699,2025-07-10,Sports Events,Last Hour,5299.08,6.86,1,4.7
+1700,2025-07-10,Movies,Advance Week,1971.89,3.37,1,3.6
+1701,2025-07-10,Plays,Two Days Before,1745.81,2.27,0,3.6
+1702,2025-07-10,Concerts,Same Day,2630.62,5.72,1,4.1
+1703,2025-07-10,Movies,Same Day,1459.57,7.02,0,3.3
+1704,2025-07-10,Workshops,Two Days Before,2640.43,5.3,0,4.6
+1705,2025-07-10,Sports Events,Last Hour,5748.85,6.37,1,4.4
+1706,2025-07-10,Movies,Two Days Before,1170.8,1.92,0,4.7
+1707,2025-07-10,Movies,Advance Week,2989.3,4.16,0,2.2
+1708,2025-07-10,Movies,Two Days Before,1205.82,5.85,0,4.6
+1709,2025-07-10,Sports Events,Advance Week,1499.18,3.68,0,4.8
+1710,2025-07-11,Concerts,Last Hour,1655.52,2.62,0,4.5
+1711,2025-07-11,Workshops,Advance Week,4391.95,7.91,0,3.4
+1712,2025-07-11,Plays,Last Hour,1873.71,6.12,0,3.6
+1713,2025-07-11,Workshops,Same Day,4027.22,6.14,1,3.6
+1714,2025-07-11,Movies,Last Hour,1086.79,1.59,1,4.7
+1715,2025-07-11,Standup Comedy,Last Hour,1626.48,3.36,0,5.0
+1716,2025-07-11,Movies,Advance Week,2081.85,5.69,0,4.8
+1717,2025-07-11,Workshops,Two Days Before,2562.32,6.61,0,4.1
+1718,2025-07-11,Concerts,Last Hour,2468.9,5.62,0,4.4
+1719,2025-07-12,Movies,Last Hour,2227.28,5.42,1,3.3
+1720,2025-07-12,Movies,Advance Week,2334.36,2.07,1,5.0
+1721,2025-07-12,Plays,Two Days Before,2785.84,6.04,1,5.0
+1722,2025-07-12,Plays,Advance Week,3072.63,4.88,0,5.0
+1723,2025-07-12,Standup Comedy,Two Days Before,2836.23,5.09,0,3.7
+1724,2025-07-12,Plays,Two Days Before,2626.2,5.16,0,4.1
+1725,2025-07-13,Movies,Last Hour,458.27,5.01,1,3.9
+1726,2025-07-13,Sports Events,Advance Week,3353.76,6.38,0,4.2
+1727,2025-07-13,Concerts,Last Hour,2942.78,7.54,1,4.2
+1728,2025-07-13,Workshops,Advance Week,3007.0,2.48,0,2.9
+1729,2025-07-13,Standup Comedy,Same Day,2983.01,7.04,0,3.8
+1730,2025-07-13,Plays,Same Day,3321.61,7.01,0,3.4
+1731,2025-07-13,Concerts,Advance Week,2211.26,3.63,0,4.3
+1732,2025-07-13,Movies,Last Hour,1947.6,5.36,1,4.9
+1733,2025-07-13,Movies,Two Days Before,379.07,0.6,0,5.0
+1734,2025-07-13,Concerts,Two Days Before,3700.17,2.29,1,3.6
+1735,2025-07-14,Standup Comedy,Two Days Before,3740.43,5.56,1,4.5
+1736,2025-07-14,Workshops,Advance Week,3220.5,4.49,1,5.0
+1737,2025-07-14,Sports Events,Same Day,4644.48,5.13,0,3.7
+1738,2025-07-14,Workshops,Advance Week,3676.57,7.12,0,3.2
+1739,2025-07-14,Sports Events,Last Hour,5748.85,8.75,1,4.9
+1740,2025-07-14,Standup Comedy,Last Hour,2604.55,2.04,0,4.3
+1741,2025-07-14,Sports Events,Same Day,2213.16,4.44,0,4.3
+1742,2025-07-15,Workshops,Two Days Before,2919.55,5.56,0,3.6
+1743,2025-07-15,Plays,Advance Week,3174.03,7.46,1,4.9
+1744,2025-07-15,Concerts,Last Hour,1738.86,5.25,1,5.0
+1745,2025-07-15,Sports Events,Last Hour,4065.37,6.55,1,3.9
+1746,2025-07-15,Concerts,Last Hour,1033.77,3.88,0,4.2
+1747,2025-07-15,Movies,Two Days Before,768.53,6.82,0,3.5
+1748,2025-07-15,Sports Events,Advance Week,5247.9,2.83,0,3.3
+1749,2025-07-15,Movies,Same Day,2435.48,3.09,1,4.6
+1750,2025-07-15,Sports Events,Last Hour,4702.38,6.95,0,2.9
+1751,2025-07-15,Standup Comedy,Advance Week,1784.48,0.6,0,4.7
+1752,2025-07-15,Workshops,Advance Week,5175.56,5.1,1,4.3
+1753,2025-07-15,Movies,Two Days Before,1792.77,3.44,0,4.7
+1754,2025-07-15,Sports Events,Two Days Before,1032.41,4.02,0,3.9
+1755,2025-07-15,Plays,Advance Week,1477.37,3.33,1,4.4
+1756,2025-07-15,Movies,Two Days Before,2672.27,6.19,1,4.1
+1757,2025-07-15,Movies,Advance Week,2480.8,7.27,1,3.7
+1758,2025-07-15,Movies,Two Days Before,3252.17,5.55,0,3.2
+1759,2025-07-15,Movies,Same Day,2107.21,4.57,0,3.6
+1760,2025-07-15,Plays,Last Hour,2182.66,4.99,1,4.0
+1761,2025-07-16,Movies,Two Days Before,1962.56,4.88,0,4.2
+1762,2025-07-16,Standup Comedy,Same Day,3028.78,6.91,1,4.6
+1763,2025-07-16,Concerts,Advance Week,2142.11,4.36,1,3.3
+1764,2025-07-16,Workshops,Last Hour,4272.85,9.35,1,4.2
+1765,2025-07-16,Workshops,Two Days Before,5748.85,6.16,0,2.9
+1766,2025-07-16,Movies,Two Days Before,1396.07,2.29,0,3.9
+1767,2025-07-16,Plays,Two Days Before,2584.83,6.01,1,4.4
+1768,2025-07-16,Standup Comedy,Two Days Before,1889.09,1.88,0,3.6
+1769,2025-07-16,Sports Events,Advance Week,4035.33,5.48,1,3.5
+1770,2025-07-16,Movies,Two Days Before,54.45,5.98,0,3.1
+1771,2025-07-16,Movies,Same Day,2209.99,5.97,0,4.9
+1772,2025-07-16,Standup Comedy,Last Hour,3272.39,6.04,0,3.1
+1773,2025-07-16,Movies,Two Days Before,2421.45,2.17,1,3.5
+1774,2025-07-16,Workshops,Same Day,4101.13,9.25,0,5.0
+1775,2025-07-17,Workshops,Last Hour,3262.18,3.03,1,3.6
+1776,2025-07-17,Workshops,Last Hour,2007.36,3.91,0,3.9
+1777,2025-07-17,Movies,Advance Week,1374.1,3.77,1,4.1
+1778,2025-07-17,Movies,Last Hour,1138.31,3.6,1,5.0
+1779,2025-07-17,Workshops,Last Hour,482.51,0.6,0,3.8
+1780,2025-07-18,Sports Events,Last Hour,3290.08,6.83,0,4.4
+1781,2025-07-18,Movies,Advance Week,1052.15,5.39,1,5.0
+1782,2025-07-18,Standup Comedy,Last Hour,1359.16,4.11,1,4.9
+1783,2025-07-18,Movies,Two Days Before,141.81,5.7,0,2.7
+1784,2025-07-18,Plays,Two Days Before,2818.88,3.22,1,3.8
+1785,2025-07-19,Movies,Two Days Before,2061.79,2.78,1,4.1
+1786,2025-07-19,Movies,Last Hour,1607.25,3.4,0,3.8
+1787,2025-07-19,Movies,Advance Week,2296.31,1.73,0,3.3
+1788,2025-07-19,Movies,Advance Week,1696.14,6.08,1,4.7
+1789,2025-07-19,Sports Events,Last Hour,4176.86,8.31,1,4.2
+1790,2025-07-19,Movies,Two Days Before,1462.75,3.64,0,4.2
+1791,2025-07-19,Sports Events,Advance Week,5002.34,7.65,0,3.7
+1792,2025-07-20,Workshops,Last Hour,2889.24,5.07,0,3.7
+1793,2025-07-20,Sports Events,Advance Week,5748.85,9.54,1,3.7
+1794,2025-07-20,Concerts,Advance Week,2208.78,2.52,1,4.2
+1795,2025-07-20,Workshops,Advance Week,4043.17,5.43,1,4.0
+1796,2025-07-20,Workshops,Two Days Before,2208.57,5.35,1,3.9
+1797,2025-07-20,Plays,Advance Week,2452.87,6.37,0,4.3
+1798,2025-07-20,Movies,Last Hour,1969.03,5.41,0,3.9
+1799,2025-07-20,Sports Events,Advance Week,5748.85,7.34,0,4.5
+1800,2025-07-20,Workshops,Two Days Before,3849.76,6.0,0,3.6
+1801,2025-07-20,Concerts,Two Days Before,2805.07,7.64,0,4.2
+1802,2025-07-21,Standup Comedy,Advance Week,1929.08,6.94,1,3.9
+1803,2025-07-21,Plays,Last Hour,5064.09,7.61,1,4.1
+1804,2025-07-21,Standup Comedy,Two Days Before,3071.05,5.44,1,4.6
+1805,2025-07-21,Plays,Two Days Before,2781.26,4.74,0,4.5
+1806,2025-07-21,Concerts,Last Hour,3639.03,3.41,1,3.5
+1807,2025-07-21,Workshops,Two Days Before,4224.53,10.79,0,4.8
+1808,2025-07-21,Concerts,Same Day,1872.02,5.3,0,4.4
+1809,2025-07-21,Movies,Advance Week,1954.04,3.6,1,4.3
+1810,2025-07-21,Sports Events,Advance Week,4645.2,5.22,0,3.1
+1811,2025-07-21,Movies,Advance Week,2543.71,1.78,0,4.1
+1812,2025-07-21,Sports Events,Same Day,4164.58,3.07,1,4.3
+1813,2025-07-21,Plays,Two Days Before,4045.31,8.95,1,3.8
+1814,2025-07-21,Standup Comedy,Same Day,2637.21,2.55,0,3.4
+1815,2025-07-22,Movies,Last Hour,1986.08,4.05,1,4.8
+1816,2025-07-22,Concerts,Same Day,4039.82,6.66,0,3.7
+1817,2025-07-22,Movies,Two Days Before,2402.15,4.61,1,4.4
+1818,2025-07-22,Standup Comedy,Last Hour,2091.71,5.62,1,3.0
+1819,2025-07-22,Movies,Advance Week,1992.91,5.31,0,2.8
+1820,2025-07-22,Standup Comedy,Two Days Before,2567.43,5.22,1,5.0
+1821,2025-07-22,Concerts,Last Hour,2378.04,5.88,0,3.8
+1822,2025-07-22,Workshops,Two Days Before,2851.6,4.97,1,4.1
+1823,2025-07-22,Sports Events,Last Hour,5199.02,3.29,0,4.1
+1824,2025-07-22,Sports Events,Advance Week,3493.22,5.69,0,4.3
+1825,2025-07-22,Plays,Two Days Before,1722.61,6.07,1,3.8
+1826,2025-07-23,Sports Events,Same Day,4323.25,6.95,0,3.2
+1827,2025-07-23,Movies,Advance Week,2040.87,5.8,1,4.3
+1828,2025-07-23,Movies,Same Day,1544.84,2.74,0,4.8
+1829,2025-07-23,Movies,Same Day,1604.73,2.92,0,4.3
+1830,2025-07-23,Workshops,Same Day,3831.46,6.48,0,4.3
+1831,2025-07-23,Plays,Same Day,2931.34,5.12,0,4.6
+1832,2025-07-23,Workshops,Last Hour,3150.45,4.71,0,4.1
+1833,2025-07-23,Movies,Same Day,1853.28,3.01,0,4.0
+1834,2025-07-23,Plays,Last Hour,4044.27,3.44,0,3.3
+1835,2025-07-23,Concerts,Two Days Before,2714.83,4.32,0,4.8
+1836,2025-07-23,Workshops,Last Hour,3397.61,6.7,1,5.0
+1837,2025-07-23,Sports Events,Advance Week,4401.38,1.97,0,4.0
+1838,2025-07-23,Movies,Last Hour,2330.79,5.74,0,4.0
+1839,2025-07-24,Movies,Last Hour,2825.25,1.5,1,4.4
+1840,2025-07-24,Plays,Same Day,4663.97,7.31,1,4.2
+1841,2025-07-24,Sports Events,Last Hour,2618.39,7.02,0,2.6
+1842,2025-07-24,Movies,Two Days Before,1034.49,4.33,0,3.9
+1843,2025-07-24,Plays,Last Hour,2182.44,7.77,0,4.5
+1844,2025-07-24,Movies,Last Hour,1955.55,5.12,0,3.4
+1845,2025-07-24,Sports Events,Advance Week,4437.59,8.22,0,4.2
+1846,2025-07-24,Plays,Advance Week,2802.4,2.38,1,3.7
+1847,2025-07-24,Standup Comedy,Last Hour,1325.13,5.78,0,4.1
+1848,2025-07-24,Movies,Same Day,2408.79,7.39,1,4.0
+1849,2025-07-24,Sports Events,Same Day,415.37,2.5,1,3.5
+1850,2025-07-24,Movies,Last Hour,1568.06,5.2,1,4.0
+1851,2025-07-24,Sports Events,Last Hour,2664.47,1.7,0,3.4
+1852,2025-07-25,Workshops,Same Day,3370.73,4.66,0,3.7
+1853,2025-07-25,Plays,Two Days Before,1720.72,6.62,0,3.4
+1854,2025-07-25,Concerts,Two Days Before,1422.08,3.28,1,4.4
+1855,2025-07-25,Plays,Last Hour,3309.84,5.51,1,3.9
+1856,2025-07-25,Concerts,Last Hour,4608.79,5.92,0,4.3
+1857,2025-07-25,Workshops,Two Days Before,5748.85,5.69,0,3.7
+1858,2025-07-26,Sports Events,Two Days Before,5573.61,5.61,0,4.2
+1859,2025-07-26,Movies,Same Day,2962.31,4.59,0,3.3
+1860,2025-07-26,Sports Events,Same Day,4921.67,5.95,1,3.6
+1861,2025-07-26,Movies,Last Hour,2106.17,4.02,1,4.4
+1862,2025-07-26,Standup Comedy,Two Days Before,2062.49,6.77,1,4.3
+1863,2025-07-26,Sports Events,Two Days Before,1131.05,3.28,0,3.6
+1864,2025-07-26,Standup Comedy,Advance Week,2974.23,5.55,0,3.8
+1865,2025-07-26,Plays,Same Day,4992.1,8.38,0,3.6
+1866,2025-07-26,Movies,Last Hour,2258.51,4.67,0,5.0
+1867,2025-07-27,Plays,Advance Week,5250.53,5.91,1,4.0
+1868,2025-07-27,Concerts,Two Days Before,3515.99,8.46,1,4.5
+1869,2025-07-27,Movies,Advance Week,2213.27,7.42,0,4.0
+1870,2025-07-27,Movies,Same Day,691.55,6.19,0,4.6
+1871,2025-07-27,Concerts,Same Day,3191.72,4.67,0,3.9
+1872,2025-07-28,Concerts,Last Hour,3513.63,6.94,0,3.0
+1873,2025-07-28,Concerts,Last Hour,3260.57,7.98,0,3.8
+1874,2025-07-28,Concerts,Two Days Before,1300.39,5.75,1,4.8
+1875,2025-07-28,Concerts,Last Hour,2663.72,4.29,0,4.7
+1876,2025-07-28,Sports Events,Same Day,5090.46,9.72,1,3.7
+1877,2025-07-28,Movies,Advance Week,1734.84,6.74,1,3.0
+1878,2025-07-28,Movies,Same Day,877.38,5.47,0,3.1
+1879,2025-07-28,Movies,Same Day,1010.96,0.97,0,4.2
+1880,2025-07-28,Standup Comedy,Same Day,1896.28,4.15,1,5.0
+1881,2025-07-29,Plays,Same Day,4632.23,5.06,0,4.2
+1882,2025-07-29,Workshops,Same Day,3777.79,6.45,1,3.5
+1883,2025-07-29,Plays,Same Day,3753.63,6.21,0,3.1
+1884,2025-07-29,Workshops,Two Days Before,4213.37,7.77,1,4.5
+1885,2025-07-29,Plays,Two Days Before,4000.86,6.14,1,4.5
+1886,2025-07-29,Plays,Two Days Before,2628.72,5.11,0,3.1
+1887,2025-07-29,Workshops,Same Day,2511.14,4.69,1,4.5
+1888,2025-07-30,Standup Comedy,Same Day,3170.91,3.16,0,2.9
+1889,2025-07-30,Workshops,Advance Week,4343.32,5.08,1,3.8
+1890,2025-07-30,Workshops,Advance Week,3985.37,6.5,0,4.0
+1891,2025-07-30,Sports Events,Two Days Before,1624.34,3.59,0,4.2
+1892,2025-07-30,Standup Comedy,Same Day,3512.61,2.34,0,5.0
+1893,2025-07-30,Workshops,Advance Week,5672.09,8.17,0,4.0
+1894,2025-07-30,Concerts,Advance Week,1625.72,7.71,1,4.4
+1895,2025-07-30,Sports Events,Same Day,3515.28,5.18,0,4.6
+1896,2025-07-30,Movies,Advance Week,3221.57,8.66,0,4.5
+1897,2025-07-30,Plays,Same Day,4491.18,11.0,1,4.8
+1898,2025-07-30,Standup Comedy,Same Day,2066.42,6.09,0,2.9
+1899,2025-07-30,Standup Comedy,Last Hour,3203.7,5.32,1,4.0
+1900,2025-07-30,Standup Comedy,Last Hour,2515.88,7.71,1,4.7
+1901,2025-07-31,Standup Comedy,Advance Week,2823.66,6.93,0,3.4
+1902,2025-07-31,Movies,Advance Week,2008.28,3.26,0,4.8
+1903,2025-07-31,Sports Events,Same Day,4547.65,9.17,1,3.3
+1904,2025-07-31,Workshops,Two Days Before,4121.85,5.94,1,2.9
+1905,2025-08-01,Movies,Last Hour,2361.21,6.65,1,5.0
+1906,2025-08-01,Sports Events,Advance Week,2415.67,6.61,0,4.7
+1907,2025-08-01,Sports Events,Advance Week,3948.84,5.73,1,4.5
+1908,2025-08-01,Movies,Same Day,2060.12,5.0,1,3.7
+1909,2025-08-01,Standup Comedy,Two Days Before,710.1,5.96,0,4.5
+1910,2025-08-01,Plays,Same Day,2830.92,5.08,1,5.0
+1911,2025-08-01,Workshops,Same Day,4630.73,6.75,1,4.0
+1912,2025-08-01,Standup Comedy,Advance Week,2296.91,5.4,0,2.9
+1913,2025-08-01,Movies,Last Hour,2770.49,4.18,0,3.5
+1914,2025-08-01,Concerts,Last Hour,2809.63,7.15,1,4.0
+1915,2025-08-01,Sports Events,Two Days Before,3738.26,6.26,0,3.4
+1916,2025-08-01,Workshops,Advance Week,2839.94,4.72,1,3.9
+1917,2025-08-01,Plays,Two Days Before,2540.57,7.92,1,2.9
+1918,2025-08-02,Concerts,Two Days Before,2677.29,2.08,0,3.5
+1919,2025-08-02,Standup Comedy,Last Hour,2603.22,4.86,0,4.0
+1920,2025-08-02,Sports Events,Last Hour,4120.87,7.91,0,4.7
+1921,2025-08-02,Workshops,Advance Week,3004.03,7.17,1,5.0
+1922,2025-08-02,Plays,Last Hour,1966.31,4.85,0,4.3
+1923,2025-08-03,Movies,Last Hour,2113.28,5.22,0,4.0
+1924,2025-08-03,Movies,Last Hour,1589.49,4.53,0,2.0
+1925,2025-08-03,Sports Events,Same Day,4960.87,7.19,1,3.7
+1926,2025-08-03,Standup Comedy,Advance Week,2223.75,8.26,1,5.0
+1927,2025-08-03,Plays,Two Days Before,3099.0,7.77,1,4.2
+1928,2025-08-03,Workshops,Advance Week,4899.43,7.81,1,4.3
+1929,2025-08-03,Movies,Same Day,3086.78,6.07,1,3.6
+1930,2025-08-03,Concerts,Advance Week,973.64,6.68,0,2.9
+1931,2025-08-04,Workshops,Same Day,4163.52,3.93,0,2.8
+1932,2025-08-04,Standup Comedy,Same Day,2624.86,5.72,1,4.6
+1933,2025-08-04,Concerts,Two Days Before,2345.66,5.79,0,3.8
+1934,2025-08-04,Concerts,Last Hour,3184.8,3.8,0,4.1
+1935,2025-08-04,Concerts,Two Days Before,2068.85,4.55,0,4.1
+1936,2025-08-05,Concerts,Last Hour,1962.61,9.77,1,4.8
+1937,2025-08-05,Standup Comedy,Last Hour,2590.21,3.36,0,4.2
+1938,2025-08-05,Concerts,Advance Week,1296.16,4.8,1,3.7
+1939,2025-08-05,Plays,Two Days Before,3085.53,3.09,0,4.8
+1940,2025-08-05,Sports Events,Advance Week,3815.76,8.71,1,5.0
+1941,2025-08-05,Standup Comedy,Last Hour,1137.95,5.18,1,3.2
+1942,2025-08-05,Sports Events,Last Hour,3472.49,5.31,0,4.2
+1943,2025-08-05,Movies,Same Day,2082.72,4.01,1,4.3
+1944,2025-08-05,Sports Events,Last Hour,4668.42,5.88,0,4.4
+1945,2025-08-05,Movies,Two Days Before,549.77,3.5,0,4.4
+1946,2025-08-05,Workshops,Last Hour,2894.25,5.21,0,4.2
+1947,2025-08-05,Standup Comedy,Two Days Before,1451.78,4.38,0,4.5
+1948,2025-08-05,Workshops,Same Day,2879.89,8.52,1,3.1
+1949,2025-08-05,Sports Events,Last Hour,3335.72,7.07,1,3.9
+1950,2025-08-06,Sports Events,Same Day,1916.2,2.44,0,3.7
+1951,2025-08-06,Movies,Last Hour,2290.98,7.17,1,4.9
+1952,2025-08-06,Workshops,Last Hour,1987.22,8.57,1,4.8
+1953,2025-08-07,Movies,Last Hour,2176.95,6.46,0,2.7
+1954,2025-08-07,Plays,Same Day,4121.24,7.01,1,3.9
+1955,2025-08-07,Concerts,Same Day,2944.29,4.89,0,4.0
+1956,2025-08-07,Standup Comedy,Same Day,1724.46,2.88,0,3.3
+1957,2025-08-07,Plays,Two Days Before,3435.11,7.31,0,3.4
+1958,2025-08-07,Concerts,Last Hour,1415.57,2.54,1,5.0
+1959,2025-08-07,Movies,Two Days Before,2843.25,6.77,0,4.7
+1960,2025-08-07,Workshops,Advance Week,1749.06,6.21,0,4.5
+1961,2025-08-07,Sports Events,Same Day,2738.6,6.18,0,4.3
+1962,2025-08-08,Standup Comedy,Same Day,2680.51,7.36,0,3.9
+1963,2025-08-08,Standup Comedy,Two Days Before,2313.0,3.51,1,3.1
+1964,2025-08-08,Movies,Last Hour,2539.65,6.04,1,4.9
+1965,2025-08-08,Workshops,Two Days Before,2347.27,4.65,0,3.6
+1966,2025-08-08,Workshops,Same Day,3923.42,6.76,1,4.5
+1967,2025-08-08,Movies,Advance Week,2200.32,7.22,0,3.2
+1968,2025-08-08,Workshops,Last Hour,871.07,2.95,1,5.0
+1969,2025-08-08,Movies,Advance Week,2201.63,5.2,0,4.7
+1970,2025-08-08,Concerts,Advance Week,2090.66,5.67,0,4.5
+1971,2025-08-08,Concerts,Last Hour,2647.39,5.16,0,3.8
+1972,2025-08-08,Plays,Two Days Before,2799.54,5.85,0,4.9
+1973,2025-08-08,Workshops,Last Hour,4658.98,4.79,0,3.4
+1974,2025-08-08,Concerts,Advance Week,4105.0,6.97,0,3.2
+1975,2025-08-08,Movies,Advance Week,118.0,5.2,1,3.9
+1976,2025-08-08,Plays,Last Hour,4402.02,10.74,1,4.6
+1977,2025-08-08,Plays,Two Days Before,1204.12,0.67,1,3.9
+1978,2025-08-09,Workshops,Same Day,5154.19,9.46,1,3.7
+1979,2025-08-09,Movies,Two Days Before,1298.85,6.03,0,3.0
+1980,2025-08-09,Sports Events,Two Days Before,5748.85,9.46,1,3.6
+1981,2025-08-09,Workshops,Same Day,5115.04,6.88,0,3.5
+1982,2025-08-09,Movies,Two Days Before,1686.61,7.62,0,4.9
+1983,2025-08-09,Sports Events,Advance Week,5260.94,9.28,1,4.0
+1984,2025-08-09,Sports Events,Two Days Before,5748.85,5.66,0,5.0
+1985,2025-08-09,Movies,Two Days Before,1505.49,6.93,1,4.3
+1986,2025-08-10,Plays,Last Hour,3090.65,7.26,0,5.0
+1987,2025-08-10,Movies,Same Day,1333.73,1.35,1,5.0
+1988,2025-08-10,Concerts,Two Days Before,2704.37,2.76,1,3.4
+1989,2025-08-10,Workshops,Same Day,4151.88,8.4,0,4.6
+1990,2025-08-10,Workshops,Same Day,4846.83,7.76,1,3.5
+1991,2025-08-10,Movies,Last Hour,3360.01,4.3,0,4.1
+1992,2025-08-10,Sports Events,Two Days Before,770.06,6.61,0,4.2
+1993,2025-08-10,Standup Comedy,Two Days Before,3280.29,7.86,0,3.7
+1994,2025-08-10,Movies,Two Days Before,2270.76,7.25,0,3.7
+1995,2025-08-10,Sports Events,Two Days Before,3153.95,8.49,0,2.7
+1996,2025-08-10,Concerts,Same Day,1747.21,2.27,0,4.0
+1997,2025-08-11,Concerts,Same Day,2946.3,5.58,0,4.0
+1998,2025-08-11,Workshops,Two Days Before,5071.23,2.41,0,2.4
+1999,2025-08-11,Sports Events,Same Day,4616.91,8.81,1,3.8
+2000,2025-08-11,Sports Events,Two Days Before,4168.74,6.41,0,3.9
+2001,2025-08-11,Concerts,Last Hour,3703.45,6.2,0,4.0
+2002,2025-08-11,Plays,Two Days Before,5636.68,7.92,1,4.3
+2003,2025-08-11,Concerts,Two Days Before,2638.06,4.21,1,5.0
+2004,2025-08-12,Plays,Two Days Before,3795.11,6.93,0,4.8
+2005,2025-08-12,Movies,Two Days Before,1114.76,7.95,0,4.8
+2006,2025-08-12,Concerts,Same Day,1338.7,5.24,1,3.6
+2007,2025-08-12,Sports Events,Same Day,4741.53,9.19,0,4.1
+2008,2025-08-12,Workshops,Last Hour,5748.85,7.02,1,3.8
+2009,2025-08-12,Concerts,Same Day,826.85,2.95,1,4.7
+2010,2025-08-12,Workshops,Two Days Before,2061.74,5.49,1,3.6
+2011,2025-08-12,Concerts,Last Hour,2767.24,5.8,0,4.9
+2012,2025-08-12,Plays,Two Days Before,3451.69,8.04,1,4.5
+2013,2025-08-12,Standup Comedy,Last Hour,57.76,7.26,1,4.4
+2014,2025-08-12,Standup Comedy,Last Hour,1453.08,3.7,1,4.5
+2015,2025-08-13,Movies,Same Day,1841.18,4.6,0,3.8
+2016,2025-08-13,Sports Events,Two Days Before,1711.36,6.79,1,3.8
+2017,2025-08-13,Plays,Two Days Before,5176.37,6.23,1,4.0
+2018,2025-08-13,Concerts,Same Day,3206.43,5.24,0,5.0
+2019,2025-08-14,Sports Events,Last Hour,4810.43,4.9,0,5.0
+2020,2025-08-14,Plays,Two Days Before,3287.16,6.43,0,3.5
+2021,2025-08-14,Movies,Advance Week,1939.1,8.71,0,4.8
+2022,2025-08-14,Plays,Same Day,2928.65,4.13,1,5.0
+2023,2025-08-14,Workshops,Two Days Before,2123.85,6.04,1,4.1
+2024,2025-08-14,Concerts,Last Hour,4426.91,8.58,0,3.9
+2025,2025-08-14,Movies,Last Hour,2104.96,2.55,1,3.9
+2026,2025-08-15,Workshops,Last Hour,5490.54,9.63,1,2.9
+2027,2025-08-15,Sports Events,Advance Week,2461.47,3.53,1,3.9
+2028,2025-08-15,Standup Comedy,Advance Week,2642.43,2.8,0,4.9
+2029,2025-08-15,Plays,Two Days Before,1492.74,1.8,0,3.6
+2030,2025-08-15,Movies,Two Days Before,1347.47,5.99,0,3.0
+2031,2025-08-15,Movies,Last Hour,1999.99,5.51,0,3.6
+2032,2025-08-15,Movies,Last Hour,780.65,5.87,1,4.1
+2033,2025-08-15,Sports Events,Two Days Before,4138.72,4.15,0,3.7
+2034,2025-08-15,Plays,Same Day,5459.23,7.94,1,5.0
+2035,2025-08-15,Movies,Advance Week,1285.53,3.57,0,3.3
+2036,2025-08-16,Workshops,Last Hour,3294.01,5.7,0,4.3
+2037,2025-08-16,Sports Events,Two Days Before,4702.15,10.68,0,3.4
+2038,2025-08-16,Concerts,Same Day,3022.8,6.13,1,4.9
+2039,2025-08-16,Sports Events,Same Day,3368.8,3.68,1,3.3
+2040,2025-08-16,Movies,Advance Week,2554.01,6.98,1,5.0
+2041,2025-08-16,Plays,Last Hour,1170.8,2.01,0,4.2
+2042,2025-08-16,Movies,Last Hour,2168.81,6.66,1,5.0
+2043,2025-08-16,Workshops,Last Hour,5748.85,7.0,1,3.9
+2044,2025-08-16,Movies,Last Hour,2407.84,4.72,0,2.9
+2045,2025-08-16,Workshops,Advance Week,3197.06,5.56,1,4.9
+2046,2025-08-16,Sports Events,Same Day,2321.55,5.74,1,3.4
+2047,2025-08-16,Plays,Same Day,2991.54,5.15,1,4.1
+2048,2025-08-16,Concerts,Same Day,2766.02,9.16,1,3.8
+2049,2025-08-17,Concerts,Two Days Before,3473.19,6.93,0,4.3
+2050,2025-08-17,Standup Comedy,Two Days Before,1724.76,5.28,1,4.0
+2051,2025-08-17,Workshops,Last Hour,1408.41,7.43,0,4.6
+2052,2025-08-17,Workshops,Same Day,4187.37,8.29,0,3.9
+2053,2025-08-17,Concerts,Advance Week,3750.63,4.7,0,3.7
+2054,2025-08-17,Concerts,Advance Week,2340.19,7.41,0,3.5
+2055,2025-08-17,Standup Comedy,Two Days Before,1651.85,5.13,0,3.3
+2056,2025-08-17,Movies,Two Days Before,2955.56,5.77,0,4.7
+2057,2025-08-17,Sports Events,Two Days Before,3514.95,5.02,1,4.7
+2058,2025-08-17,Standup Comedy,Two Days Before,3931.86,3.61,0,2.2
+2059,2025-08-17,Plays,Last Hour,3401.58,7.65,0,2.7
+2060,2025-08-17,Plays,Same Day,939.13,4.21,1,4.1
+2061,2025-08-18,Standup Comedy,Same Day,2469.33,6.95,1,4.0
+2062,2025-08-18,Movies,Same Day,456.74,6.88,0,3.9
+2063,2025-08-18,Plays,Two Days Before,3992.35,8.2,0,3.3
+2064,2025-08-18,Plays,Two Days Before,3039.77,5.14,1,3.9
+2065,2025-08-18,Concerts,Last Hour,3652.91,7.06,1,4.4
+2066,2025-08-18,Sports Events,Last Hour,3358.05,6.49,0,2.6
+2067,2025-08-19,Standup Comedy,Same Day,3027.97,9.09,1,4.8
+2068,2025-08-19,Movies,Two Days Before,959.23,0.6,0,4.2
+2069,2025-08-19,Standup Comedy,Two Days Before,1773.32,8.0,1,4.0
+2070,2025-08-19,Workshops,Last Hour,3728.24,6.1,1,3.5
+2071,2025-08-19,Movies,Advance Week,1597.68,3.51,1,3.0
+2072,2025-08-19,Plays,Advance Week,3050.0,8.44,0,3.1
+2073,2025-08-19,Plays,Advance Week,2827.17,7.4,0,4.3
+2074,2025-08-19,Movies,Last Hour,2066.57,5.43,0,3.7
+2075,2025-08-19,Sports Events,Same Day,3743.58,4.81,0,4.3
+2076,2025-08-19,Movies,Two Days Before,1600.98,6.03,1,3.7
+2077,2025-08-19,Sports Events,Advance Week,5538.5,8.14,0,2.8
+2078,2025-08-19,Plays,Two Days Before,5097.64,10.78,1,5.0
+2079,2025-08-19,Movies,Advance Week,2411.78,6.26,0,2.8
+2080,2025-08-20,Concerts,Advance Week,4573.53,8.18,0,5.0
+2081,2025-08-20,Standup Comedy,Two Days Before,2321.49,6.13,1,4.4
+2082,2025-08-20,Sports Events,Two Days Before,3836.03,5.5,1,3.4
+2083,2025-08-20,Movies,Last Hour,1750.34,6.01,1,4.5
+2084,2025-08-20,Concerts,Last Hour,2416.62,7.72,0,3.1
+2085,2025-08-20,Plays,Same Day,3166.58,7.4,1,4.1
+2086,2025-08-20,Workshops,Two Days Before,4759.2,5.89,0,3.3
+2087,2025-08-20,Sports Events,Two Days Before,2750.1,4.35,0,3.9
+2088,2025-08-20,Movies,Two Days Before,2869.14,9.2,0,3.5
+2089,2025-08-20,Movies,Two Days Before,2579.86,6.09,1,4.7
+2090,2025-08-20,Workshops,Last Hour,4716.6,5.51,1,3.5
+2091,2025-08-20,Sports Events,Same Day,4505.3,8.65,0,2.9
+2092,2025-08-20,Standup Comedy,Advance Week,1288.53,3.88,1,3.5
+2093,2025-08-21,Plays,Last Hour,3420.9,9.36,0,4.6
+2094,2025-08-21,Plays,Two Days Before,3546.58,9.13,0,3.1
+2095,2025-08-21,Plays,Two Days Before,4687.09,4.47,1,4.6
+2096,2025-08-21,Movies,Advance Week,1633.21,2.69,1,5.0
+2097,2025-08-21,Sports Events,Same Day,3345.27,3.64,1,4.8
+2098,2025-08-21,Workshops,Advance Week,3484.03,6.04,1,3.3
+2099,2025-08-21,Movies,Last Hour,1807.04,5.77,1,3.7
+2100,2025-08-21,Sports Events,Advance Week,1806.44,4.43,0,3.4
+2101,2025-08-21,Movies,Advance Week,1830.6,7.68,0,3.0
+2102,2025-08-22,Standup Comedy,Last Hour,2368.09,9.83,0,4.7
+2103,2025-08-22,Standup Comedy,Advance Week,3361.13,5.55,1,4.6
+2104,2025-08-22,Standup Comedy,Advance Week,3428.75,6.06,0,3.8
+2105,2025-08-22,Workshops,Same Day,4630.39,6.8,1,4.2
+2106,2025-08-22,Movies,Advance Week,1269.35,0.6,0,4.1
+2107,2025-08-22,Sports Events,Advance Week,4458.84,5.7,1,5.0
+2108,2025-08-22,Sports Events,Last Hour,2921.19,6.13,0,4.1
+2109,2025-08-22,Workshops,Advance Week,1685.1,3.65,0,4.3
+2110,2025-08-22,Plays,Last Hour,2901.79,5.95,0,4.4
+2111,2025-08-23,Plays,Same Day,2181.41,5.49,1,3.6
+2112,2025-08-23,Movies,Last Hour,1789.83,7.54,0,2.6
+2113,2025-08-23,Concerts,Two Days Before,1693.98,2.99,0,3.1
+2114,2025-08-23,Plays,Same Day,3168.24,6.57,0,4.5
+2115,2025-08-23,Plays,Advance Week,1060.92,5.49,1,3.9
+2116,2025-08-23,Workshops,Same Day,2603.3,3.72,0,3.3
+2117,2025-08-23,Workshops,Two Days Before,2805.73,4.55,1,4.4
+2118,2025-08-23,Plays,Advance Week,2951.15,4.96,1,5.0
+2119,2025-08-23,Movies,Last Hour,1537.28,5.86,0,3.9
+2120,2025-08-23,Workshops,Last Hour,4586.7,10.55,0,3.6
+2121,2025-08-23,Standup Comedy,Advance Week,3161.07,7.36,1,3.9
+2122,2025-08-24,Concerts,Advance Week,3593.03,3.19,1,4.2
+2123,2025-08-24,Standup Comedy,Two Days Before,907.65,4.8,0,4.2
+2124,2025-08-24,Workshops,Last Hour,3853.78,1.9,0,3.8
+2125,2025-08-24,Movies,Advance Week,1185.89,4.03,0,4.0
+2126,2025-08-24,Concerts,Same Day,1903.55,4.03,0,2.6
+2127,2025-08-24,Concerts,Two Days Before,2850.24,4.95,0,5.0
+2128,2025-08-24,Plays,Advance Week,4614.68,5.7,1,4.7
+2129,2025-08-24,Movies,Two Days Before,2592.7,0.92,0,2.8
+2130,2025-08-24,Movies,Last Hour,2061.83,3.14,1,3.8
+2131,2025-08-24,Sports Events,Advance Week,3050.49,8.77,1,4.5
+2132,2025-08-24,Plays,Same Day,1137.95,5.53,0,3.9
+2133,2025-08-25,Sports Events,Advance Week,4991.89,4.93,0,3.4
+2134,2025-08-25,Concerts,Two Days Before,3003.74,4.65,0,3.8
+2135,2025-08-25,Plays,Last Hour,2521.08,4.62,1,3.7
+2136,2025-08-25,Movies,Two Days Before,1089.09,7.59,1,4.3
+2137,2025-08-25,Sports Events,Same Day,3342.39,4.46,0,4.5
+2138,2025-08-25,Standup Comedy,Same Day,2312.08,4.84,1,4.3
+2139,2025-08-25,Movies,Advance Week,2334.23,1.65,1,4.1
+2140,2025-08-26,Movies,Two Days Before,3585.82,9.26,0,3.6
+2141,2025-08-26,Movies,Last Hour,1653.07,2.0,1,4.0
+2142,2025-08-26,Workshops,Advance Week,5105.95,7.71,1,3.8
+2143,2025-08-26,Sports Events,Last Hour,2674.62,5.69,1,4.3
+2144,2025-08-26,Sports Events,Two Days Before,5748.85,6.72,1,3.5
+2145,2025-08-26,Movies,Last Hour,1721.72,5.98,0,4.2
+2146,2025-08-26,Movies,Same Day,1224.86,4.86,0,3.7
+2147,2025-08-26,Standup Comedy,Last Hour,1669.63,2.46,1,4.5
+2148,2025-08-26,Workshops,Last Hour,3221.33,6.88,1,3.8
+2149,2025-08-27,Workshops,Last Hour,2705.1,4.87,1,5.0
+2150,2025-08-27,Workshops,Advance Week,2744.52,6.0,1,3.2
+2151,2025-08-27,Standup Comedy,Advance Week,1058.08,5.41,1,4.6
+2152,2025-08-27,Movies,Two Days Before,1822.61,4.37,1,2.9
+2153,2025-08-27,Workshops,Same Day,4218.18,6.52,1,5.0
+2154,2025-08-27,Sports Events,Last Hour,2767.74,5.77,0,3.2
+2155,2025-08-27,Standup Comedy,Advance Week,1929.89,4.51,0,3.5
+2156,2025-08-28,Concerts,Last Hour,1295.53,6.17,0,5.0
+2157,2025-08-28,Movies,Advance Week,2184.82,3.43,1,4.4
+2158,2025-08-28,Standup Comedy,Two Days Before,2612.06,5.21,1,3.0
+2159,2025-08-28,Workshops,Same Day,2117.77,5.27,0,4.7
+2160,2025-08-28,Sports Events,Last Hour,4700.64,10.36,1,3.9
+2161,2025-08-28,Movies,Advance Week,1050.95,2.27,0,3.1
+2162,2025-08-28,Workshops,Two Days Before,4514.19,6.32,0,3.9
+2163,2025-08-28,Standup Comedy,Two Days Before,407.35,7.89,0,3.2
+2164,2025-08-28,Standup Comedy,Advance Week,2166.61,7.13,0,3.0
+2165,2025-08-28,Movies,Last Hour,1950.91,4.76,1,4.2
+2166,2025-08-28,Sports Events,Advance Week,5386.92,6.86,1,3.6
+2167,2025-08-28,Plays,Same Day,1827.42,4.45,0,4.1
+2168,2025-08-29,Movies,Two Days Before,2800.36,8.33,0,3.7
+2169,2025-08-29,Concerts,Same Day,2694.86,5.01,0,4.4
+2170,2025-08-29,Workshops,Two Days Before,1902.98,4.85,0,4.3
+2171,2025-08-29,Workshops,Last Hour,3735.66,9.41,0,4.2
+2172,2025-08-29,Sports Events,Last Hour,4731.76,3.44,0,4.2
+2173,2025-08-29,Standup Comedy,Same Day,2417.52,6.44,0,3.9
+2174,2025-08-29,Plays,Advance Week,3417.96,4.74,0,4.0
+2175,2025-08-29,Workshops,Last Hour,5748.85,9.05,0,3.7
+2176,2025-08-29,Sports Events,Two Days Before,3189.7,4.26,0,3.7
+2177,2025-08-29,Workshops,Advance Week,5483.99,8.63,1,2.6
+2178,2025-08-29,Plays,Last Hour,4063.24,6.87,1,4.4
+2179,2025-08-29,Sports Events,Same Day,3768.67,6.18,0,3.3
+2180,2025-08-29,Concerts,Advance Week,1083.91,3.31,1,4.0
+2181,2025-08-29,Plays,Advance Week,1502.26,1.61,0,4.2
+2182,2025-08-29,Plays,Last Hour,4616.15,6.94,1,4.6
+2183,2025-08-29,Standup Comedy,Advance Week,2849.71,6.95,0,3.6
+2184,2025-08-29,Movies,Same Day,1302.14,4.12,1,3.8
+2185,2025-08-29,Sports Events,Two Days Before,4309.27,5.69,1,4.0
+2186,2025-08-29,Sports Events,Advance Week,2138.69,3.81,1,4.4
+2187,2025-08-29,Workshops,Last Hour,5748.85,8.71,1,4.6
+2188,2025-08-30,Sports Events,Two Days Before,2249.11,6.87,0,2.6
+2189,2025-08-30,Concerts,Two Days Before,1781.89,0.6,0,3.4
+2190,2025-08-30,Movies,Same Day,1154.21,3.62,0,3.9
+2191,2025-08-30,Standup Comedy,Same Day,1883.83,4.93,1,4.9
+2192,2025-08-30,Movies,Last Hour,664.28,5.27,0,2.4
+2193,2025-08-30,Standup Comedy,Two Days Before,2033.87,3.04,0,4.8
+2194,2025-08-30,Concerts,Advance Week,2964.89,3.09,0,3.9
+2195,2025-08-30,Workshops,Advance Week,4571.46,7.95,1,3.1
+2196,2025-08-30,Sports Events,Same Day,5593.29,6.92,1,4.0
+2197,2025-08-30,Sports Events,Advance Week,3270.87,6.88,0,4.0
+2198,2025-08-30,Sports Events,Advance Week,4299.56,8.73,0,3.4
+2199,2025-08-31,Workshops,Two Days Before,4743.17,3.67,1,4.5
+2200,2025-08-31,Movies,Same Day,2949.32,3.17,0,4.4
+2201,2025-08-31,Concerts,Two Days Before,4123.66,1.15,1,3.2
+2202,2025-08-31,Sports Events,Advance Week,3616.8,6.69,1,3.2
+2203,2025-08-31,Concerts,Same Day,4605.35,7.55,1,4.5
+2204,2025-08-31,Workshops,Last Hour,2905.75,9.05,0,4.2
+2205,2025-08-31,Standup Comedy,Advance Week,3435.93,7.82,0,3.7
+2206,2025-08-31,Workshops,Same Day,5183.68,11.0,1,5.0
+2207,2025-08-31,Workshops,Last Hour,4820.16,3.99,0,5.0
+2208,2025-08-31,Sports Events,Two Days Before,3925.32,7.79,0,3.7
+2209,2025-08-31,Movies,Last Hour,740.15,4.75,0,3.6
+2210,2025-08-31,Standup Comedy,Advance Week,2122.42,4.37,1,3.7
+2211,2025-09-01,Movies,Advance Week,1573.32,5.29,1,5.0
+2212,2025-09-01,Plays,Two Days Before,4859.63,8.51,0,5.0
+2213,2025-09-01,Workshops,Same Day,4062.69,4.31,0,4.9
+2214,2025-09-01,Concerts,Advance Week,1159.18,5.45,0,3.8
+2215,2025-09-01,Workshops,Two Days Before,4058.63,8.47,1,4.2
+2216,2025-09-01,Sports Events,Same Day,3725.57,4.3,1,4.8
+2217,2025-09-01,Standup Comedy,Advance Week,1446.44,6.26,1,4.2
+2218,2025-09-01,Workshops,Two Days Before,3949.39,5.08,1,4.1
+2219,2025-09-01,Concerts,Advance Week,3184.87,7.0,0,4.0
+2220,2025-09-01,Workshops,Two Days Before,5239.28,9.24,1,2.9
+2221,2025-09-02,Standup Comedy,Advance Week,3010.24,3.63,0,4.0
+2222,2025-09-02,Workshops,Same Day,5514.2,6.65,0,4.5
+2223,2025-09-02,Plays,Last Hour,2711.45,3.94,0,4.0
+2224,2025-09-02,Standup Comedy,Same Day,1819.17,5.9,0,3.9
+2225,2025-09-02,Concerts,Advance Week,550.61,7.29,1,5.0
+2226,2025-09-02,Plays,Same Day,4241.33,10.38,1,4.3
+2227,2025-09-02,Plays,Advance Week,1730.82,5.26,1,4.0
+2228,2025-09-03,Sports Events,Same Day,1205.97,6.25,0,4.0
+2229,2025-09-03,Workshops,Two Days Before,2318.53,7.05,0,3.4
+2230,2025-09-03,Workshops,Last Hour,4891.19,4.23,0,4.4
+2231,2025-09-03,Concerts,Advance Week,3010.51,4.16,1,4.1
+2232,2025-09-04,Movies,Two Days Before,2852.04,4.55,0,3.9
+2233,2025-09-04,Plays,Advance Week,2866.06,6.97,0,4.9
+2234,2025-09-04,Plays,Two Days Before,3085.41,5.03,1,3.1
+2235,2025-09-04,Concerts,Same Day,3024.78,8.46,1,2.8
+2236,2025-09-04,Standup Comedy,Advance Week,1835.99,5.26,0,2.8
+2237,2025-09-04,Movies,Last Hour,1953.34,5.41,0,3.8
+2238,2025-09-04,Plays,Advance Week,1255.28,5.48,1,4.7
+2239,2025-09-04,Sports Events,Two Days Before,4635.77,8.11,1,4.5
+2240,2025-09-04,Concerts,Last Hour,2528.95,4.31,1,4.4
+2241,2025-09-04,Workshops,Advance Week,3193.88,3.92,0,3.3
+2242,2025-09-04,Movies,Two Days Before,1517.33,3.49,1,4.5
+2243,2025-09-04,Concerts,Advance Week,2924.48,6.46,1,4.5
+2244,2025-09-04,Concerts,Two Days Before,3066.73,9.29,1,3.8
+2245,2025-09-05,Standup Comedy,Two Days Before,2018.64,4.94,1,4.4
+2246,2025-09-05,Workshops,Last Hour,5748.85,8.46,1,4.7
+2247,2025-09-05,Sports Events,Advance Week,1491.76,7.17,0,4.0
+2248,2025-09-05,Plays,Advance Week,2173.49,7.22,1,4.7
+2249,2025-09-06,Movies,Advance Week,2602.06,2.81,1,4.2
+2250,2025-09-06,Movies,Advance Week,2792.42,4.32,1,3.8
+2251,2025-09-06,Movies,Same Day,1175.36,4.06,0,3.6
+2252,2025-09-06,Plays,Last Hour,1279.0,6.88,1,4.7
+2253,2025-09-06,Sports Events,Same Day,2681.93,5.13,0,3.8
+2254,2025-09-06,Workshops,Two Days Before,2782.48,0.86,1,3.7
+2255,2025-09-06,Concerts,Advance Week,2874.43,7.79,1,2.8
+2256,2025-09-07,Plays,Two Days Before,2414.5,6.36,0,4.3
+2257,2025-09-07,Movies,Same Day,1302.01,2.17,0,4.4
+2258,2025-09-07,Standup Comedy,Advance Week,919.06,2.46,1,3.3
+2259,2025-09-07,Movies,Last Hour,2042.76,2.62,1,3.3
+2260,2025-09-07,Standup Comedy,Last Hour,3336.29,5.46,1,3.9
+2261,2025-09-07,Standup Comedy,Last Hour,2831.22,3.69,1,3.9
+2262,2025-09-07,Workshops,Advance Week,3010.02,5.12,1,2.5
+2263,2025-09-07,Sports Events,Two Days Before,3822.59,4.23,0,3.9
+2264,2025-09-07,Workshops,Two Days Before,5748.85,6.09,0,3.9
+2265,2025-09-07,Movies,Same Day,2567.68,1.19,0,3.8
+2266,2025-09-07,Workshops,Two Days Before,4859.91,7.0,1,3.9
+2267,2025-09-08,Sports Events,Last Hour,5142.14,5.0,0,2.9
+2268,2025-09-08,Workshops,Advance Week,5371.85,2.92,0,4.4
+2269,2025-09-08,Plays,Advance Week,3933.62,8.44,1,4.0
+2270,2025-09-08,Plays,Advance Week,2878.8,8.26,0,4.9
+2271,2025-09-08,Concerts,Two Days Before,4132.9,7.26,1,3.9
+2272,2025-09-08,Concerts,Last Hour,1159.91,4.03,1,3.6
+2273,2025-09-09,Sports Events,Last Hour,3073.8,6.64,0,3.2
+2274,2025-09-09,Sports Events,Same Day,5159.14,7.47,1,4.6
+2275,2025-09-09,Workshops,Advance Week,5028.3,5.57,1,4.3
+2276,2025-09-09,Movies,Same Day,3239.52,3.92,1,4.8
+2277,2025-09-09,Concerts,Two Days Before,2551.26,4.0,0,3.9
+2278,2025-09-09,Concerts,Advance Week,2159.82,3.65,1,4.6
+2279,2025-09-09,Movies,Same Day,2532.81,3.02,0,3.3
+2280,2025-09-09,Movies,Same Day,1633.05,5.97,0,3.8
+2281,2025-09-09,Movies,Same Day,3891.61,6.5,1,5.0
+2282,2025-09-09,Standup Comedy,Last Hour,1733.13,8.32,1,4.2
+2283,2025-09-10,Concerts,Two Days Before,2388.32,4.02,1,5.0
+2284,2025-09-10,Workshops,Advance Week,3678.02,8.49,1,3.4
+2285,2025-09-10,Workshops,Same Day,2571.5,9.5,0,4.4
+2286,2025-09-10,Movies,Same Day,771.86,3.07,1,4.6
+2287,2025-09-10,Standup Comedy,Last Hour,2109.47,3.74,1,4.1
+2288,2025-09-10,Standup Comedy,Two Days Before,3274.21,7.48,0,4.1
+2289,2025-09-10,Concerts,Advance Week,4027.29,6.39,0,3.9
+2290,2025-09-10,Concerts,Last Hour,2500.74,4.59,1,3.1
+2291,2025-09-10,Sports Events,Last Hour,3254.49,3.11,0,4.7
+2292,2025-09-11,Movies,Advance Week,1749.78,6.84,1,4.4
+2293,2025-09-11,Movies,Two Days Before,2066.03,2.52,0,4.2
+2294,2025-09-11,Standup Comedy,Advance Week,3345.99,5.48,0,4.3
+2295,2025-09-11,Concerts,Two Days Before,5748.85,7.96,0,4.9
+2296,2025-09-12,Plays,Advance Week,3023.86,6.82,0,3.3
+2297,2025-09-12,Concerts,Last Hour,3824.83,5.55,1,3.3
+2298,2025-09-12,Plays,Same Day,4975.55,8.0,0,3.8
+2299,2025-09-12,Plays,Two Days Before,4880.89,7.83,0,3.6
+2300,2025-09-12,Workshops,Last Hour,5131.76,6.0,0,2.7
+2301,2025-09-12,Workshops,Same Day,1813.49,3.98,0,3.4
+2302,2025-09-12,Workshops,Advance Week,5748.85,8.66,0,3.6
+2303,2025-09-12,Plays,Same Day,3507.5,7.69,0,3.3
+2304,2025-09-12,Workshops,Same Day,4019.51,7.24,1,4.2
+2305,2025-09-12,Movies,Two Days Before,1314.65,5.77,1,4.3
+2306,2025-09-12,Movies,Same Day,1884.23,3.96,1,4.9
+2307,2025-09-12,Standup Comedy,Last Hour,2159.51,3.56,0,4.0
+2308,2025-09-12,Movies,Two Days Before,2052.21,2.46,1,3.3
+2309,2025-09-13,Standup Comedy,Last Hour,2252.52,2.11,0,4.9
+2310,2025-09-13,Sports Events,Advance Week,1469.24,2.92,1,4.9
+2311,2025-09-13,Plays,Same Day,3523.09,7.79,1,3.8
+2312,2025-09-13,Movies,Same Day,2383.26,4.88,0,5.0
+2313,2025-09-14,Sports Events,Last Hour,1599.76,4.91,0,3.3
+2314,2025-09-14,Movies,Same Day,1513.15,4.73,0,3.5
+2315,2025-09-14,Movies,Same Day,1347.2,6.43,1,3.7
+2316,2025-09-14,Workshops,Advance Week,3514.55,5.47,1,3.4
+2317,2025-09-14,Movies,Same Day,2017.84,2.14,0,4.0
+2318,2025-09-14,Standup Comedy,Two Days Before,907.94,5.58,1,4.9
+2319,2025-09-14,Concerts,Same Day,3022.63,8.08,1,3.2
+2320,2025-09-14,Workshops,Same Day,4929.27,5.91,1,5.0
+2321,2025-09-15,Workshops,Advance Week,2970.89,8.92,1,3.6
+2322,2025-09-15,Workshops,Same Day,3123.75,6.7,0,3.6
+2323,2025-09-15,Standup Comedy,Advance Week,2385.76,4.42,0,4.5
+2324,2025-09-15,Movies,Last Hour,2314.54,2.78,0,3.3
+2325,2025-09-15,Standup Comedy,Last Hour,1716.26,2.81,0,3.7
+2326,2025-09-15,Movies,Last Hour,1532.43,0.69,1,5.0
+2327,2025-09-15,Concerts,Last Hour,54.45,8.69,0,3.1
+2328,2025-09-16,Standup Comedy,Last Hour,2048.21,3.77,0,3.6
+2329,2025-09-16,Concerts,Same Day,327.61,6.73,0,3.5
+2330,2025-09-16,Standup Comedy,Two Days Before,1974.71,5.22,1,4.4
+2331,2025-09-16,Workshops,Advance Week,4262.54,7.01,1,3.1
+2332,2025-09-16,Sports Events,Two Days Before,3197.9,4.55,1,4.4
+2333,2025-09-16,Standup Comedy,Last Hour,2374.55,3.56,0,4.4
+2334,2025-09-16,Sports Events,Last Hour,3633.3,8.96,0,3.1
+2335,2025-09-17,Plays,Two Days Before,2503.94,5.41,0,4.7
+2336,2025-09-17,Sports Events,Last Hour,4573.11,5.49,0,3.6
+2337,2025-09-17,Movies,Advance Week,1383.28,6.86,1,4.6
+2338,2025-09-17,Standup Comedy,Two Days Before,2119.85,4.7,0,2.5
+2339,2025-09-17,Standup Comedy,Same Day,2771.37,8.57,1,3.9
+2340,2025-09-17,Movies,Last Hour,1148.21,5.01,0,5.0
+2341,2025-09-17,Workshops,Same Day,5313.69,8.89,1,4.1
+2342,2025-09-17,Movies,Last Hour,3580.94,9.4,1,5.0
+2343,2025-09-17,Workshops,Two Days Before,4635.34,6.13,0,5.0
+2344,2025-09-17,Workshops,Same Day,3774.83,5.07,0,3.4
+2345,2025-09-18,Sports Events,Same Day,1669.86,7.17,1,4.4
+2346,2025-09-18,Workshops,Advance Week,3460.87,7.21,1,4.5
+2347,2025-09-18,Movies,Last Hour,2702.54,3.59,0,5.0
+2348,2025-09-18,Plays,Same Day,3445.03,7.68,0,4.2
+2349,2025-09-18,Workshops,Two Days Before,3951.62,7.16,1,2.8
+2350,2025-09-18,Standup Comedy,Advance Week,1602.52,4.68,0,2.9
+2351,2025-09-18,Plays,Advance Week,877.77,4.03,0,3.7
+2352,2025-09-18,Sports Events,Same Day,2537.99,6.39,1,3.5
+2353,2025-09-18,Standup Comedy,Advance Week,3451.82,5.99,0,3.2
+2354,2025-09-18,Standup Comedy,Last Hour,3511.85,6.2,0,3.7
+2355,2025-09-18,Movies,Same Day,1125.66,5.43,0,3.8
+2356,2025-09-18,Sports Events,Two Days Before,3111.49,4.13,1,4.0
+2357,2025-09-18,Standup Comedy,Advance Week,1598.96,6.84,1,3.4
+2358,2025-09-18,Workshops,Last Hour,4967.01,5.59,1,4.5
+2359,2025-09-18,Movies,Last Hour,2634.48,7.06,1,3.3
+2360,2025-09-18,Plays,Advance Week,2599.39,8.91,1,4.6
+2361,2025-09-19,Sports Events,Two Days Before,3785.23,6.83,0,4.4
+2362,2025-09-19,Movies,Last Hour,1819.73,7.32,1,3.8
+2363,2025-09-19,Workshops,Same Day,5155.56,11.0,0,3.9
+2364,2025-09-19,Standup Comedy,Same Day,880.38,4.03,0,4.0
+2365,2025-09-19,Plays,Same Day,2344.61,8.57,1,3.6
+2366,2025-09-19,Movies,Last Hour,2151.61,4.78,1,3.0
+2367,2025-09-19,Movies,Advance Week,2963.82,3.48,0,3.1
+2368,2025-09-19,Workshops,Same Day,2789.18,5.88,1,3.6
+2369,2025-09-19,Workshops,Last Hour,2687.48,4.49,1,3.6
+2370,2025-09-19,Movies,Two Days Before,1646.74,6.71,0,4.7
+2371,2025-09-19,Plays,Same Day,3287.09,5.53,1,4.2
+2372,2025-09-20,Workshops,Two Days Before,1195.08,5.21,0,3.6
+2373,2025-09-20,Movies,Same Day,2203.19,5.48,0,3.0
+2374,2025-09-20,Workshops,Advance Week,3972.62,6.0,1,5.0
+2375,2025-09-20,Workshops,Same Day,4342.06,4.72,1,3.8
+2376,2025-09-20,Concerts,Last Hour,2724.26,4.76,0,4.3
+2377,2025-09-21,Plays,Advance Week,5318.8,10.42,0,3.2
+2378,2025-09-21,Plays,Last Hour,5568.59,9.28,1,4.9
+2379,2025-09-21,Sports Events,Same Day,4019.61,3.09,0,3.3
+2380,2025-09-21,Movies,Last Hour,216.61,3.38,1,3.5
+2381,2025-09-21,Movies,Advance Week,636.72,2.62,0,2.9
+2382,2025-09-21,Sports Events,Same Day,3125.28,9.16,1,3.6
+2383,2025-09-21,Concerts,Same Day,4085.11,2.39,1,4.2
+2384,2025-09-21,Workshops,Same Day,2121.43,5.57,0,4.6
+2385,2025-09-21,Movies,Same Day,447.13,4.63,1,2.9
+2386,2025-09-21,Standup Comedy,Advance Week,1782.94,7.22,1,4.4
+2387,2025-09-21,Movies,Same Day,1822.2,4.71,0,3.7
+2388,2025-09-21,Plays,Two Days Before,1623.86,8.9,1,3.3
+2389,2025-09-21,Workshops,Advance Week,2116.93,5.12,0,3.6
+2390,2025-09-21,Workshops,Two Days Before,4733.53,5.83,1,4.1
+2391,2025-09-21,Plays,Same Day,2380.55,5.45,0,3.6
+2392,2025-09-21,Concerts,Same Day,1469.36,3.79,1,5.0
+2393,2025-09-22,Movies,Same Day,2205.93,6.73,1,5.0
+2394,2025-09-22,Concerts,Advance Week,2232.99,6.08,1,4.8
+2395,2025-09-22,Movies,Two Days Before,2442.81,6.21,1,5.0
+2396,2025-09-22,Sports Events,Same Day,3554.67,7.79,1,3.1
+2397,2025-09-22,Movies,Same Day,1444.22,1.44,0,4.2
+2398,2025-09-22,Movies,Same Day,1622.49,3.04,1,2.3
+2399,2025-09-22,Workshops,Advance Week,2131.73,7.38,1,4.1
+2400,2025-09-22,Standup Comedy,Advance Week,3259.41,4.86,0,5.0
+2401,2025-09-22,Plays,Two Days Before,2217.62,2.59,1,4.6
+2402,2025-09-22,Movies,Advance Week,823.01,2.44,0,4.0
+2403,2025-09-22,Movies,Advance Week,1329.03,4.45,1,5.0
+2404,2025-09-22,Movies,Two Days Before,1570.69,4.81,0,5.0
+2405,2025-09-22,Standup Comedy,Advance Week,3455.5,7.59,0,3.6
+2406,2025-09-22,Movies,Two Days Before,2223.32,6.97,1,3.7
+2407,2025-09-22,Movies,Two Days Before,1786.76,4.23,0,3.8
+2408,2025-09-22,Concerts,Last Hour,4835.82,8.72,1,3.3
+2409,2025-09-22,Sports Events,Advance Week,4782.22,6.67,0,3.4
+2410,2025-09-22,Workshops,Two Days Before,5748.85,7.8,1,4.8
+2411,2025-09-23,Workshops,Advance Week,2360.45,3.74,1,3.9
+2412,2025-09-23,Plays,Last Hour,3001.56,7.46,1,4.9
+2413,2025-09-23,Workshops,Advance Week,4653.12,7.8,0,3.7
+2414,2025-09-23,Workshops,Last Hour,1209.78,5.83,0,4.6
+2415,2025-09-23,Movies,Advance Week,1923.05,3.96,1,5.0
+2416,2025-09-23,Sports Events,Advance Week,3471.01,4.23,0,3.4
+2417,2025-09-23,Standup Comedy,Last Hour,2592.18,6.64,1,4.4
+2418,2025-09-23,Workshops,Advance Week,2797.72,7.01,0,4.1
+2419,2025-09-24,Movies,Same Day,2010.53,5.72,0,4.0
+2420,2025-09-24,Plays,Same Day,3823.01,5.17,1,4.8
+2421,2025-09-24,Movies,Advance Week,1350.84,1.79,0,3.8
+2422,2025-09-24,Concerts,Same Day,3675.45,7.57,0,4.8
+2423,2025-09-24,Standup Comedy,Last Hour,914.19,2.24,1,3.2
+2424,2025-09-24,Plays,Last Hour,3560.67,9.74,1,4.1
+2425,2025-09-24,Workshops,Advance Week,5748.85,7.65,1,4.9
+2426,2025-09-25,Movies,Same Day,2322.24,4.87,0,4.4
+2427,2025-09-25,Sports Events,Same Day,3458.87,5.75,0,3.3
+2428,2025-09-25,Concerts,Two Days Before,3818.86,7.97,0,4.0
+2429,2025-09-25,Concerts,Last Hour,2451.86,6.68,1,4.1
+2430,2025-09-25,Standup Comedy,Same Day,1484.02,6.74,0,4.2
+2431,2025-09-25,Plays,Advance Week,4840.13,6.98,0,3.5
+2432,2025-09-25,Sports Events,Two Days Before,4222.45,8.07,0,4.6
+2433,2025-09-25,Sports Events,Two Days Before,5748.85,5.2,0,4.8
+2434,2025-09-25,Concerts,Same Day,1556.13,1.42,0,4.8
+2435,2025-09-25,Standup Comedy,Last Hour,2620.8,6.22,1,4.2
+2436,2025-09-25,Workshops,Two Days Before,1441.3,1.95,0,4.8
+2437,2025-09-25,Plays,Advance Week,2043.48,6.36,1,4.4
+2438,2025-09-25,Movies,Last Hour,2933.93,6.45,0,3.6
+2439,2025-09-25,Standup Comedy,Last Hour,2076.81,4.72,1,4.2
+2440,2025-09-26,Sports Events,Advance Week,1275.05,5.72,0,3.8
+2441,2025-09-26,Standup Comedy,Advance Week,3034.67,4.27,1,3.0
+2442,2025-09-26,Sports Events,Same Day,3474.78,5.61,0,4.3
+2443,2025-09-26,Workshops,Advance Week,3790.86,3.12,0,3.4
+2444,2025-09-26,Standup Comedy,Last Hour,602.68,6.06,0,3.0
+2445,2025-09-26,Standup Comedy,Advance Week,1663.53,4.21,0,3.7
+2446,2025-09-26,Movies,Advance Week,1778.13,5.15,1,4.3
+2447,2025-09-27,Plays,Two Days Before,2005.06,4.37,0,4.5
+2448,2025-09-27,Movies,Same Day,2246.29,2.06,0,4.9
+2449,2025-09-27,Workshops,Advance Week,3304.45,5.43,0,4.7
+2450,2025-09-27,Concerts,Last Hour,1410.45,0.6,0,3.3
+2451,2025-09-27,Concerts,Last Hour,2334.53,4.13,1,4.4
+2452,2025-09-27,Sports Events,Same Day,3185.98,5.48,1,4.3
+2453,2025-09-27,Standup Comedy,Two Days Before,1199.73,3.09,0,3.6
+2454,2025-09-27,Movies,Same Day,826.57,6.0,0,3.5
+2455,2025-09-27,Sports Events,Last Hour,2337.87,8.49,1,4.7
+2456,2025-09-27,Plays,Last Hour,2907.99,4.0,0,3.2
+2457,2025-09-27,Concerts,Advance Week,1385.27,7.04,1,4.3
+2458,2025-09-27,Standup Comedy,Last Hour,3587.53,8.69,1,4.4
+2459,2025-09-27,Plays,Two Days Before,3924.15,10.68,0,3.2
+2460,2025-09-28,Standup Comedy,Two Days Before,1700.73,6.09,1,3.9
+2461,2025-09-28,Concerts,Last Hour,2417.73,5.47,0,3.1
+2462,2025-09-28,Plays,Two Days Before,4810.38,7.25,1,4.6
+2463,2025-09-28,Movies,Last Hour,1720.9,8.29,0,3.3
+2464,2025-09-28,Concerts,Two Days Before,925.99,1.75,0,3.6
+2465,2025-09-28,Plays,Advance Week,3952.77,6.72,0,3.6
+2466,2025-09-28,Movies,Last Hour,1867.8,4.95,0,3.6
+2467,2025-09-28,Workshops,Same Day,4324.28,6.78,0,4.0
+2468,2025-09-29,Sports Events,Same Day,4466.59,5.29,1,4.2
+2469,2025-09-29,Sports Events,Two Days Before,1650.67,3.9,0,3.2
+2470,2025-09-29,Standup Comedy,Advance Week,1311.3,4.15,1,3.9
+2471,2025-09-29,Movies,Same Day,2735.31,4.29,0,3.0
+2472,2025-09-29,Workshops,Advance Week,4809.89,7.0,1,4.1
+2473,2025-09-29,Movies,Advance Week,1801.12,6.75,0,3.4
+2474,2025-09-29,Concerts,Last Hour,3122.75,6.23,0,3.9
+2475,2025-09-29,Movies,Last Hour,1278.84,1.02,1,5.0
+2476,2025-09-29,Standup Comedy,Advance Week,3253.9,9.04,0,4.4
+2477,2025-09-29,Movies,Two Days Before,2807.25,5.8,0,2.4
+2478,2025-09-29,Standup Comedy,Last Hour,3907.75,7.66,1,4.9
+2479,2025-09-29,Concerts,Same Day,2407.58,4.42,1,5.0
+2480,2025-09-29,Plays,Two Days Before,2422.72,6.63,0,4.6
+2481,2025-09-29,Sports Events,Two Days Before,5748.85,7.18,1,5.0
+2482,2025-09-29,Standup Comedy,Last Hour,3663.71,5.64,0,4.8
+2483,2025-09-30,Plays,Two Days Before,3063.25,3.11,0,3.2
+2484,2025-09-30,Workshops,Two Days Before,3946.33,8.66,0,4.4
+2485,2025-09-30,Plays,Same Day,3884.01,1.95,0,3.7
+2486,2025-09-30,Movies,Last Hour,2338.15,7.35,1,4.8
+2487,2025-09-30,Sports Events,Two Days Before,5691.19,4.71,1,5.0
+2488,2025-09-30,Movies,Advance Week,1013.04,4.69,0,4.5
+2489,2025-09-30,Standup Comedy,Same Day,2752.28,4.3,1,5.0
+2490,2025-09-30,Plays,Two Days Before,4024.48,5.31,0,3.0
+2491,2025-09-30,Movies,Advance Week,1013.11,8.15,0,3.4
+2492,2025-10-01,Movies,Last Hour,1856.84,5.59,0,5.0
+2493,2025-10-01,Concerts,Last Hour,4736.54,9.48,1,3.6
+2494,2025-10-01,Plays,Last Hour,1887.89,7.12,1,5.0
+2495,2025-10-01,Sports Events,Same Day,2643.31,4.41,0,3.7
+2496,2025-10-01,Plays,Advance Week,5696.13,8.44,1,3.9
+2497,2025-10-01,Movies,Last Hour,2985.49,4.35,1,4.7
+2498,2025-10-01,Sports Events,Last Hour,2143.86,5.83,0,4.3
+2499,2025-10-01,Sports Events,Same Day,1975.71,4.57,1,4.1
+2500,2025-10-01,Movies,Two Days Before,2080.3,1.98,0,4.1
+2501,2025-10-01,Sports Events,Two Days Before,4398.6,5.35,1,3.6
+2502,2025-10-01,Concerts,Advance Week,3479.31,8.16,1,3.4
+2503,2025-10-01,Standup Comedy,Same Day,2910.16,3.22,0,3.8
+2504,2025-10-01,Sports Events,Same Day,5748.85,8.63,1,4.1
+2505,2025-10-01,Concerts,Two Days Before,3450.86,5.84,1,5.0
+2506,2025-10-02,Sports Events,Two Days Before,3100.98,7.85,0,3.0
+2507,2025-10-02,Workshops,Two Days Before,4130.98,6.3,0,3.5
+2508,2025-10-02,Movies,Advance Week,1968.26,3.1,0,4.7
+2509,2025-10-02,Sports Events,Two Days Before,4649.4,3.03,0,4.6
+2510,2025-10-02,Plays,Same Day,5368.18,4.07,0,4.8
+2511,2025-10-02,Workshops,Two Days Before,5748.85,7.11,0,4.1
+2512,2025-10-02,Workshops,Two Days Before,5365.68,5.67,0,4.7
+2513,2025-10-02,Movies,Advance Week,3029.35,1.46,1,4.2
+2514,2025-10-02,Standup Comedy,Advance Week,1363.37,5.37,1,4.1
+2515,2025-10-03,Standup Comedy,Last Hour,1289.45,6.78,0,3.9
+2516,2025-10-03,Standup Comedy,Two Days Before,3357.36,3.19,1,5.0
+2517,2025-10-03,Workshops,Two Days Before,1847.41,0.6,0,4.1
+2518,2025-10-03,Movies,Same Day,1503.85,6.52,1,4.9
+2519,2025-10-03,Standup Comedy,Same Day,3320.22,7.99,0,4.1
+2520,2025-10-03,Workshops,Two Days Before,5748.85,5.88,1,3.5
+2521,2025-10-03,Workshops,Same Day,4689.11,8.38,0,4.5
+2522,2025-10-03,Movies,Same Day,2134.38,5.98,1,3.8
+2523,2025-10-04,Standup Comedy,Last Hour,2254.67,1.2,1,4.8
+2524,2025-10-04,Movies,Same Day,2921.34,3.86,0,3.3
+2525,2025-10-04,Concerts,Advance Week,2906.53,5.84,0,3.0
+2526,2025-10-04,Workshops,Last Hour,5739.22,9.53,0,3.3
+2527,2025-10-04,Concerts,Two Days Before,3203.11,3.93,0,4.9
+2528,2025-10-04,Sports Events,Two Days Before,1805.27,2.53,1,4.5
+2529,2025-10-05,Sports Events,Advance Week,5748.85,5.39,0,4.3
+2530,2025-10-05,Movies,Last Hour,1607.61,3.85,0,4.6
+2531,2025-10-05,Plays,Two Days Before,2489.21,8.21,0,3.6
+2532,2025-10-05,Concerts,Last Hour,2320.98,7.25,1,4.4
+2533,2025-10-05,Concerts,Two Days Before,2012.37,3.53,1,3.6
+2534,2025-10-05,Standup Comedy,Advance Week,3216.26,6.63,0,3.6
+2535,2025-10-05,Workshops,Two Days Before,2990.88,4.57,1,2.8
+2536,2025-10-06,Concerts,Same Day,1643.38,3.94,1,3.5
+2537,2025-10-06,Movies,Last Hour,2061.25,5.78,0,4.6
+2538,2025-10-06,Workshops,Advance Week,520.43,6.26,0,4.9
+2539,2025-10-06,Concerts,Last Hour,3645.21,7.59,0,3.8
+2540,2025-10-06,Concerts,Two Days Before,3906.24,8.31,0,4.1
+2541,2025-10-06,Movies,Same Day,1731.18,4.65,0,3.1
+2542,2025-10-06,Movies,Two Days Before,1614.2,7.47,0,3.8
+2543,2025-10-06,Concerts,Last Hour,1842.6,2.72,0,3.1
+2544,2025-10-06,Movies,Advance Week,3248.16,6.44,0,5.0
+2545,2025-10-06,Sports Events,Two Days Before,5748.85,8.05,0,4.5
+2546,2025-10-06,Plays,Last Hour,3790.17,8.85,1,4.0
+2547,2025-10-06,Movies,Advance Week,1047.3,4.8,1,3.7
+2548,2025-10-06,Plays,Same Day,3663.4,6.33,1,4.9
+2549,2025-10-07,Movies,Advance Week,2297.43,3.74,1,3.1
+2550,2025-10-07,Workshops,Advance Week,5314.25,8.24,1,3.1
+2551,2025-10-07,Workshops,Same Day,5047.69,5.61,0,2.7
+2552,2025-10-07,Movies,Same Day,1237.86,4.96,0,3.8
+2553,2025-10-07,Concerts,Last Hour,2816.91,2.44,0,3.4
+2554,2025-10-07,Standup Comedy,Same Day,3072.57,5.41,0,3.4
+2555,2025-10-07,Plays,Two Days Before,1574.32,5.01,1,5.0
+2556,2025-10-08,Plays,Same Day,2883.96,6.43,0,3.7
+2557,2025-10-08,Standup Comedy,Last Hour,2746.6,5.46,1,2.9
+2558,2025-10-08,Sports Events,Last Hour,3282.0,6.39,0,3.6
+2559,2025-10-08,Movies,Two Days Before,1768.63,2.31,0,3.9
+2560,2025-10-08,Workshops,Same Day,3944.93,6.38,0,4.4
+2561,2025-10-08,Movies,Two Days Before,1899.37,4.81,0,3.4
+2562,2025-10-08,Standup Comedy,Advance Week,4403.56,7.78,0,4.4
+2563,2025-10-08,Workshops,Advance Week,3567.38,4.21,0,3.8
+2564,2025-10-08,Plays,Advance Week,2839.66,6.84,1,3.6
+2565,2025-10-08,Workshops,Same Day,3252.22,7.28,1,4.3
+2566,2025-10-09,Plays,Advance Week,4088.06,8.14,1,3.7
+2567,2025-10-09,Movies,Two Days Before,2491.42,2.89,1,4.6
+2568,2025-10-09,Standup Comedy,Same Day,2028.02,3.92,1,3.3
+2569,2025-10-10,Concerts,Two Days Before,1317.03,7.57,0,3.7
+2570,2025-10-10,Standup Comedy,Advance Week,1177.08,5.11,1,4.2
+2571,2025-10-10,Sports Events,Advance Week,3285.87,3.88,0,3.6
+2572,2025-10-10,Concerts,Two Days Before,4800.2,6.12,1,3.7
+2573,2025-10-10,Plays,Same Day,4078.65,7.33,0,4.0
+2574,2025-10-10,Movies,Same Day,2907.85,4.66,1,4.5
+2575,2025-10-10,Movies,Same Day,985.86,3.49,0,3.5
+2576,2025-10-10,Plays,Two Days Before,2789.04,4.09,1,2.8
+2577,2025-10-10,Workshops,Last Hour,1500.5,2.9,0,3.8
+2578,2025-10-10,Plays,Two Days Before,2461.98,5.54,1,4.4
+2579,2025-10-11,Plays,Two Days Before,5748.85,7.77,0,3.5
+2580,2025-10-11,Workshops,Two Days Before,4013.38,7.99,1,3.9
+2581,2025-10-11,Sports Events,Advance Week,3250.78,7.67,0,3.4
+2582,2025-10-11,Movies,Same Day,1803.13,5.19,1,3.7
+2583,2025-10-11,Standup Comedy,Last Hour,1134.57,3.47,0,4.0
+2584,2025-10-11,Standup Comedy,Last Hour,2118.93,5.04,1,3.9
+2585,2025-10-11,Concerts,Last Hour,3986.65,6.36,0,3.7
+2586,2025-10-12,Movies,Same Day,2341.18,5.96,0,3.7
+2587,2025-10-12,Plays,Two Days Before,1936.61,4.51,1,3.7
+2588,2025-10-12,Movies,Last Hour,2194.76,6.09,1,5.0
+2589,2025-10-12,Standup Comedy,Two Days Before,1256.61,2.99,0,4.2
+2590,2025-10-12,Standup Comedy,Advance Week,1814.62,8.4,0,4.0
+2591,2025-10-13,Plays,Advance Week,2501.6,4.29,0,4.0
+2592,2025-10-13,Movies,Same Day,1695.14,4.97,1,3.7
+2593,2025-10-13,Standup Comedy,Two Days Before,4715.27,6.17,0,3.6
+2594,2025-10-13,Movies,Two Days Before,2329.24,7.8,0,4.1
+2595,2025-10-14,Concerts,Last Hour,2465.56,6.36,0,4.0
+2596,2025-10-14,Plays,Advance Week,2844.35,5.67,1,4.4
+2597,2025-10-14,Concerts,Same Day,4842.77,5.38,1,3.7
+2598,2025-10-14,Plays,Two Days Before,4274.25,6.29,0,3.2
+2599,2025-10-14,Movies,Two Days Before,2140.27,4.73,0,3.6
+2600,2025-10-14,Standup Comedy,Two Days Before,1895.42,6.87,1,3.6
+2601,2025-10-15,Sports Events,Advance Week,4446.45,7.23,0,3.3
+2602,2025-10-15,Movies,Last Hour,1980.23,3.28,0,3.9
+2603,2025-10-15,Concerts,Last Hour,2332.94,6.42,0,4.3
+2604,2025-10-15,Standup Comedy,Same Day,787.24,2.6,1,4.5
+2605,2025-10-15,Movies,Advance Week,2927.5,6.57,1,5.0
+2606,2025-10-15,Plays,Last Hour,1951.01,5.92,1,5.0
+2607,2025-10-15,Workshops,Two Days Before,4132.09,5.58,0,3.2
+2608,2025-10-15,Sports Events,Advance Week,3662.98,6.46,1,4.2
+2609,2025-10-16,Plays,Same Day,1042.85,2.8,0,2.7
+2610,2025-10-16,Standup Comedy,Advance Week,3666.07,8.66,1,4.0
+2611,2025-10-16,Standup Comedy,Same Day,2699.97,4.02,0,4.6
+2612,2025-10-16,Sports Events,Two Days Before,3536.72,4.12,1,4.9
+2613,2025-10-16,Concerts,Advance Week,2996.76,4.13,1,4.0
+2614,2025-10-16,Plays,Two Days Before,3902.28,6.55,0,3.1
+2615,2025-10-16,Movies,Same Day,3506.36,4.36,0,3.9
+2616,2025-10-16,Plays,Last Hour,4431.64,3.36,0,3.7
+2617,2025-10-16,Sports Events,Last Hour,5278.45,7.1,1,3.7
+2618,2025-10-16,Standup Comedy,Same Day,1219.93,0.9,0,4.0
+2619,2025-10-16,Movies,Last Hour,2979.2,5.77,1,4.6
+2620,2025-10-16,Workshops,Two Days Before,4947.07,6.48,0,3.7
+2621,2025-10-17,Sports Events,Last Hour,4321.85,6.94,0,3.3
+2622,2025-10-17,Movies,Last Hour,1472.59,4.72,0,4.3
+2623,2025-10-17,Workshops,Same Day,4505.14,5.94,1,4.4
+2624,2025-10-17,Standup Comedy,Two Days Before,995.75,6.36,1,4.3
+2625,2025-10-17,Sports Events,Two Days Before,3741.62,3.25,0,3.2
+2626,2025-10-17,Movies,Two Days Before,2171.06,4.84,1,4.5
+2627,2025-10-17,Movies,Same Day,1673.58,5.51,1,5.0
+2628,2025-10-17,Concerts,Advance Week,2860.53,3.59,0,3.7
+2629,2025-10-17,Sports Events,Last Hour,1905.74,2.2,0,4.8
+2630,2025-10-17,Plays,Advance Week,3946.93,7.15,1,4.2
+2631,2025-10-17,Standup Comedy,Same Day,1780.15,4.41,0,2.9
+2632,2025-10-18,Concerts,Same Day,3840.59,4.56,0,3.6
+2633,2025-10-18,Plays,Last Hour,2932.74,8.65,1,2.6
+2634,2025-10-18,Workshops,Two Days Before,3593.04,8.43,1,5.0
+2635,2025-10-18,Workshops,Two Days Before,4302.12,4.59,0,3.0
+2636,2025-10-18,Standup Comedy,Last Hour,1207.76,5.45,0,3.6
+2637,2025-10-18,Sports Events,Two Days Before,3117.22,9.09,1,5.0
+2638,2025-10-18,Standup Comedy,Same Day,1571.98,4.9,0,4.2
+2639,2025-10-18,Concerts,Two Days Before,2096.0,8.16,1,4.6
+2640,2025-10-18,Workshops,Same Day,2127.37,7.07,1,4.1
+2641,2025-10-18,Sports Events,Two Days Before,4261.63,7.68,1,4.2
+2642,2025-10-18,Plays,Last Hour,610.15,2.75,0,4.3
+2643,2025-10-18,Concerts,Two Days Before,2708.48,5.91,1,3.4
+2644,2025-10-18,Workshops,Last Hour,5748.85,8.66,1,3.9
+2645,2025-10-18,Movies,Last Hour,1655.63,4.95,1,4.3
+2646,2025-10-19,Sports Events,Same Day,4717.4,6.35,0,3.8
+2647,2025-10-19,Movies,Last Hour,1268.0,6.06,1,3.9
+2648,2025-10-19,Plays,Same Day,3116.23,10.47,1,3.6
+2649,2025-10-19,Movies,Same Day,2409.54,4.12,1,3.5
+2650,2025-10-19,Workshops,Last Hour,3218.84,6.01,1,4.4
+2651,2025-10-19,Sports Events,Advance Week,2325.54,5.75,0,3.1
+2652,2025-10-19,Movies,Advance Week,3356.07,7.26,0,3.1
+2653,2025-10-20,Plays,Last Hour,4930.22,6.6,0,4.3
+2654,2025-10-20,Sports Events,Advance Week,4242.14,4.38,0,4.1
+2655,2025-10-20,Sports Events,Two Days Before,4329.84,8.28,1,4.3
+2656,2025-10-20,Concerts,Advance Week,2832.4,5.01,1,3.9
+2657,2025-10-21,Standup Comedy,Last Hour,2315.79,6.94,1,4.8
+2658,2025-10-21,Sports Events,Last Hour,3646.62,5.33,0,3.4
+2659,2025-10-21,Movies,Same Day,2141.75,6.11,0,4.1
+2660,2025-10-21,Standup Comedy,Same Day,2188.59,4.83,1,5.0
+2661,2025-10-21,Plays,Last Hour,4877.56,5.74,0,4.8
+2662,2025-10-21,Plays,Last Hour,3402.15,3.34,1,2.8
+2663,2025-10-21,Concerts,Same Day,3843.74,6.72,1,4.1
+2664,2025-10-21,Movies,Same Day,1781.83,6.94,0,4.8
+2665,2025-10-21,Concerts,Two Days Before,1688.83,6.51,1,4.3
+2666,2025-10-21,Workshops,Two Days Before,4741.75,7.54,0,3.2
+2667,2025-10-22,Sports Events,Last Hour,2060.39,6.61,1,4.7
+2668,2025-10-22,Standup Comedy,Advance Week,3325.88,5.43,0,4.2
+2669,2025-10-22,Concerts,Last Hour,1537.8,10.25,0,4.4
+2670,2025-10-22,Sports Events,Same Day,4731.91,5.23,0,3.6
+2671,2025-10-22,Movies,Two Days Before,1977.55,0.95,1,5.0
+2672,2025-10-22,Workshops,Advance Week,4246.61,8.41,0,4.0
+2673,2025-10-22,Standup Comedy,Advance Week,2668.62,8.02,0,4.0
+2674,2025-10-22,Concerts,Last Hour,1162.72,4.12,0,3.8
+2675,2025-10-22,Concerts,Last Hour,1634.33,6.21,1,3.7
+2676,2025-10-22,Movies,Two Days Before,931.16,5.11,0,4.8
+2677,2025-10-22,Plays,Last Hour,3866.48,8.37,1,4.3
+2678,2025-10-22,Standup Comedy,Last Hour,1926.19,2.81,0,4.4
+2679,2025-10-22,Standup Comedy,Two Days Before,1516.66,1.59,0,4.4
+2680,2025-10-22,Plays,Advance Week,714.51,3.55,0,4.6
+2681,2025-10-22,Sports Events,Same Day,2235.4,8.46,1,4.2
+2682,2025-10-22,Concerts,Last Hour,2013.89,4.26,0,3.4
+2683,2025-10-22,Workshops,Two Days Before,5748.85,7.37,0,3.0
+2684,2025-10-23,Concerts,Two Days Before,3101.72,5.6,0,3.6
+2685,2025-10-23,Plays,Last Hour,1570.42,6.34,0,3.3
+2686,2025-10-23,Plays,Same Day,2382.23,0.6,1,3.1
+2687,2025-10-23,Sports Events,Two Days Before,5043.85,8.87,1,3.8
+2688,2025-10-23,Movies,Two Days Before,1590.57,3.44,0,4.0
+2689,2025-10-23,Sports Events,Advance Week,5748.85,7.99,0,4.7
+2690,2025-10-24,Standup Comedy,Advance Week,2580.65,3.37,0,4.2
+2691,2025-10-24,Standup Comedy,Last Hour,2853.47,6.69,0,5.0
+2692,2025-10-24,Workshops,Same Day,460.96,7.08,0,2.9
+2693,2025-10-24,Concerts,Last Hour,1711.35,3.35,0,3.2
+2694,2025-10-24,Movies,Last Hour,1468.98,3.98,0,3.6
+2695,2025-10-24,Movies,Two Days Before,2715.81,1.98,1,4.4
+2696,2025-10-24,Sports Events,Same Day,2936.36,5.12,1,4.3
+2697,2025-10-24,Plays,Advance Week,2854.11,5.13,0,3.0
+2698,2025-10-24,Workshops,Same Day,4145.69,8.07,1,4.3
+2699,2025-10-24,Workshops,Last Hour,5524.51,6.06,1,3.8
+2700,2025-10-24,Concerts,Advance Week,2340.23,4.24,1,3.9
+2701,2025-10-25,Plays,Same Day,54.45,1.12,1,5.0
+2702,2025-10-25,Sports Events,Same Day,5748.85,9.03,0,4.5
+2703,2025-10-25,Movies,Last Hour,1731.02,4.05,1,5.0
+2704,2025-10-25,Plays,Advance Week,4039.65,3.24,1,3.6
+2705,2025-10-25,Plays,Advance Week,3118.96,5.59,1,3.3
+2706,2025-10-25,Concerts,Two Days Before,4172.39,4.4,0,4.1
+2707,2025-10-25,Movies,Advance Week,2767.2,4.56,0,4.3
+2708,2025-10-25,Sports Events,Last Hour,5194.92,5.61,0,4.1
+2709,2025-10-25,Workshops,Two Days Before,4629.1,3.17,1,4.9
+2710,2025-10-25,Sports Events,Advance Week,3092.87,6.76,0,3.6
+2711,2025-10-26,Sports Events,Same Day,4107.98,5.56,0,2.6
+2712,2025-10-26,Sports Events,Advance Week,887.78,3.0,0,4.5
+2713,2025-10-26,Standup Comedy,Advance Week,2995.25,9.56,0,4.5
+2714,2025-10-26,Movies,Two Days Before,1512.81,6.14,0,4.4
+2715,2025-10-26,Concerts,Advance Week,3764.56,3.89,0,3.9
+2716,2025-10-26,Standup Comedy,Same Day,2956.52,3.69,0,3.9
+2717,2025-10-26,Sports Events,Two Days Before,3890.6,8.18,1,4.0
+2718,2025-10-26,Sports Events,Advance Week,1611.82,4.86,1,4.1
+2719,2025-10-27,Standup Comedy,Same Day,332.26,1.36,1,4.0
+2720,2025-10-27,Plays,Last Hour,3092.78,7.16,0,2.7
+2721,2025-10-27,Concerts,Two Days Before,3004.22,5.15,1,4.2
+2722,2025-10-27,Movies,Two Days Before,1203.5,5.92,0,3.7
+2723,2025-10-27,Concerts,Two Days Before,3730.6,5.66,0,4.3
+2724,2025-10-27,Movies,Advance Week,957.6,4.69,1,4.4
+2725,2025-10-27,Plays,Two Days Before,2854.05,5.6,0,4.4
+2726,2025-10-27,Movies,Last Hour,2054.0,5.84,1,5.0
+2727,2025-10-27,Concerts,Two Days Before,2164.69,3.48,0,4.1
+2728,2025-10-27,Workshops,Two Days Before,3237.47,5.64,0,3.5
+2729,2025-10-28,Sports Events,Advance Week,5748.85,7.33,0,4.5
+2730,2025-10-28,Sports Events,Last Hour,3407.76,7.31,1,4.7
+2731,2025-10-28,Concerts,Two Days Before,2734.02,2.94,1,4.9
+2732,2025-10-28,Movies,Last Hour,2471.63,5.57,0,4.4
+2733,2025-10-28,Movies,Last Hour,1080.28,7.58,1,4.6
+2734,2025-10-28,Movies,Same Day,1850.32,2.98,0,3.9
+2735,2025-10-28,Movies,Last Hour,2449.4,5.28,1,4.4
+2736,2025-10-28,Movies,Two Days Before,1744.7,4.29,0,3.7
+2737,2025-10-28,Standup Comedy,Last Hour,1792.09,1.73,1,3.1
+2738,2025-10-28,Concerts,Last Hour,1505.34,4.74,1,3.7
+2739,2025-10-29,Standup Comedy,Same Day,1779.38,6.59,0,3.8
+2740,2025-10-29,Movies,Last Hour,240.51,2.73,1,3.2
+2741,2025-10-29,Plays,Advance Week,2513.46,4.33,0,4.2
+2742,2025-10-29,Workshops,Same Day,5006.76,9.88,1,3.5
+2743,2025-10-29,Movies,Last Hour,2888.42,4.91,1,3.8
+2744,2025-10-29,Movies,Advance Week,1633.89,6.14,0,4.5
+2745,2025-10-29,Concerts,Same Day,3794.42,7.88,0,3.9
+2746,2025-10-29,Concerts,Same Day,2916.53,5.09,0,3.7
+2747,2025-10-29,Sports Events,Same Day,3746.84,5.68,0,3.8
+2748,2025-10-29,Sports Events,Last Hour,4138.96,5.29,0,3.4
+2749,2025-10-29,Workshops,Last Hour,2843.6,5.59,0,3.5
+2750,2025-10-29,Movies,Two Days Before,2724.11,5.1,1,3.8
+2751,2025-10-29,Sports Events,Advance Week,5748.85,10.82,0,4.4
+2752,2025-10-30,Standup Comedy,Advance Week,894.87,5.33,1,4.2
+2753,2025-10-30,Standup Comedy,Two Days Before,1200.18,1.93,0,3.2
+2754,2025-10-30,Standup Comedy,Two Days Before,1814.17,3.66,0,2.7
+2755,2025-10-30,Movies,Two Days Before,626.9,4.1,0,4.4
+2756,2025-10-30,Plays,Same Day,54.45,6.57,0,2.9
+2757,2025-10-30,Concerts,Advance Week,943.39,3.54,1,3.9
+2758,2025-10-31,Sports Events,Advance Week,3356.81,8.65,0,4.9
+2759,2025-10-31,Standup Comedy,Last Hour,2622.45,4.35,1,4.4
+2760,2025-10-31,Workshops,Same Day,5516.19,8.5,0,5.0
+2761,2025-10-31,Plays,Last Hour,2174.3,1.67,0,3.4
+2762,2025-10-31,Sports Events,Last Hour,3427.76,7.83,1,4.0
+2763,2025-10-31,Plays,Advance Week,3488.65,8.85,1,4.2
+2764,2025-10-31,Workshops,Last Hour,4675.54,9.63,1,4.2
+2765,2025-10-31,Concerts,Advance Week,1498.36,3.86,0,3.3
+2766,2025-10-31,Movies,Advance Week,1262.7,3.87,1,3.8
+2767,2025-11-01,Workshops,Last Hour,5748.85,3.59,0,3.5
+2768,2025-11-01,Movies,Same Day,1790.54,8.45,0,4.4
+2769,2025-11-01,Plays,Advance Week,4983.3,7.22,1,3.3
+2770,2025-11-01,Sports Events,Same Day,1977.24,5.82,0,3.1
+2771,2025-11-01,Concerts,Last Hour,3569.4,5.62,0,4.1
+2772,2025-11-02,Concerts,Two Days Before,1122.38,4.93,1,3.2
+2773,2025-11-02,Workshops,Same Day,5366.98,6.88,0,5.0
+2774,2025-11-02,Concerts,Same Day,2881.9,3.99,1,4.1
+2775,2025-11-02,Plays,Two Days Before,1987.76,6.27,1,4.0
+2776,2025-11-02,Workshops,Two Days Before,3399.24,5.11,1,3.8
+2777,2025-11-02,Workshops,Advance Week,4956.72,6.16,0,4.1
+2778,2025-11-02,Sports Events,Last Hour,4126.12,8.29,1,4.4
+2779,2025-11-02,Movies,Two Days Before,2480.33,2.71,1,4.0
+2780,2025-11-03,Plays,Last Hour,5748.85,9.4,0,2.5
+2781,2025-11-03,Movies,Advance Week,797.14,3.56,0,3.7
+2782,2025-11-03,Movies,Last Hour,2291.58,5.98,1,3.2
+2783,2025-11-03,Standup Comedy,Same Day,3165.08,2.16,1,4.4
+2784,2025-11-03,Standup Comedy,Advance Week,2714.75,4.13,0,3.9
+2785,2025-11-03,Workshops,Last Hour,4281.69,7.52,0,4.4
+2786,2025-11-03,Standup Comedy,Two Days Before,3341.43,8.12,1,4.5
+2787,2025-11-03,Movies,Two Days Before,2676.73,8.68,1,4.7
+2788,2025-11-03,Workshops,Advance Week,4221.14,2.67,0,4.2
+2789,2025-11-04,Movies,Two Days Before,2363.76,4.7,0,4.6
+2790,2025-11-04,Standup Comedy,Two Days Before,2503.65,6.05,1,4.4
+2791,2025-11-04,Movies,Same Day,1993.59,3.21,0,5.0
+2792,2025-11-04,Movies,Same Day,1470.92,4.01,0,4.4
+2793,2025-11-04,Concerts,Two Days Before,2530.02,2.82,1,4.4
+2794,2025-11-04,Movies,Two Days Before,1021.98,4.12,1,4.5
+2795,2025-11-04,Movies,Two Days Before,2370.93,3.62,0,3.7
+2796,2025-11-04,Movies,Last Hour,1794.02,2.92,0,3.8
+2797,2025-11-04,Sports Events,Last Hour,1312.07,6.86,0,4.1
+2798,2025-11-04,Sports Events,Two Days Before,2929.92,3.7,1,5.0
+2799,2025-11-04,Movies,Last Hour,2097.69,7.6,0,4.5
+2800,2025-11-04,Plays,Two Days Before,5041.43,9.45,1,3.6
+2801,2025-11-04,Standup Comedy,Advance Week,2641.25,8.46,1,4.3
+2802,2025-11-04,Movies,Two Days Before,954.33,5.23,0,4.7
+2803,2025-11-04,Plays,Two Days Before,3692.2,4.9,1,4.5
+2804,2025-11-05,Workshops,Advance Week,3102.44,9.51,1,4.9
+2805,2025-11-05,Workshops,Two Days Before,1506.54,5.27,1,2.8
+2806,2025-11-05,Workshops,Last Hour,5035.96,6.14,1,3.4
+2807,2025-11-05,Movies,Same Day,1187.86,2.43,1,4.6
+2808,2025-11-05,Workshops,Same Day,3831.24,3.69,0,4.4
+2809,2025-11-05,Movies,Last Hour,1100.49,4.65,1,4.8
+2810,2025-11-05,Workshops,Two Days Before,5748.85,3.41,0,3.7
+2811,2025-11-05,Sports Events,Advance Week,3006.52,7.28,0,4.3
+2812,2025-11-05,Plays,Two Days Before,2409.33,5.11,0,4.5
+2813,2025-11-06,Workshops,Two Days Before,3831.03,7.67,1,4.5
+2814,2025-11-06,Standup Comedy,Two Days Before,2599.79,4.91,0,3.9
+2815,2025-11-06,Standup Comedy,Advance Week,2758.89,2.98,0,4.5
+2816,2025-11-06,Standup Comedy,Advance Week,870.91,3.81,1,3.7
+2817,2025-11-06,Concerts,Same Day,1813.62,3.51,0,4.9
+2818,2025-11-06,Workshops,Two Days Before,4215.0,10.74,0,5.0
+2819,2025-11-06,Standup Comedy,Last Hour,2839.55,4.26,0,2.9
+2820,2025-11-06,Workshops,Last Hour,5748.85,7.97,1,3.8
+2821,2025-11-06,Movies,Same Day,920.03,2.53,0,5.0
+2822,2025-11-06,Workshops,Advance Week,4827.77,4.76,1,3.6
+2823,2025-11-06,Plays,Last Hour,1254.51,3.41,1,4.0
+2824,2025-11-07,Sports Events,Same Day,5748.85,7.17,0,3.4
+2825,2025-11-07,Plays,Advance Week,1783.41,2.4,0,3.5
+2826,2025-11-07,Concerts,Last Hour,5072.93,4.8,0,4.1
+2827,2025-11-08,Plays,Same Day,4029.23,8.05,0,4.5
+2828,2025-11-08,Plays,Two Days Before,1109.27,6.21,0,3.3
+2829,2025-11-08,Sports Events,Same Day,3464.72,9.97,0,3.3
+2830,2025-11-08,Concerts,Same Day,2295.0,6.67,1,4.5
+2831,2025-11-08,Workshops,Advance Week,3483.83,3.25,0,3.4
+2832,2025-11-08,Standup Comedy,Two Days Before,2541.12,5.97,0,4.5
+2833,2025-11-08,Workshops,Last Hour,4669.81,2.65,0,3.3
+2834,2025-11-08,Plays,Advance Week,1875.07,6.27,0,4.0
+2835,2025-11-08,Movies,Advance Week,1975.23,5.19,0,4.3
+2836,2025-11-08,Standup Comedy,Advance Week,1267.84,4.68,1,4.9
+2837,2025-11-08,Workshops,Advance Week,5748.85,8.41,1,3.0
+2838,2025-11-09,Movies,Same Day,62.68,4.73,0,4.3
+2839,2025-11-09,Concerts,Advance Week,516.05,2.56,0,4.1
+2840,2025-11-09,Concerts,Advance Week,3726.62,9.14,0,4.6
+2841,2025-11-09,Sports Events,Advance Week,2733.31,4.16,0,3.0
+2842,2025-11-09,Movies,Advance Week,1291.12,3.86,1,4.7
+2843,2025-11-09,Workshops,Same Day,4475.09,6.41,1,4.9
+2844,2025-11-09,Sports Events,Last Hour,5068.6,7.48,0,4.4
+2845,2025-11-09,Movies,Same Day,1174.22,5.38,0,2.8
+2846,2025-11-09,Workshops,Two Days Before,5748.85,7.99,1,4.1
+2847,2025-11-09,Movies,Last Hour,1893.37,3.76,1,4.1
+2848,2025-11-09,Plays,Same Day,3819.76,4.82,0,3.7
+2849,2025-11-09,Plays,Advance Week,4163.87,10.34,0,4.1
+2850,2025-11-10,Standup Comedy,Two Days Before,2231.01,8.32,1,4.5
+2851,2025-11-10,Plays,Two Days Before,4322.2,7.51,0,3.4
+2852,2025-11-10,Concerts,Last Hour,3543.58,7.48,1,2.6
+2853,2025-11-10,Concerts,Last Hour,1593.87,5.38,0,4.5
+2854,2025-11-10,Sports Events,Same Day,1208.47,2.66,0,2.5
+2855,2025-11-10,Standup Comedy,Advance Week,1072.82,4.09,0,3.5
+2856,2025-11-10,Plays,Last Hour,2458.02,4.53,0,4.0
+2857,2025-11-10,Movies,Advance Week,1957.98,5.66,1,3.9
+2858,2025-11-10,Standup Comedy,Same Day,3129.05,7.52,0,3.7
+2859,2025-11-10,Workshops,Two Days Before,1918.78,4.2,0,4.3
+2860,2025-11-11,Workshops,Last Hour,3917.57,6.14,0,4.8
+2861,2025-11-11,Workshops,Same Day,4118.6,4.17,1,3.7
+2862,2025-11-11,Plays,Two Days Before,3700.38,5.76,1,4.2
+2863,2025-11-11,Movies,Last Hour,2009.34,6.72,1,3.8
+2864,2025-11-11,Workshops,Same Day,4604.37,8.4,1,4.7
+2865,2025-11-11,Standup Comedy,Two Days Before,1546.4,5.51,1,3.6
+2866,2025-11-11,Concerts,Same Day,4126.62,7.97,0,4.0
+2867,2025-11-11,Standup Comedy,Two Days Before,2885.15,9.59,1,5.0
+2868,2025-11-11,Sports Events,Last Hour,3509.05,6.97,0,4.7
+2869,2025-11-12,Sports Events,Same Day,5191.58,5.49,1,3.1
+2870,2025-11-12,Workshops,Two Days Before,2364.56,6.25,0,3.5
+2871,2025-11-12,Concerts,Last Hour,2022.74,4.49,0,3.1
+2872,2025-11-12,Workshops,Same Day,1790.96,1.55,0,4.7
+2873,2025-11-12,Workshops,Same Day,2484.6,7.6,1,3.8
+2874,2025-11-12,Plays,Two Days Before,2680.81,1.76,0,3.8
+2875,2025-11-12,Workshops,Two Days Before,2894.25,3.72,1,3.0
+2876,2025-11-12,Standup Comedy,Advance Week,2431.34,5.75,0,2.9
+2877,2025-11-12,Movies,Last Hour,1908.21,4.68,1,5.0
+2878,2025-11-12,Movies,Last Hour,2279.61,5.71,0,3.7
+2879,2025-11-12,Workshops,Two Days Before,4602.1,5.79,0,4.0
+2880,2025-11-12,Standup Comedy,Advance Week,2348.78,5.51,1,4.7
+2881,2025-11-12,Movies,Advance Week,1633.24,4.85,0,5.0
+2882,2025-11-13,Workshops,Last Hour,2694.54,5.17,0,4.2
+2883,2025-11-13,Plays,Last Hour,4125.21,5.4,1,4.0
+2884,2025-11-13,Standup Comedy,Same Day,1380.95,1.91,0,4.7
+2885,2025-11-13,Sports Events,Last Hour,2735.45,5.97,0,4.1
+2886,2025-11-14,Sports Events,Advance Week,3176.07,4.47,0,4.3
+2887,2025-11-14,Plays,Same Day,3243.5,6.81,0,3.4
+2888,2025-11-14,Standup Comedy,Advance Week,2463.27,4.03,0,3.3
+2889,2025-11-14,Standup Comedy,Advance Week,1587.7,4.26,1,4.7
+2890,2025-11-14,Concerts,Two Days Before,1796.43,3.69,0,3.6
+2891,2025-11-14,Standup Comedy,Last Hour,1664.91,3.44,1,4.9
+2892,2025-11-14,Movies,Same Day,2974.24,7.49,1,4.4
+2893,2025-11-14,Sports Events,Same Day,2341.12,5.17,0,3.7
+2894,2025-11-15,Sports Events,Last Hour,2380.02,4.39,0,3.2
+2895,2025-11-15,Sports Events,Same Day,2993.5,9.82,1,4.0
+2896,2025-11-15,Standup Comedy,Last Hour,4229.35,2.42,1,4.9
+2897,2025-11-15,Concerts,Two Days Before,847.93,4.62,1,4.9
+2898,2025-11-15,Sports Events,Advance Week,3123.96,4.4,1,4.2
+2899,2025-11-15,Standup Comedy,Same Day,2697.85,1.81,0,3.7
+2900,2025-11-15,Movies,Advance Week,1702.56,5.61,1,4.1
+2901,2025-11-16,Sports Events,Advance Week,3941.02,9.15,1,3.8
+2902,2025-11-16,Standup Comedy,Two Days Before,2590.14,5.72,0,3.0
+2903,2025-11-16,Workshops,Two Days Before,2812.6,3.8,1,4.3
+2904,2025-11-16,Movies,Two Days Before,3163.56,2.71,0,2.6
+2905,2025-11-16,Standup Comedy,Two Days Before,1459.53,3.43,1,4.4
+2906,2025-11-16,Movies,Two Days Before,636.94,3.81,1,5.0
+2907,2025-11-16,Concerts,Same Day,2703.48,3.25,1,5.0
+2908,2025-11-16,Movies,Last Hour,2091.41,2.84,0,3.8
+2909,2025-11-16,Concerts,Last Hour,1776.67,3.07,1,4.7
+2910,2025-11-16,Movies,Last Hour,2434.37,6.85,0,4.7
+2911,2025-11-16,Standup Comedy,Last Hour,1677.72,5.55,0,4.7
+2912,2025-11-16,Movies,Same Day,1400.89,5.53,1,3.6
+2913,2025-11-16,Workshops,Two Days Before,3915.28,4.08,1,5.0
+2914,2025-11-16,Movies,Same Day,1647.67,5.18,0,3.6
+2915,2025-11-16,Plays,Last Hour,4978.76,4.38,0,3.7
+2916,2025-11-17,Movies,Last Hour,1355.9,7.24,0,3.2
+2917,2025-11-17,Workshops,Advance Week,4495.12,5.97,0,4.0
+2918,2025-11-17,Plays,Advance Week,2476.91,5.97,0,3.3
+2919,2025-11-17,Workshops,Same Day,5748.85,3.37,0,3.1
+2920,2025-11-17,Movies,Two Days Before,1793.22,3.45,1,3.9
+2921,2025-11-17,Movies,Advance Week,921.09,5.2,1,3.4
+2922,2025-11-17,Sports Events,Same Day,4256.91,11.0,0,3.9
+2923,2025-11-17,Plays,Advance Week,4066.62,4.56,1,4.0
+2924,2025-11-17,Sports Events,Two Days Before,4558.19,2.74,0,4.8
+2925,2025-11-18,Concerts,Advance Week,4183.16,3.48,1,4.2
+2926,2025-11-18,Workshops,Same Day,3876.79,5.72,1,4.8
+2927,2025-11-18,Workshops,Two Days Before,4697.84,5.55,0,3.7
+2928,2025-11-18,Movies,Two Days Before,1607.77,6.74,0,4.6
+2929,2025-11-18,Plays,Same Day,3014.27,4.06,0,3.7
+2930,2025-11-19,Workshops,Advance Week,4777.16,9.4,0,5.0
+2931,2025-11-19,Movies,Same Day,1714.22,5.43,0,3.3
+2932,2025-11-19,Movies,Last Hour,1892.13,4.95,0,2.7
+2933,2025-11-19,Plays,Two Days Before,4636.81,10.78,1,3.5
+2934,2025-11-19,Workshops,Two Days Before,5748.85,9.12,0,4.4
+2935,2025-11-19,Movies,Two Days Before,247.67,1.8,1,5.0
+2936,2025-11-19,Standup Comedy,Last Hour,1127.19,2.69,0,4.5
+2937,2025-11-19,Sports Events,Two Days Before,3308.57,6.75,1,4.7
+2938,2025-11-19,Movies,Advance Week,1158.31,3.18,0,2.8
+2939,2025-11-19,Workshops,Last Hour,4559.07,9.01,0,3.9
+2940,2025-11-20,Movies,Same Day,3008.64,6.53,1,4.1
+2941,2025-11-20,Standup Comedy,Last Hour,2564.35,6.76,0,5.0
+2942,2025-11-20,Sports Events,Last Hour,2314.15,4.65,0,4.5
+2943,2025-11-20,Plays,Same Day,2938.72,5.87,1,4.8
+2944,2025-11-20,Plays,Same Day,4108.32,4.82,0,4.1
+2945,2025-11-20,Sports Events,Advance Week,3420.62,7.81,0,3.9
+2946,2025-11-20,Sports Events,Advance Week,3655.94,6.14,0,4.8
+2947,2025-11-20,Sports Events,Same Day,3260.75,5.76,1,4.8
+2948,2025-11-20,Movies,Same Day,1531.77,4.12,1,3.3
+2949,2025-11-20,Standup Comedy,Two Days Before,2881.99,6.4,1,4.4
+2950,2025-11-20,Movies,Advance Week,2721.59,5.87,0,3.0
+2951,2025-11-20,Plays,Same Day,2522.02,5.95,0,4.4
+2952,2025-11-20,Sports Events,Last Hour,2303.49,2.34,0,4.0
+2953,2025-11-21,Concerts,Two Days Before,1686.52,8.25,1,4.7
+2954,2025-11-21,Plays,Last Hour,2576.06,5.86,0,4.1
+2955,2025-11-21,Movies,Same Day,2766.18,10.58,0,3.8
+2956,2025-11-21,Plays,Advance Week,2020.58,8.05,1,4.3
+2957,2025-11-21,Standup Comedy,Last Hour,2707.25,5.22,1,4.9
+2958,2025-11-21,Standup Comedy,Last Hour,4030.39,2.32,1,4.2
+2959,2025-11-21,Sports Events,Last Hour,1873.74,5.56,1,2.6
+2960,2025-11-21,Movies,Advance Week,1076.53,3.4,0,4.6
+2961,2025-11-21,Concerts,Last Hour,1704.8,5.2,1,3.1
+2962,2025-11-22,Concerts,Same Day,3678.12,5.06,0,2.5
+2963,2025-11-22,Plays,Two Days Before,3417.23,8.06,0,2.7
+2964,2025-11-22,Movies,Advance Week,2566.9,3.12,0,4.1
+2965,2025-11-22,Standup Comedy,Same Day,2450.39,2.58,0,4.1
+2966,2025-11-22,Plays,Same Day,4923.02,6.2,1,3.6
+2967,2025-11-22,Plays,Last Hour,3162.72,7.45,0,5.0
+2968,2025-11-22,Plays,Last Hour,3851.74,8.54,1,3.7
+2969,2025-11-22,Plays,Last Hour,2335.62,3.04,1,4.5
+2970,2025-11-22,Movies,Last Hour,1493.42,3.02,1,3.9
+2971,2025-11-23,Movies,Last Hour,1462.71,4.43,0,4.4
+2972,2025-11-23,Plays,Two Days Before,1750.11,5.34,0,3.9
+2973,2025-11-23,Movies,Advance Week,711.35,5.55,1,4.1
+2974,2025-11-23,Standup Comedy,Same Day,2802.09,7.79,1,4.4
+2975,2025-11-23,Plays,Same Day,2109.8,3.3,1,4.2
+2976,2025-11-23,Standup Comedy,Advance Week,2462.74,5.63,0,4.6
+2977,2025-11-23,Concerts,Same Day,1947.54,4.61,0,4.1
+2978,2025-11-24,Standup Comedy,Two Days Before,1506.47,0.77,0,4.7
+2979,2025-11-24,Plays,Two Days Before,3088.38,7.51,0,3.2
+2980,2025-11-24,Sports Events,Advance Week,3027.69,3.45,1,3.8
+2981,2025-11-24,Standup Comedy,Advance Week,2841.25,2.83,1,4.0
+2982,2025-11-24,Movies,Last Hour,1985.99,2.07,0,5.0
+2983,2025-11-24,Plays,Last Hour,2693.05,2.36,0,2.8
+2984,2025-11-24,Concerts,Two Days Before,1697.52,1.23,0,3.3
+2985,2025-11-24,Movies,Advance Week,2998.83,3.71,1,3.9
+2986,2025-11-24,Workshops,Advance Week,3431.75,8.64,0,4.5
+2987,2025-11-24,Movies,Two Days Before,2888.36,4.44,0,4.2
+2988,2025-11-25,Sports Events,Advance Week,5748.85,7.95,1,4.0
+2989,2025-11-25,Movies,Last Hour,2199.52,6.96,1,5.0
+2990,2025-11-25,Standup Comedy,Same Day,2568.42,1.72,0,4.0
+2991,2025-11-25,Concerts,Same Day,4131.22,5.62,0,4.0
+2992,2025-11-25,Sports Events,Same Day,2512.1,4.23,0,4.8
+2993,2025-11-25,Sports Events,Advance Week,2979.53,2.19,0,5.0
+2994,2025-11-25,Plays,Two Days Before,2621.74,6.01,1,4.6
+2995,2025-11-25,Movies,Last Hour,3979.06,6.27,0,4.9
+2996,2025-11-25,Workshops,Same Day,4297.52,7.79,1,3.5
+2997,2025-11-26,Movies,Two Days Before,1317.3,2.95,1,5.0
+2998,2025-11-26,Movies,Advance Week,1355.6,5.98,0,3.2
+2999,2025-11-26,Standup Comedy,Same Day,1541.16,5.04,0,3.5
+3000,2025-11-26,Movies,Last Hour,938.76,6.57,1,4.1
+3001,2025-11-26,Plays,Two Days Before,2830.65,4.78,1,3.8
+3002,2025-11-26,Workshops,Last Hour,4879.04,10.05,1,5.0
+3003,2025-11-26,Movies,Same Day,1489.34,6.17,1,4.7
+3004,2025-11-26,Plays,Last Hour,3202.79,6.44,0,3.7
+3005,2025-11-26,Plays,Same Day,1149.02,2.54,0,2.9
+3006,2025-11-26,Plays,Last Hour,2350.93,4.55,0,3.2
+3007,2025-11-26,Movies,Two Days Before,314.28,4.3,1,4.0
+3008,2025-11-26,Movies,Last Hour,1606.6,3.23,1,4.1
+3009,2025-11-26,Concerts,Two Days Before,1825.34,4.5,1,5.0
+3010,2025-11-27,Movies,Last Hour,2150.94,4.89,0,3.2
+3011,2025-11-27,Standup Comedy,Advance Week,1270.15,4.5,0,3.9
+3012,2025-11-27,Standup Comedy,Last Hour,1429.75,6.11,1,4.5
+3013,2025-11-27,Sports Events,Last Hour,4505.28,6.3,1,3.1
+3014,2025-11-27,Standup Comedy,Last Hour,3218.99,5.48,0,3.5
+3015,2025-11-27,Sports Events,Last Hour,3179.5,7.44,1,3.5
+3016,2025-11-27,Workshops,Last Hour,3839.03,9.85,0,3.1
+3017,2025-11-27,Plays,Same Day,2694.25,6.24,1,4.6
+3018,2025-11-27,Movies,Two Days Before,1610.34,5.67,0,4.0
+3019,2025-11-28,Sports Events,Last Hour,1947.34,4.97,1,4.8
+3020,2025-11-28,Standup Comedy,Same Day,2350.64,5.1,1,3.1
+3021,2025-11-28,Movies,Advance Week,1136.77,5.6,1,4.2
+3022,2025-11-28,Workshops,Last Hour,1428.75,5.06,1,3.5
+3023,2025-11-28,Concerts,Two Days Before,1787.86,3.11,0,4.6
+3024,2025-11-29,Plays,Two Days Before,2654.67,4.29,0,3.2
+3025,2025-11-29,Movies,Same Day,2596.51,5.66,0,3.9
+3026,2025-11-29,Standup Comedy,Same Day,2434.08,6.15,1,4.6
+3027,2025-11-29,Workshops,Same Day,3281.42,7.21,1,3.9
+3028,2025-11-29,Movies,Advance Week,1551.03,3.54,0,3.9
+3029,2025-11-29,Standup Comedy,Last Hour,3139.74,4.89,1,2.7
+3030,2025-11-29,Workshops,Same Day,2556.44,4.39,0,4.4
+3031,2025-11-29,Standup Comedy,Same Day,2894.65,8.93,0,3.3
+3032,2025-11-29,Movies,Advance Week,504.65,6.08,0,3.7
+3033,2025-11-29,Movies,Same Day,1312.82,6.72,0,4.2
+3034,2025-11-29,Plays,Same Day,5299.76,6.33,0,2.9
+3035,2025-11-29,Workshops,Two Days Before,5166.4,7.78,1,3.8
+3036,2025-11-29,Movies,Advance Week,2332.15,7.01,1,4.2
+3037,2025-11-29,Movies,Two Days Before,2302.25,6.79,1,5.0
+3038,2025-11-29,Workshops,Advance Week,4952.07,6.45,1,3.4
+3039,2025-11-29,Workshops,Advance Week,4202.4,7.26,1,2.8
+3040,2025-11-29,Plays,Two Days Before,2675.72,5.6,1,3.9
+3041,2025-11-29,Workshops,Advance Week,1294.19,4.27,1,3.9
+3042,2025-11-30,Movies,Same Day,2031.98,3.89,1,3.4
+3043,2025-11-30,Workshops,Advance Week,2750.3,5.72,0,4.1
+3044,2025-11-30,Sports Events,Two Days Before,4446.36,5.33,0,2.9
+3045,2025-11-30,Concerts,Advance Week,1355.48,3.57,0,4.1
+3046,2025-11-30,Standup Comedy,Same Day,2501.35,4.77,0,4.5
+3047,2025-11-30,Sports Events,Last Hour,4882.36,6.4,0,2.9
+3048,2025-11-30,Sports Events,Last Hour,4137.68,8.7,1,4.1
+3049,2025-11-30,Sports Events,Advance Week,4336.04,6.5,1,5.0
+3050,2025-11-30,Workshops,Two Days Before,3305.0,7.95,1,2.4
+3051,2025-12-01,Workshops,Advance Week,2536.71,2.52,1,3.7
+3052,2025-12-01,Sports Events,Two Days Before,4580.68,5.07,0,3.9
+3053,2025-12-01,Plays,Same Day,2368.69,5.3,0,3.6
+3054,2025-12-01,Concerts,Advance Week,2897.73,3.53,0,3.2
+3055,2025-12-02,Concerts,Two Days Before,3678.49,5.46,1,4.6
+3056,2025-12-02,Movies,Advance Week,2200.14,6.29,0,3.1
+3057,2025-12-02,Concerts,Last Hour,2062.2,6.68,1,4.4
+3058,2025-12-02,Standup Comedy,Two Days Before,1461.84,3.91,0,4.1
+3059,2025-12-02,Movies,Same Day,1456.98,7.95,1,3.9
+3060,2025-12-02,Movies,Two Days Before,2604.59,5.34,0,3.4
+3061,2025-12-02,Standup Comedy,Last Hour,4480.73,6.28,0,3.7
+3062,2025-12-03,Plays,Same Day,5292.91,3.59,0,4.4
+3063,2025-12-03,Movies,Same Day,2429.59,4.55,1,4.1
+3064,2025-12-03,Standup Comedy,Two Days Before,2245.44,3.39,1,4.9
+3065,2025-12-03,Workshops,Two Days Before,4559.01,7.35,1,5.0
+3066,2025-12-03,Plays,Last Hour,3570.42,2.92,1,5.0
+3067,2025-12-03,Movies,Advance Week,1886.55,5.08,1,3.4
+3068,2025-12-03,Movies,Two Days Before,3916.14,5.44,0,5.0
+3069,2025-12-04,Concerts,Last Hour,3582.61,5.13,0,4.2
+3070,2025-12-04,Movies,Same Day,622.94,2.59,0,4.1
+3071,2025-12-04,Sports Events,Same Day,4048.33,9.64,1,5.0
+3072,2025-12-04,Movies,Advance Week,3186.6,5.95,0,4.4
+3073,2025-12-04,Concerts,Same Day,398.17,1.73,0,4.5
+3074,2025-12-04,Concerts,Two Days Before,3717.89,5.49,0,4.0
+3075,2025-12-04,Concerts,Same Day,2677.69,4.62,0,3.7
+3076,2025-12-04,Movies,Same Day,1113.75,5.2,0,3.6
+3077,2025-12-04,Movies,Advance Week,1880.8,4.95,1,4.4
+3078,2025-12-04,Movies,Two Days Before,2229.5,5.94,1,3.9
+3079,2025-12-05,Plays,Same Day,1572.65,4.14,1,3.1
+3080,2025-12-05,Concerts,Last Hour,3938.58,2.48,1,3.6
+3081,2025-12-05,Plays,Same Day,2730.04,7.65,0,3.1
+3082,2025-12-05,Plays,Two Days Before,4462.53,4.7,0,3.0
+3083,2025-12-05,Sports Events,Last Hour,3429.15,5.21,0,3.8
+3084,2025-12-05,Concerts,Same Day,2544.03,6.31,0,3.4
+3085,2025-12-05,Sports Events,Same Day,4059.45,4.08,1,3.9
+3086,2025-12-05,Sports Events,Last Hour,3696.53,5.07,1,4.7
+3087,2025-12-05,Concerts,Last Hour,3946.78,7.6,1,3.4
+3088,2025-12-06,Movies,Same Day,1377.42,7.39,1,3.2
+3089,2025-12-06,Plays,Last Hour,5478.62,8.97,1,4.1
+3090,2025-12-06,Sports Events,Last Hour,4238.38,8.9,0,3.4
+3091,2025-12-06,Movies,Same Day,1441.54,1.8,0,4.8
+3092,2025-12-06,Sports Events,Last Hour,740.74,4.63,1,3.3
+3093,2025-12-06,Workshops,Same Day,4498.93,8.75,0,2.3
+3094,2025-12-06,Movies,Same Day,1946.19,3.99,0,4.0
+3095,2025-12-06,Workshops,Two Days Before,1891.99,6.2,0,4.8
+3096,2025-12-07,Movies,Advance Week,2251.87,5.53,0,4.4
+3097,2025-12-07,Plays,Same Day,5013.33,6.0,0,4.0
+3098,2025-12-08,Standup Comedy,Last Hour,1857.68,4.23,1,3.8
+3099,2025-12-08,Sports Events,Two Days Before,927.53,4.52,1,3.6
+3100,2025-12-08,Workshops,Two Days Before,3705.99,7.53,0,3.6
+3101,2025-12-08,Plays,Same Day,3968.44,6.85,0,4.3
+3102,2025-12-08,Sports Events,Same Day,3133.49,4.21,1,3.1
+3103,2025-12-08,Concerts,Same Day,3988.77,6.03,0,4.3
+3104,2025-12-08,Concerts,Two Days Before,2636.92,6.24,0,2.3
+3105,2025-12-08,Movies,Advance Week,2696.05,7.29,0,4.4
+3106,2025-12-09,Plays,Two Days Before,3574.64,3.42,1,3.6
+3107,2025-12-09,Workshops,Advance Week,5161.99,5.0,1,3.9
+3108,2025-12-09,Standup Comedy,Advance Week,2626.0,5.49,1,4.6
+3109,2025-12-09,Concerts,Two Days Before,1444.16,4.6,0,3.7
+3110,2025-12-09,Sports Events,Last Hour,2616.56,5.58,0,4.8
+3111,2025-12-09,Workshops,Same Day,5748.85,7.53,1,4.9
+3112,2025-12-09,Standup Comedy,Same Day,3660.81,3.19,1,3.8
+3113,2025-12-09,Standup Comedy,Same Day,3318.78,4.56,0,4.0
+3114,2025-12-09,Workshops,Advance Week,2295.82,0.83,1,3.7
+3115,2025-12-09,Movies,Same Day,2317.64,4.42,0,3.9
+3116,2025-12-09,Movies,Last Hour,2108.1,3.5,0,5.0
+3117,2025-12-10,Standup Comedy,Advance Week,2407.35,1.66,1,4.8
+3118,2025-12-10,Standup Comedy,Advance Week,2140.69,5.72,1,3.9
+3119,2025-12-10,Plays,Same Day,3800.7,4.47,0,3.9
+3120,2025-12-10,Concerts,Advance Week,2210.51,5.9,0,4.4
+3121,2025-12-10,Movies,Two Days Before,1939.2,3.98,0,3.5
+3122,2025-12-10,Concerts,Last Hour,3666.56,7.8,0,4.1
+3123,2025-12-10,Standup Comedy,Last Hour,2654.43,6.05,1,4.7
+3124,2025-12-10,Plays,Two Days Before,3086.87,8.44,0,3.8
+3125,2025-12-10,Sports Events,Two Days Before,2124.23,3.74,1,4.6
+3126,2025-12-10,Sports Events,Last Hour,5748.85,10.06,1,3.6
+3127,2025-12-10,Movies,Last Hour,1829.31,4.24,1,3.7
+3128,2025-12-11,Movies,Advance Week,1139.07,4.2,1,3.6
+3129,2025-12-11,Movies,Advance Week,2247.02,4.82,0,3.6
+3130,2025-12-11,Sports Events,Advance Week,1125.63,0.63,0,3.5
+3131,2025-12-11,Movies,Same Day,1659.23,1.72,0,3.7
+3132,2025-12-11,Workshops,Two Days Before,3757.24,5.94,0,4.8
+3133,2025-12-11,Workshops,Same Day,4072.88,6.38,1,3.9
+3134,2025-12-11,Standup Comedy,Same Day,3916.95,9.82,1,3.7
+3135,2025-12-11,Plays,Same Day,3713.84,6.01,1,3.6
+3136,2025-12-11,Movies,Same Day,1123.12,4.39,0,3.9
+3137,2025-12-12,Movies,Same Day,3157.41,5.76,0,4.4
+3138,2025-12-12,Workshops,Last Hour,1759.56,5.36,1,4.4
+3139,2025-12-12,Concerts,Two Days Before,2762.8,10.15,0,4.5
+3140,2025-12-12,Movies,Advance Week,3858.54,3.77,0,4.0
+3141,2025-12-12,Movies,Last Hour,2759.62,5.16,1,4.6
+3142,2025-12-12,Movies,Same Day,1612.41,0.62,1,4.4
+3143,2025-12-13,Standup Comedy,Last Hour,3648.23,4.66,0,2.6
+3144,2025-12-13,Workshops,Last Hour,4832.29,7.0,1,5.0
+3145,2025-12-13,Workshops,Last Hour,4638.02,8.45,0,4.0
+3146,2025-12-13,Plays,Same Day,2670.59,9.91,1,3.7
+3147,2025-12-13,Movies,Same Day,1902.84,3.78,1,3.5
+3148,2025-12-13,Movies,Same Day,1693.53,6.56,1,4.8
+3149,2025-12-13,Sports Events,Last Hour,4112.84,5.55,1,4.6
+3150,2025-12-13,Sports Events,Same Day,3130.38,5.33,0,3.5
+3151,2025-12-13,Movies,Two Days Before,2306.11,5.32,1,3.7
+3152,2025-12-13,Plays,Two Days Before,3345.64,9.83,0,4.4
+3153,2025-12-14,Standup Comedy,Two Days Before,1794.27,3.37,0,1.9
+3154,2025-12-14,Sports Events,Same Day,2634.74,5.03,0,3.9
+3155,2025-12-14,Workshops,Advance Week,4784.78,4.25,0,3.5
+3156,2025-12-14,Standup Comedy,Two Days Before,3354.29,5.72,0,5.0
+3157,2025-12-14,Concerts,Last Hour,2987.43,4.14,0,4.0
+3158,2025-12-14,Standup Comedy,Same Day,1054.96,2.54,0,3.2
+3159,2025-12-14,Plays,Same Day,3323.35,3.92,1,3.7
+3160,2025-12-14,Standup Comedy,Two Days Before,3943.56,5.67,0,3.4
+3161,2025-12-14,Concerts,Advance Week,2219.46,7.18,0,3.5
+3162,2025-12-14,Sports Events,Two Days Before,4248.11,5.53,0,3.1
+3163,2025-12-14,Plays,Last Hour,2622.99,6.17,1,4.1
+3164,2025-12-14,Movies,Last Hour,1026.69,5.18,1,4.2
+3165,2025-12-15,Sports Events,Two Days Before,3011.51,8.53,1,3.7
+3166,2025-12-15,Plays,Last Hour,1911.7,5.89,0,3.6
+3167,2025-12-15,Sports Events,Advance Week,3786.59,4.0,1,3.6
+3168,2025-12-15,Standup Comedy,Same Day,2304.37,8.96,1,5.0
+3169,2025-12-15,Plays,Two Days Before,2994.65,6.13,1,5.0
+3170,2025-12-15,Concerts,Two Days Before,2206.37,7.26,1,5.0
+3171,2025-12-15,Concerts,Advance Week,2961.4,5.94,1,5.0
+3172,2025-12-15,Workshops,Same Day,4484.23,9.4,1,4.0
+3173,2025-12-15,Workshops,Same Day,5376.43,7.49,0,4.5
+3174,2025-12-15,Sports Events,Same Day,2689.45,7.39,1,4.7
+3175,2025-12-16,Standup Comedy,Two Days Before,2732.0,4.41,0,3.4
+3176,2025-12-16,Movies,Last Hour,1853.94,7.54,1,4.4
+3177,2025-12-16,Concerts,Advance Week,3220.91,5.58,0,4.0
+3178,2025-12-16,Workshops,Advance Week,3142.96,4.88,1,3.7
+3179,2025-12-16,Standup Comedy,Same Day,1859.64,8.0,1,3.4
+3180,2025-12-17,Sports Events,Last Hour,2796.12,8.1,1,5.0
+3181,2025-12-17,Standup Comedy,Same Day,2293.36,5.9,0,3.9
+3182,2025-12-17,Workshops,Two Days Before,3868.18,10.61,0,4.3
+3183,2025-12-17,Concerts,Two Days Before,2132.07,9.01,1,3.6
+3184,2025-12-17,Workshops,Last Hour,5261.89,6.54,1,4.0
+3185,2025-12-17,Movies,Same Day,1463.25,6.99,1,3.7
+3186,2025-12-17,Movies,Last Hour,2366.43,2.62,1,3.7
+3187,2025-12-17,Movies,Last Hour,1439.26,5.43,1,3.8
+3188,2025-12-18,Workshops,Same Day,1328.55,4.73,1,4.2
+3189,2025-12-18,Sports Events,Last Hour,3967.38,4.43,0,4.6
+3190,2025-12-18,Standup Comedy,Last Hour,4274.85,3.15,1,3.2
+3191,2025-12-18,Movies,Same Day,928.4,3.17,1,4.6
+3192,2025-12-18,Concerts,Advance Week,1779.51,5.38,0,3.4
+3193,2025-12-18,Standup Comedy,Same Day,1771.74,5.34,0,4.3
+3194,2025-12-18,Sports Events,Same Day,421.08,5.95,0,3.2
+3195,2025-12-18,Concerts,Advance Week,1875.3,5.49,1,3.2
+3196,2025-12-19,Movies,Two Days Before,2326.12,5.95,0,4.0
+3197,2025-12-19,Workshops,Same Day,5748.85,7.36,0,5.0
+3198,2025-12-19,Workshops,Same Day,4275.01,7.1,1,4.5
+3199,2025-12-19,Plays,Advance Week,2354.12,8.63,1,5.0
+3200,2025-12-19,Concerts,Last Hour,2356.01,7.24,1,4.9
+3201,2025-12-20,Workshops,Two Days Before,2815.62,7.88,1,4.8
+3202,2025-12-20,Movies,Same Day,3217.65,7.78,0,4.1
+3203,2025-12-20,Concerts,Same Day,3461.92,6.09,1,3.6
+3204,2025-12-20,Concerts,Same Day,3649.05,3.21,1,4.3
+3205,2025-12-20,Movies,Two Days Before,1152.84,6.31,0,4.2
+3206,2025-12-20,Sports Events,Advance Week,2376.31,2.09,0,4.3
+3207,2025-12-20,Movies,Same Day,2654.89,4.85,1,3.5
+3208,2025-12-20,Standup Comedy,Advance Week,1646.77,2.67,1,3.4
+3209,2025-12-21,Movies,Advance Week,1673.46,5.72,0,4.3
+3210,2025-12-21,Standup Comedy,Two Days Before,1617.03,1.39,0,4.0
+3211,2025-12-21,Concerts,Last Hour,4448.71,8.26,0,2.9
+3212,2025-12-21,Standup Comedy,Same Day,2416.34,5.98,0,2.7
+3213,2025-12-21,Workshops,Same Day,5590.18,7.58,1,3.3
+3214,2025-12-21,Plays,Advance Week,3031.14,8.59,0,4.5
+3215,2025-12-21,Concerts,Same Day,2366.24,4.16,1,3.5
+3216,2025-12-21,Plays,Two Days Before,3958.74,9.08,1,4.3
+3217,2025-12-22,Plays,Two Days Before,2422.36,7.25,0,4.1
+3218,2025-12-22,Movies,Last Hour,1602.64,4.33,1,4.0
+3219,2025-12-22,Concerts,Two Days Before,722.32,6.88,1,4.7
+3220,2025-12-22,Movies,Last Hour,1716.38,3.45,1,3.6
+3221,2025-12-22,Standup Comedy,Last Hour,3058.5,8.49,0,2.3
+3222,2025-12-22,Workshops,Same Day,3674.51,3.47,0,4.1
+3223,2025-12-22,Movies,Last Hour,1488.23,1.81,1,4.6
+3224,2025-12-22,Standup Comedy,Two Days Before,3218.95,3.67,0,3.4
+3225,2025-12-22,Movies,Same Day,1131.78,6.46,0,4.2
+3226,2025-12-23,Sports Events,Advance Week,2774.93,2.94,0,2.9
+3227,2025-12-23,Plays,Advance Week,2869.66,5.58,1,4.0
+3228,2025-12-23,Standup Comedy,Same Day,2397.31,4.52,1,3.8
+3229,2025-12-23,Movies,Last Hour,2143.92,2.31,1,3.8
+3230,2025-12-23,Movies,Same Day,598.69,3.16,0,3.6
+3231,2025-12-23,Concerts,Two Days Before,3057.48,4.67,1,3.7
+3232,2025-12-23,Movies,Advance Week,2641.78,5.45,0,3.4
+3233,2025-12-23,Movies,Same Day,2058.5,1.78,1,4.2
+3234,2025-12-23,Concerts,Last Hour,3071.18,4.03,0,4.6
+3235,2025-12-23,Plays,Same Day,2855.15,4.38,0,4.1
+3236,2025-12-24,Standup Comedy,Advance Week,3646.39,4.56,1,2.9
+3237,2025-12-24,Standup Comedy,Two Days Before,1991.22,3.6,0,4.3
+3238,2025-12-24,Plays,Two Days Before,4154.07,8.44,0,3.5
+3239,2025-12-24,Workshops,Same Day,3156.97,7.36,0,4.6
+3240,2025-12-24,Concerts,Advance Week,2299.85,7.23,1,3.1
+3241,2025-12-24,Standup Comedy,Two Days Before,3351.76,6.92,1,3.7
+3242,2025-12-24,Workshops,Same Day,3545.72,6.03,1,3.1
+3243,2025-12-25,Movies,Same Day,1605.81,2.38,0,3.6
+3244,2025-12-25,Sports Events,Advance Week,5748.85,6.58,1,4.6
+3245,2025-12-25,Movies,Last Hour,1491.26,5.18,1,3.5
+3246,2025-12-25,Standup Comedy,Two Days Before,1947.99,3.98,0,3.9
+3247,2025-12-25,Movies,Last Hour,1831.83,3.4,0,4.5
+3248,2025-12-25,Standup Comedy,Advance Week,1647.32,1.54,0,4.0
+3249,2025-12-25,Movies,Two Days Before,1929.16,1.93,0,4.0
+3250,2025-12-25,Standup Comedy,Last Hour,1813.26,6.5,1,5.0
+3251,2025-12-25,Concerts,Same Day,1495.59,3.32,0,4.4
+3252,2025-12-25,Standup Comedy,Two Days Before,3431.54,5.91,1,4.0
+3253,2025-12-26,Movies,Advance Week,2548.52,4.81,1,3.6
+3254,2025-12-26,Workshops,Two Days Before,2965.37,5.96,1,4.4
+3255,2025-12-26,Plays,Last Hour,2299.57,7.24,0,3.8
+3256,2025-12-26,Movies,Last Hour,2539.89,7.58,1,5.0
+3257,2025-12-26,Plays,Two Days Before,4011.39,8.88,0,4.2
+3258,2025-12-26,Concerts,Advance Week,1797.76,4.74,1,5.0
+3259,2025-12-26,Sports Events,Advance Week,2988.91,4.57,1,5.0
+3260,2025-12-26,Sports Events,Last Hour,4256.74,7.42,1,4.3
+3261,2025-12-26,Movies,Two Days Before,2009.35,4.65,0,4.6
+3262,2025-12-26,Movies,Advance Week,1381.32,2.58,0,4.1
+3263,2025-12-26,Plays,Two Days Before,2484.11,6.78,0,4.3
+3264,2025-12-27,Movies,Two Days Before,2282.75,5.05,0,3.7
+3265,2025-12-27,Sports Events,Advance Week,4358.94,6.59,1,5.0
+3266,2025-12-27,Movies,Same Day,1788.66,3.25,1,2.7
+3267,2025-12-27,Plays,Last Hour,175.98,4.65,0,2.9
+3268,2025-12-27,Movies,Two Days Before,2126.82,7.03,1,4.4
+3269,2025-12-27,Sports Events,Last Hour,2757.82,4.72,0,3.3
+3270,2025-12-28,Plays,Two Days Before,3544.92,7.58,1,4.0
+3271,2025-12-28,Standup Comedy,Advance Week,3041.6,8.35,0,4.7
+3272,2025-12-28,Movies,Last Hour,1902.81,7.05,0,3.6
+3273,2025-12-28,Concerts,Advance Week,2689.39,6.37,1,3.1
+3274,2025-12-28,Movies,Same Day,3466.56,3.93,0,3.8
+3275,2025-12-28,Plays,Last Hour,2282.64,5.64,1,3.1
+3276,2025-12-28,Concerts,Advance Week,2688.16,7.62,1,4.0
+3277,2025-12-28,Workshops,Two Days Before,4773.31,7.6,1,3.5
+3278,2025-12-28,Sports Events,Two Days Before,3053.76,3.83,1,3.3
+3279,2025-12-28,Sports Events,Last Hour,4916.0,7.22,1,3.4
+3280,2025-12-28,Workshops,Same Day,5013.61,6.65,1,3.9
+3281,2025-12-29,Concerts,Same Day,3110.18,7.22,1,2.9
+3282,2025-12-29,Plays,Two Days Before,3569.22,7.15,1,3.5
+3283,2025-12-29,Concerts,Advance Week,4262.32,6.68,0,4.1
+3284,2025-12-29,Sports Events,Same Day,3367.52,7.34,1,4.7
+3285,2025-12-29,Plays,Same Day,682.81,1.32,0,4.0
+3286,2025-12-30,Standup Comedy,Last Hour,3319.83,8.56,0,4.2
+3287,2025-12-30,Standup Comedy,Two Days Before,1911.19,2.02,0,4.0
+3288,2025-12-30,Workshops,Last Hour,3317.02,6.51,0,2.9
+3289,2025-12-30,Sports Events,Same Day,3616.77,5.33,1,4.6
+3290,2025-12-30,Movies,Advance Week,1430.44,5.3,1,4.8
+3291,2025-12-30,Concerts,Last Hour,3329.51,7.65,1,4.6
+3292,2025-12-30,Standup Comedy,Two Days Before,3696.2,3.71,0,3.7
+3293,2025-12-30,Movies,Same Day,2807.82,6.27,0,3.8
+3294,2025-12-31,Movies,Last Hour,3081.53,5.32,0,2.9
+3295,2025-12-31,Standup Comedy,Last Hour,1424.64,4.14,0,4.5
+3296,2025-12-31,Plays,Two Days Before,3604.04,2.67,0,4.2
+3297,2025-12-31,Plays,Two Days Before,3187.48,8.08,0,4.2
+3298,2025-12-31,Workshops,Last Hour,3161.66,6.87,0,4.4
+3299,2025-12-31,Sports Events,Last Hour,1334.53,7.36,1,4.4
+3300,2025-12-31,Concerts,Advance Week,2041.52,5.65,0,4.1
